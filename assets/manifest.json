@@ -1,0 +1,3044 @@
+{
+ "version": "62bc37f28783",
+ "generated": "2026-12-12T19:58:37.331Z",
+ "base": "/assets/",
+ "transcoder": "/assets/libs/basis/",
+ "draco": "/assets/libs/draco/",
+ "files": {
+  "map/zone_sw.glb": {
+   "url": "/assets/map/zone_sw.glb",
+   "bytes": 185436,
+   "hash": "f2f96a14ceae",
+   "kind": "env"
+  },
+  "map/zone_gate.glb": {
+   "url": "/assets/map/zone_gate.glb",
+   "bytes": 207724,
+   "hash": "28a59ecdb926",
+   "kind": "env"
+  },
+  "map/zone_se.glb": {
+   "url": "/assets/map/zone_se.glb",
+   "bytes": 93944,
+   "hash": "3a6d7512bda7",
+   "kind": "env"
+  },
+  "map/zone_w.glb": {
+   "url": "/assets/map/zone_w.glb",
+   "bytes": 87520,
+   "hash": "559583b50441",
+   "kind": "env"
+  },
+  "map/zone_c.glb": {
+   "url": "/assets/map/zone_c.glb",
+   "bytes": 102256,
+   "hash": "807ca9720d85",
+   "kind": "env"
+  },
+  "map/zone_e.glb": {
+   "url": "/assets/map/zone_e.glb",
+   "bytes": 33980,
+   "hash": "dcaba355d0a2",
+   "kind": "env"
+  },
+  "map/zone_nw.glb": {
+   "url": "/assets/map/zone_nw.glb",
+   "bytes": 80892,
+   "hash": "f0c0090852ba",
+   "kind": "env"
+  },
+  "map/zone_station.glb": {
+   "url": "/assets/map/zone_station.glb",
+   "bytes": 137252,
+   "hash": "a14d0517ae8d",
+   "kind": "env"
+  },
+  "map/zone_ne.glb": {
+   "url": "/assets/map/zone_ne.glb",
+   "bytes": 41808,
+   "hash": "29469f3121c1",
+   "kind": "env"
+  },
+  "map/skyline.glb": {
+   "url": "/assets/map/skyline.glb",
+   "bytes": 982924,
+   "hash": "2ddd67fae2fc",
+   "kind": "env"
+  },
+  "map/gate.glb": {
+   "url": "/assets/map/gate.glb",
+   "bytes": 1912584,
+   "hash": "fb8449098dcd",
+   "kind": "env"
+  },
+  "map/props.glb": {
+   "url": "/assets/map/props.glb",
+   "bytes": 258856,
+   "hash": "ed535462ebce",
+   "kind": "props"
+  },
+  "map/colliders.glb": {
+   "url": "/assets/map/colliders.glb",
+   "bytes": 1054348,
+   "hash": "5e299e46d861",
+   "kind": "collider"
+  },
+  "map/map_meta.json": {
+   "url": "/assets/map/map_meta.json",
+   "bytes": 1002654,
+   "hash": "e1774f4ec861",
+   "kind": "json"
+  },
+  "map/textures/materials.json": {
+   "url": "/assets/map/textures/materials.json",
+   "bytes": 2920,
+   "hash": "625680f09959",
+   "kind": "json"
+  },
+  "map/pvs.json": {
+   "url": "/assets/map/pvs.json",
+   "bytes": 1881,
+   "hash": "cb15234dd0eb",
+   "kind": "json"
+  },
+  "map/textures/asphalt_basecolor.jpg": {
+   "url": "/assets/map/textures/asphalt_basecolor.ktx2",
+   "bytes": 67210,
+   "hash": "597c615bab70",
+   "kind": "tex_color"
+  },
+  "map/textures/asphalt_far_basecolor.jpg": {
+   "url": "/assets/map/textures/asphalt_far_basecolor.ktx2",
+   "bytes": 14234,
+   "hash": "1d9b27e32c8a",
+   "kind": "tex_color"
+  },
+  "map/textures/asphalt_far_normal.jpg": {
+   "url": "/assets/map/textures/asphalt_far_normal.ktx2",
+   "bytes": 70643,
+   "hash": "856518a002ed",
+   "kind": "tex_normal"
+  },
+  "map/textures/asphalt_far_orm.jpg": {
+   "url": "/assets/map/textures/asphalt_far_orm.ktx2",
+   "bytes": 979,
+   "hash": "d5e45134ee87",
+   "kind": "tex_linear"
+  },
+  "map/textures/asphalt_normal.jpg": {
+   "url": "/assets/map/textures/asphalt_normal.ktx2",
+   "bytes": 1217706,
+   "hash": "c384327b9cdd",
+   "kind": "tex_normal"
+  },
+  "map/textures/asphalt_orm.jpg": {
+   "url": "/assets/map/textures/asphalt_orm.ktx2",
+   "bytes": 3347,
+   "hash": "3499fa667eca",
+   "kind": "tex_linear"
+  },
+  "map/textures/bark_basecolor.jpg": {
+   "url": "/assets/map/textures/bark_basecolor.ktx2",
+   "bytes": 46950,
+   "hash": "1649fb46f0a9",
+   "kind": "tex_color"
+  },
+  "map/textures/bark_normal.jpg": {
+   "url": "/assets/map/textures/bark_normal.ktx2",
+   "bytes": 337797,
+   "hash": "d34f403faf4b",
+   "kind": "tex_normal"
+  },
+  "map/textures/bark_orm.jpg": {
+   "url": "/assets/map/textures/bark_orm.ktx2",
+   "bytes": 966,
+   "hash": "d537ab4701ec",
+   "kind": "tex_linear"
+  },
+  "map/textures/concrete_basecolor.jpg": {
+   "url": "/assets/map/textures/concrete_basecolor.ktx2",
+   "bytes": 59360,
+   "hash": "f2a61b26ff19",
+   "kind": "tex_color"
+  },
+  "map/textures/concrete_far_basecolor.jpg": {
+   "url": "/assets/map/textures/concrete_far_basecolor.ktx2",
+   "bytes": 17255,
+   "hash": "31a63a6527df",
+   "kind": "tex_color"
+  },
+  "map/textures/concrete_far_normal.jpg": {
+   "url": "/assets/map/textures/concrete_far_normal.ktx2",
+   "bytes": 69703,
+   "hash": "cf21d8013522",
+   "kind": "tex_normal"
+  },
+  "map/textures/concrete_far_orm.jpg": {
+   "url": "/assets/map/textures/concrete_far_orm.ktx2",
+   "bytes": 966,
+   "hash": "d537ab4701ec",
+   "kind": "tex_linear"
+  },
+  "map/textures/concrete_normal.jpg": {
+   "url": "/assets/map/textures/concrete_normal.ktx2",
+   "bytes": 1082369,
+   "hash": "61274f18838e",
+   "kind": "tex_normal"
+  },
+  "map/textures/concrete_orm.jpg": {
+   "url": "/assets/map/textures/concrete_orm.ktx2",
+   "bytes": 87236,
+   "hash": "c527d7143b3d",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_office_band_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_office_band_basecolor.ktx2",
+   "bytes": 47862,
+   "hash": "183e98099315",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_office_band_emissive.jpg": {
+   "url": "/assets/map/textures/facade_office_band_emissive.ktx2",
+   "bytes": 2690,
+   "hash": "01e36c4f842d",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_office_band_normal.jpg": {
+   "url": "/assets/map/textures/facade_office_band_normal.ktx2",
+   "bytes": 73219,
+   "hash": "feb434ebf8a5",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_office_band_orm.jpg": {
+   "url": "/assets/map/textures/facade_office_band_orm.ktx2",
+   "bytes": 25816,
+   "hash": "f4d22fdaf019",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_office_glass_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_office_glass_basecolor.ktx2",
+   "bytes": 39882,
+   "hash": "d4397cb3c037",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_office_glass_emissive.jpg": {
+   "url": "/assets/map/textures/facade_office_glass_emissive.ktx2",
+   "bytes": 6974,
+   "hash": "42563ae8702a",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_office_glass_normal.jpg": {
+   "url": "/assets/map/textures/facade_office_glass_normal.ktx2",
+   "bytes": 4033,
+   "hash": "2e12d762de5e",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_office_glass_orm.jpg": {
+   "url": "/assets/map/textures/facade_office_glass_orm.ktx2",
+   "bytes": 17861,
+   "hash": "943fd0e40f25",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_office_green_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_office_green_basecolor.ktx2",
+   "bytes": 43765,
+   "hash": "a8ff40af60ab",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_office_green_emissive.jpg": {
+   "url": "/assets/map/textures/facade_office_green_emissive.ktx2",
+   "bytes": 8994,
+   "hash": "b1e1950d70e5",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_office_green_normal.jpg": {
+   "url": "/assets/map/textures/facade_office_green_normal.ktx2",
+   "bytes": 4033,
+   "hash": "2e12d762de5e",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_office_green_orm.jpg": {
+   "url": "/assets/map/textures/facade_office_green_orm.ktx2",
+   "bytes": 17861,
+   "hash": "943fd0e40f25",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_res_cream_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_res_cream_basecolor.ktx2",
+   "bytes": 94636,
+   "hash": "19ac062dd49b",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_cream_emissive.jpg": {
+   "url": "/assets/map/textures/facade_res_cream_emissive.ktx2",
+   "bytes": 4268,
+   "hash": "784b8cbf3d26",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_cream_normal.jpg": {
+   "url": "/assets/map/textures/facade_res_cream_normal.ktx2",
+   "bytes": 106210,
+   "hash": "0f180a480469",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_res_cream_orm.jpg": {
+   "url": "/assets/map/textures/facade_res_cream_orm.ktx2",
+   "bytes": 25230,
+   "hash": "c862c9638fa5",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_res_salmon_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_res_salmon_basecolor.ktx2",
+   "bytes": 102070,
+   "hash": "04fb862d37b8",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_salmon_emissive.jpg": {
+   "url": "/assets/map/textures/facade_res_salmon_emissive.ktx2",
+   "bytes": 5873,
+   "hash": "7f5fea4658ca",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_salmon_normal.jpg": {
+   "url": "/assets/map/textures/facade_res_salmon_normal.ktx2",
+   "bytes": 111420,
+   "hash": "b050e00f899d",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_res_salmon_orm.jpg": {
+   "url": "/assets/map/textures/facade_res_salmon_orm.ktx2",
+   "bytes": 26200,
+   "hash": "92b9c6f93443",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_res_white_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_res_white_basecolor.ktx2",
+   "bytes": 74884,
+   "hash": "26225f5468fc",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_white_emissive.jpg": {
+   "url": "/assets/map/textures/facade_res_white_emissive.ktx2",
+   "bytes": 4716,
+   "hash": "d00c8fab18a5",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_white_normal.jpg": {
+   "url": "/assets/map/textures/facade_res_white_normal.ktx2",
+   "bytes": 96492,
+   "hash": "4ae7db131505",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_res_white_orm.jpg": {
+   "url": "/assets/map/textures/facade_res_white_orm.ktx2",
+   "bytes": 25418,
+   "hash": "66ec1c3208f1",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_res_yellow_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_res_yellow_basecolor.ktx2",
+   "bytes": 103525,
+   "hash": "0948c574fb5b",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_yellow_emissive.jpg": {
+   "url": "/assets/map/textures/facade_res_yellow_emissive.ktx2",
+   "bytes": 4150,
+   "hash": "dd4c9996e380",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_res_yellow_normal.jpg": {
+   "url": "/assets/map/textures/facade_res_yellow_normal.ktx2",
+   "bytes": 93113,
+   "hash": "96b442d186ba",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_res_yellow_orm.jpg": {
+   "url": "/assets/map/textures/facade_res_yellow_orm.ktx2",
+   "bytes": 23173,
+   "hash": "df391aff7eed",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_shop_low_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_shop_low_basecolor.ktx2",
+   "bytes": 57641,
+   "hash": "52f8127d640f",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_shop_low_emissive.jpg": {
+   "url": "/assets/map/textures/facade_shop_low_emissive.ktx2",
+   "bytes": 3222,
+   "hash": "636aeceeeac5",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_shop_low_normal.jpg": {
+   "url": "/assets/map/textures/facade_shop_low_normal.ktx2",
+   "bytes": 83745,
+   "hash": "8eafba8b52a4",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_shop_low_orm.jpg": {
+   "url": "/assets/map/textures/facade_shop_low_orm.ktx2",
+   "bytes": 27372,
+   "hash": "13e7eda0ed60",
+   "kind": "tex_linear"
+  },
+  "map/textures/foliage_basecolor.jpg": {
+   "url": "/assets/map/textures/foliage_basecolor.ktx2",
+   "bytes": 56591,
+   "hash": "4dd8bac2ece1",
+   "kind": "tex_color"
+  },
+  "map/textures/foliage_gulmohar_basecolor.jpg": {
+   "url": "/assets/map/textures/foliage_gulmohar_basecolor.ktx2",
+   "bytes": 65713,
+   "hash": "8b070bc55ee4",
+   "kind": "tex_color"
+  },
+  "map/textures/foliage_gulmohar_normal.jpg": {
+   "url": "/assets/map/textures/foliage_gulmohar_normal.ktx2",
+   "bytes": 338062,
+   "hash": "455ca1e8732a",
+   "kind": "tex_normal"
+  },
+  "map/textures/foliage_gulmohar_orm.jpg": {
+   "url": "/assets/map/textures/foliage_gulmohar_orm.ktx2",
+   "bytes": 11204,
+   "hash": "b32a230ff9a5",
+   "kind": "tex_linear"
+  },
+  "map/textures/foliage_normal.jpg": {
+   "url": "/assets/map/textures/foliage_normal.ktx2",
+   "bytes": 338062,
+   "hash": "455ca1e8732a",
+   "kind": "tex_normal"
+  },
+  "map/textures/foliage_orm.jpg": {
+   "url": "/assets/map/textures/foliage_orm.ktx2",
+   "bytes": 11204,
+   "hash": "b32a230ff9a5",
+   "kind": "tex_linear"
+  },
+  "map/textures/grass_basecolor.jpg": {
+   "url": "/assets/map/textures/grass_basecolor.ktx2",
+   "bytes": 147362,
+   "hash": "61fd1576023b",
+   "kind": "tex_color"
+  },
+  "map/textures/grass_far_basecolor.jpg": {
+   "url": "/assets/map/textures/grass_far_basecolor.ktx2",
+   "bytes": 37380,
+   "hash": "fcef33158594",
+   "kind": "tex_color"
+  },
+  "map/textures/grass_far_normal.jpg": {
+   "url": "/assets/map/textures/grass_far_normal.ktx2",
+   "bytes": 66812,
+   "hash": "bf00c19933b0",
+   "kind": "tex_normal"
+  },
+  "map/textures/grass_far_orm.jpg": {
+   "url": "/assets/map/textures/grass_far_orm.ktx2",
+   "bytes": 966,
+   "hash": "08c47e3b6fd3",
+   "kind": "tex_linear"
+  },
+  "map/textures/grass_normal.jpg": {
+   "url": "/assets/map/textures/grass_normal.ktx2",
+   "bytes": 1256911,
+   "hash": "9a9066317a03",
+   "kind": "tex_normal"
+  },
+  "map/textures/grass_orm.jpg": {
+   "url": "/assets/map/textures/grass_orm.ktx2",
+   "bytes": 5765,
+   "hash": "4f5d7242dc45",
+   "kind": "tex_linear"
+  },
+  "map/textures/ground_far_basecolor.jpg": {
+   "url": "/assets/map/textures/ground_far_basecolor.ktx2",
+   "bytes": 6351,
+   "hash": "5fb667dde0dd",
+   "kind": "tex_color"
+  },
+  "map/textures/ground_far_normal.jpg": {
+   "url": "/assets/map/textures/ground_far_normal.ktx2",
+   "bytes": 3723,
+   "hash": "83c31b815660",
+   "kind": "tex_normal"
+  },
+  "map/textures/ground_far_orm.jpg": {
+   "url": "/assets/map/textures/ground_far_orm.ktx2",
+   "bytes": 966,
+   "hash": "08c47e3b6fd3",
+   "kind": "tex_linear"
+  },
+  "map/textures/paving_basecolor.jpg": {
+   "url": "/assets/map/textures/paving_basecolor.ktx2",
+   "bytes": 71248,
+   "hash": "b376a35ab06a",
+   "kind": "tex_color"
+  },
+  "map/textures/paving_normal.jpg": {
+   "url": "/assets/map/textures/paving_normal.ktx2",
+   "bytes": 732795,
+   "hash": "af1c8087688d",
+   "kind": "tex_normal"
+  },
+  "map/textures/paving_orm.jpg": {
+   "url": "/assets/map/textures/paving_orm.ktx2",
+   "bytes": 18165,
+   "hash": "9795ab6b7d51",
+   "kind": "tex_linear"
+  },
+  "map/textures/roof_basecolor.jpg": {
+   "url": "/assets/map/textures/roof_basecolor.ktx2",
+   "bytes": 74275,
+   "hash": "676fa99a4a25",
+   "kind": "tex_color"
+  },
+  "map/textures/roof_normal.jpg": {
+   "url": "/assets/map/textures/roof_normal.ktx2",
+   "bytes": 1262271,
+   "hash": "d554e9a22a44",
+   "kind": "tex_normal"
+  },
+  "map/textures/roof_orm.jpg": {
+   "url": "/assets/map/textures/roof_orm.ktx2",
+   "bytes": 6607,
+   "hash": "a9cdbb638f5a",
+   "kind": "tex_linear"
+  },
+  "map/textures/sidewalk_basecolor.jpg": {
+   "url": "/assets/map/textures/sidewalk_basecolor.ktx2",
+   "bytes": 70450,
+   "hash": "0def23750402",
+   "kind": "tex_color"
+  },
+  "map/textures/sidewalk_normal.jpg": {
+   "url": "/assets/map/textures/sidewalk_normal.ktx2",
+   "bytes": 732795,
+   "hash": "af1c8087688d",
+   "kind": "tex_normal"
+  },
+  "map/textures/sidewalk_orm.jpg": {
+   "url": "/assets/map/textures/sidewalk_orm.ktx2",
+   "bytes": 18165,
+   "hash": "9795ab6b7d51",
+   "kind": "tex_linear"
+  },
+  "map/textures/signage_basecolor.jpg": {
+   "url": "/assets/map/textures/signage_basecolor.ktx2",
+   "bytes": 74658,
+   "hash": "6193f2d7e507",
+   "kind": "tex_color"
+  },
+  "map/textures/signage_emissive.jpg": {
+   "url": "/assets/map/textures/signage_emissive.ktx2",
+   "bytes": 36777,
+   "hash": "7920f175ab70",
+   "kind": "tex_color"
+  },
+  "map/textures/signage_normal.jpg": {
+   "url": "/assets/map/textures/signage_normal.ktx2",
+   "bytes": 817,
+   "hash": "a231602f1f00",
+   "kind": "tex_normal"
+  },
+  "map/textures/signage_orm.jpg": {
+   "url": "/assets/map/textures/signage_orm.ktx2",
+   "bytes": 1270,
+   "hash": "05b1a31fd7d5",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_c.jpg": {
+   "url": "/assets/map/ao/ao_zone_c.ktx2",
+   "bytes": 360292,
+   "hash": "b60879d1d6e3",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_e.jpg": {
+   "url": "/assets/map/ao/ao_zone_e.ktx2",
+   "bytes": 146340,
+   "hash": "00fda2f630f0",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_gate.jpg": {
+   "url": "/assets/map/ao/ao_zone_gate.ktx2",
+   "bytes": 438723,
+   "hash": "3e342c9b6e73",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_ne.jpg": {
+   "url": "/assets/map/ao/ao_zone_ne.ktx2",
+   "bytes": 241529,
+   "hash": "87653d434316",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_nw.jpg": {
+   "url": "/assets/map/ao/ao_zone_nw.ktx2",
+   "bytes": 382046,
+   "hash": "cd95ba7c6eec",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_se.jpg": {
+   "url": "/assets/map/ao/ao_zone_se.ktx2",
+   "bytes": 374640,
+   "hash": "d4e1418cd2c3",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_station.jpg": {
+   "url": "/assets/map/ao/ao_zone_station.ktx2",
+   "bytes": 474071,
+   "hash": "c3bacf796b81",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_sw.jpg": {
+   "url": "/assets/map/ao/ao_zone_sw.ktx2",
+   "bytes": 446305,
+   "hash": "1307c4246266",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_w.jpg": {
+   "url": "/assets/map/ao/ao_zone_w.ktx2",
+   "bytes": 433025,
+   "hash": "608860e0ca98",
+   "kind": "tex_linear"
+  },
+  "characters/joy.glb": {
+   "url": "/assets/characters/joy.glb",
+   "bytes": 1277604,
+   "hash": "e43c888ee2a8",
+   "kind": "char"
+  },
+  "characters/riya.glb": {
+   "url": "/assets/characters/riya.glb",
+   "bytes": 1218700,
+   "hash": "fa8b3397baff",
+   "kind": "char"
+  },
+  "characters/ananya.glb": {
+   "url": "/assets/characters/ananya.glb",
+   "bytes": 1155460,
+   "hash": "60172e26de35",
+   "kind": "char"
+  },
+  "characters/bikram.glb": {
+   "url": "/assets/characters/bikram.glb",
+   "bytes": 1141464,
+   "hash": "84d0b6b8d2bf",
+   "kind": "char"
+  },
+  "characters/viewmodel.glb": {
+   "url": "/assets/characters/viewmodel.glb",
+   "bytes": 465744,
+   "hash": "65fbe5dd50e2",
+   "kind": "char"
+  },
+  "characters/weapons.glb": {
+   "url": "/assets/characters/weapons.glb",
+   "bytes": 234860,
+   "hash": "493c2bef35bc",
+   "kind": "kit"
+  },
+  "characters/items.glb": {
+   "url": "/assets/characters/items.glb",
+   "bytes": 40076,
+   "hash": "faeb5dd71b44",
+   "kind": "kit"
+  },
+  "characters/anims.glb": {
+   "url": "/assets/characters/anims.glb",
+   "bytes": 3037892,
+   "hash": "0b61dc3c9aa6",
+   "kind": "anims"
+  },
+  "characters/anim_meta.json": {
+   "url": "/assets/characters/anim_meta.json",
+   "bytes": 11294,
+   "hash": "b78ce3a83cac",
+   "kind": "json"
+  },
+  "characters/reload_paths.json": {
+   "url": "/assets/characters/reload_paths.json",
+   "bytes": 50539,
+   "hash": "4da60890a99c",
+   "kind": "json"
+  },
+  "audio/sfx/fire_rifle_1.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_1.mp3",
+   "bytes": 11016,
+   "hash": "a289785009ed",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_2.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_2.mp3",
+   "bytes": 10390,
+   "hash": "a119dfc4a9e1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_3.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_3.mp3",
+   "bytes": 10703,
+   "hash": "69d3765b1c32",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_far_1.mp3",
+   "bytes": 25123,
+   "hash": "3a415a829732",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_far_2.mp3",
+   "bytes": 24182,
+   "hash": "420af386f8da",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_burst_1.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_burst_1.mp3",
+   "bytes": 10076,
+   "hash": "80dac34990db",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_burst_2.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_burst_2.mp3",
+   "bytes": 10076,
+   "hash": "5a2b7d8d99f4",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_burst_3.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_burst_3.mp3",
+   "bytes": 10076,
+   "hash": "508028639b63",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_burst_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_burst_far_1.mp3",
+   "bytes": 21988,
+   "hash": "0311e1933e9a",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_burst_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_burst_far_2.mp3",
+   "bytes": 22928,
+   "hash": "a66199a55adc",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_smg_1.mp3": {
+   "url": "/assets/audio/sfx/fire_smg_1.mp3",
+   "bytes": 8509,
+   "hash": "3b23125a64b1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_smg_2.mp3": {
+   "url": "/assets/audio/sfx/fire_smg_2.mp3",
+   "bytes": 8195,
+   "hash": "feece3288264",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_smg_3.mp3": {
+   "url": "/assets/audio/sfx/fire_smg_3.mp3",
+   "bytes": 8509,
+   "hash": "b94b48f4f189",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_smg_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_smg_far_1.mp3",
+   "bytes": 19794,
+   "hash": "96609f8ad9de",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_smg_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_smg_far_2.mp3",
+   "bytes": 23242,
+   "hash": "db4d6c5473e2",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_lmg_1.mp3": {
+   "url": "/assets/audio/sfx/fire_lmg_1.mp3",
+   "bytes": 13211,
+   "hash": "b632a1a6cfba",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_lmg_2.mp3": {
+   "url": "/assets/audio/sfx/fire_lmg_2.mp3",
+   "bytes": 12897,
+   "hash": "e7576676c646",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_lmg_3.mp3": {
+   "url": "/assets/audio/sfx/fire_lmg_3.mp3",
+   "bytes": 12897,
+   "hash": "20da07b7fd3d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_lmg_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_lmg_far_1.mp3",
+   "bytes": 25750,
+   "hash": "7f93aa261723",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_lmg_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_lmg_far_2.mp3",
+   "bytes": 26376,
+   "hash": "c5cdb8bd9b17",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_1.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_1.mp3",
+   "bytes": 16032,
+   "hash": "2ee7a275c071",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_2.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_2.mp3",
+   "bytes": 16032,
+   "hash": "2ed47c2af58f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_3.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_3.mp3",
+   "bytes": 16032,
+   "hash": "92d3349f4f39",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_far_1.mp3",
+   "bytes": 31392,
+   "hash": "34fcca5c8622",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_far_2.mp3",
+   "bytes": 31705,
+   "hash": "c7db22db9c14",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_1.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_1.mp3",
+   "bytes": 19794,
+   "hash": "4970b679394d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_2.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_2.mp3",
+   "bytes": 19167,
+   "hash": "6eebf3b44dec",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_3.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_3.mp3",
+   "bytes": 18540,
+   "hash": "e49176b0d62d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_far_1.mp3",
+   "bytes": 38602,
+   "hash": "ec1f898f619f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_far_2.mp3",
+   "bytes": 39542,
+   "hash": "696b2efd804b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pistol_1.mp3": {
+   "url": "/assets/audio/sfx/fire_pistol_1.mp3",
+   "bytes": 8509,
+   "hash": "7c1569b92ec3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pistol_2.mp3": {
+   "url": "/assets/audio/sfx/fire_pistol_2.mp3",
+   "bytes": 8822,
+   "hash": "277d80b59648",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pistol_3.mp3": {
+   "url": "/assets/audio/sfx/fire_pistol_3.mp3",
+   "bytes": 8195,
+   "hash": "62a0d5f40364",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pistol_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_pistol_far_1.mp3",
+   "bytes": 21047,
+   "hash": "7c8b98f9729a",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pistol_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_pistol_far_2.mp3",
+   "bytes": 23869,
+   "hash": "b91feefff743",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/dry_fire_1.mp3": {
+   "url": "/assets/audio/sfx/dry_fire_1.mp3",
+   "bytes": 1299,
+   "hash": "f2c323e50f1c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/dry_fire_2.mp3": {
+   "url": "/assets/audio/sfx/dry_fire_2.mp3",
+   "bytes": 1299,
+   "hash": "f8a4793c7400",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mag_out_1.mp3": {
+   "url": "/assets/audio/sfx/mag_out_1.mp3",
+   "bytes": 4434,
+   "hash": "01fab4f9a879",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mag_out_2.mp3": {
+   "url": "/assets/audio/sfx/mag_out_2.mp3",
+   "bytes": 4434,
+   "hash": "6d26846c0dba",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mag_in_1.mp3": {
+   "url": "/assets/audio/sfx/mag_in_1.mp3",
+   "bytes": 3493,
+   "hash": "3e57051d4df1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mag_in_2.mp3": {
+   "url": "/assets/audio/sfx/mag_in_2.mp3",
+   "bytes": 3493,
+   "hash": "2dd38c86d2e1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bolt_1.mp3": {
+   "url": "/assets/audio/sfx/bolt_1.mp3",
+   "bytes": 4120,
+   "hash": "ea773b4630ac",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bolt_2.mp3": {
+   "url": "/assets/audio/sfx/bolt_2.mp3",
+   "bytes": 4120,
+   "hash": "afe97f1f48f0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/slide_1.mp3": {
+   "url": "/assets/audio/sfx/slide_1.mp3",
+   "bytes": 2553,
+   "hash": "ed3aa615816f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/slide_2.mp3": {
+   "url": "/assets/audio/sfx/slide_2.mp3",
+   "bytes": 2553,
+   "hash": "1d991d0420e1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/cover_open_1.mp3": {
+   "url": "/assets/audio/sfx/cover_open_1.mp3",
+   "bytes": 3180,
+   "hash": "4be31f9626c1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/cover_close_1.mp3": {
+   "url": "/assets/audio/sfx/cover_close_1.mp3",
+   "bytes": 3180,
+   "hash": "ffccf90acb98",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_in_1.mp3": {
+   "url": "/assets/audio/sfx/shell_in_1.mp3",
+   "bytes": 3180,
+   "hash": "bb4ab37a2878",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_in_2.mp3": {
+   "url": "/assets/audio/sfx/shell_in_2.mp3",
+   "bytes": 3180,
+   "hash": "b71919c9f5f6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_in_3.mp3": {
+   "url": "/assets/audio/sfx/shell_in_3.mp3",
+   "bytes": 3180,
+   "hash": "6e76e44129b2",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/pump_1.mp3": {
+   "url": "/assets/audio/sfx/pump_1.mp3",
+   "bytes": 6001,
+   "hash": "16cfeaee777e",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/pump_2.mp3": {
+   "url": "/assets/audio/sfx/pump_2.mp3",
+   "bytes": 6001,
+   "hash": "be664c6ed502",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/weapon_switch_1.mp3": {
+   "url": "/assets/audio/sfx/weapon_switch_1.mp3",
+   "bytes": 4747,
+   "hash": "607be2efc2d0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/weapon_switch_2.mp3": {
+   "url": "/assets/audio/sfx/weapon_switch_2.mp3",
+   "bytes": 4747,
+   "hash": "f5d01cafd887",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_brass_1.mp3": {
+   "url": "/assets/audio/sfx/shell_brass_1.mp3",
+   "bytes": 5061,
+   "hash": "871acaa33875",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_brass_2.mp3": {
+   "url": "/assets/audio/sfx/shell_brass_2.mp3",
+   "bytes": 5687,
+   "hash": "23195ae1487c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_brass_3.mp3": {
+   "url": "/assets/audio/sfx/shell_brass_3.mp3",
+   "bytes": 6001,
+   "hash": "f9c0a440391d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_brass_4.mp3": {
+   "url": "/assets/audio/sfx/shell_brass_4.mp3",
+   "bytes": 6001,
+   "hash": "23b8da244fac",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_brass_5.mp3": {
+   "url": "/assets/audio/sfx/shell_brass_5.mp3",
+   "bytes": 6001,
+   "hash": "5665cb0e4e6d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_shotgun_1.mp3": {
+   "url": "/assets/audio/sfx/shell_shotgun_1.mp3",
+   "bytes": 5374,
+   "hash": "7fe544120ed3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_shotgun_2.mp3": {
+   "url": "/assets/audio/sfx/shell_shotgun_2.mp3",
+   "bytes": 5374,
+   "hash": "c17c88da8a60",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/shell_shotgun_3.mp3": {
+   "url": "/assets/audio/sfx/shell_shotgun_3.mp3",
+   "bytes": 5061,
+   "hash": "4d7fe1ea7d5a",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_asphalt_1.mp3": {
+   "url": "/assets/audio/sfx/step_asphalt_1.mp3",
+   "bytes": 2239,
+   "hash": "e844e5ce69e3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_asphalt_2.mp3": {
+   "url": "/assets/audio/sfx/step_asphalt_2.mp3",
+   "bytes": 2239,
+   "hash": "21510f468243",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_asphalt_3.mp3": {
+   "url": "/assets/audio/sfx/step_asphalt_3.mp3",
+   "bytes": 2239,
+   "hash": "ee3e2b2e9913",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_asphalt_4.mp3": {
+   "url": "/assets/audio/sfx/step_asphalt_4.mp3",
+   "bytes": 2239,
+   "hash": "538cb54cdced",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_asphalt_5.mp3": {
+   "url": "/assets/audio/sfx/step_asphalt_5.mp3",
+   "bytes": 2239,
+   "hash": "6394168edb90",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_asphalt_6.mp3": {
+   "url": "/assets/audio/sfx/step_asphalt_6.mp3",
+   "bytes": 2239,
+   "hash": "4b04208fd271",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_tiles_1.mp3": {
+   "url": "/assets/audio/sfx/step_tiles_1.mp3",
+   "bytes": 1612,
+   "hash": "cac5593fd663",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_tiles_2.mp3": {
+   "url": "/assets/audio/sfx/step_tiles_2.mp3",
+   "bytes": 1612,
+   "hash": "1242939e0dfe",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_tiles_3.mp3": {
+   "url": "/assets/audio/sfx/step_tiles_3.mp3",
+   "bytes": 1612,
+   "hash": "88596c3e1a32",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_tiles_4.mp3": {
+   "url": "/assets/audio/sfx/step_tiles_4.mp3",
+   "bytes": 1612,
+   "hash": "786d715ca599",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_tiles_5.mp3": {
+   "url": "/assets/audio/sfx/step_tiles_5.mp3",
+   "bytes": 1612,
+   "hash": "9f1c3178dc1c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_tiles_6.mp3": {
+   "url": "/assets/audio/sfx/step_tiles_6.mp3",
+   "bytes": 1612,
+   "hash": "82ffe27d9a73",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_metal_1.mp3": {
+   "url": "/assets/audio/sfx/step_metal_1.mp3",
+   "bytes": 6001,
+   "hash": "1836e7437cc2",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_metal_2.mp3": {
+   "url": "/assets/audio/sfx/step_metal_2.mp3",
+   "bytes": 6001,
+   "hash": "98b710f29708",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_metal_3.mp3": {
+   "url": "/assets/audio/sfx/step_metal_3.mp3",
+   "bytes": 6001,
+   "hash": "cf97edce52d1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_metal_4.mp3": {
+   "url": "/assets/audio/sfx/step_metal_4.mp3",
+   "bytes": 6001,
+   "hash": "84ca3cece205",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_metal_5.mp3": {
+   "url": "/assets/audio/sfx/step_metal_5.mp3",
+   "bytes": 6001,
+   "hash": "a516f477313e",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_metal_6.mp3": {
+   "url": "/assets/audio/sfx/step_metal_6.mp3",
+   "bytes": 6001,
+   "hash": "bc8770bda6d7",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_grass_1.mp3": {
+   "url": "/assets/audio/sfx/step_grass_1.mp3",
+   "bytes": 3493,
+   "hash": "3492d3a46334",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_grass_2.mp3": {
+   "url": "/assets/audio/sfx/step_grass_2.mp3",
+   "bytes": 3493,
+   "hash": "46fc177ed286",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_grass_3.mp3": {
+   "url": "/assets/audio/sfx/step_grass_3.mp3",
+   "bytes": 3493,
+   "hash": "c094d2c2de0c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_grass_4.mp3": {
+   "url": "/assets/audio/sfx/step_grass_4.mp3",
+   "bytes": 3493,
+   "hash": "f19a3a1e8ef1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_grass_5.mp3": {
+   "url": "/assets/audio/sfx/step_grass_5.mp3",
+   "bytes": 3493,
+   "hash": "b0c0107198a5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/step_grass_6.mp3": {
+   "url": "/assets/audio/sfx/step_grass_6.mp3",
+   "bytes": 3493,
+   "hash": "59265a64a498",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/jump_1.mp3": {
+   "url": "/assets/audio/sfx/jump_1.mp3",
+   "bytes": 4120,
+   "hash": "606f8c2446b7",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/jump_2.mp3": {
+   "url": "/assets/audio/sfx/jump_2.mp3",
+   "bytes": 4120,
+   "hash": "efece3192f11",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/land_1.mp3": {
+   "url": "/assets/audio/sfx/land_1.mp3",
+   "bytes": 4120,
+   "hash": "53f50519c233",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/land_2.mp3": {
+   "url": "/assets/audio/sfx/land_2.mp3",
+   "bytes": 4120,
+   "hash": "68922c34db94",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/land_3.mp3": {
+   "url": "/assets/audio/sfx/land_3.mp3",
+   "bytes": 4120,
+   "hash": "4873c0989199",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/gear_1.mp3": {
+   "url": "/assets/audio/sfx/gear_1.mp3",
+   "bytes": 4120,
+   "hash": "54a837c1f482",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/gear_2.mp3": {
+   "url": "/assets/audio/sfx/gear_2.mp3",
+   "bytes": 4120,
+   "hash": "29d72b35b5d0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/gear_3.mp3": {
+   "url": "/assets/audio/sfx/gear_3.mp3",
+   "bytes": 4120,
+   "hash": "2c77260a2984",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/gear_4.mp3": {
+   "url": "/assets/audio/sfx/gear_4.mp3",
+   "bytes": 4120,
+   "hash": "20628ecaf8d2",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/slide_scrape_1.mp3": {
+   "url": "/assets/audio/sfx/slide_scrape_1.mp3",
+   "bytes": 10076,
+   "hash": "1d43b47345e3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/slide_scrape_2.mp3": {
+   "url": "/assets/audio/sfx/slide_scrape_2.mp3",
+   "bytes": 10076,
+   "hash": "4e36a4f7d45f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/vault_1.mp3": {
+   "url": "/assets/audio/sfx/vault_1.mp3",
+   "bytes": 6941,
+   "hash": "93e22d08c55b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/vault_2.mp3": {
+   "url": "/assets/audio/sfx/vault_2.mp3",
+   "bytes": 6941,
+   "hash": "4f23df01a727",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_concrete_1.mp3": {
+   "url": "/assets/audio/sfx/impact_concrete_1.mp3",
+   "bytes": 3807,
+   "hash": "aefbf884dbee",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_concrete_2.mp3": {
+   "url": "/assets/audio/sfx/impact_concrete_2.mp3",
+   "bytes": 3180,
+   "hash": "56e4bf9fec2a",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_concrete_3.mp3": {
+   "url": "/assets/audio/sfx/impact_concrete_3.mp3",
+   "bytes": 3807,
+   "hash": "efc872c619cc",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_concrete_4.mp3": {
+   "url": "/assets/audio/sfx/impact_concrete_4.mp3",
+   "bytes": 3180,
+   "hash": "328528925fe3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_asphalt_1.mp3": {
+   "url": "/assets/audio/sfx/impact_asphalt_1.mp3",
+   "bytes": 2239,
+   "hash": "395684ada8e0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_asphalt_2.mp3": {
+   "url": "/assets/audio/sfx/impact_asphalt_2.mp3",
+   "bytes": 2239,
+   "hash": "25de33be0523",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_asphalt_3.mp3": {
+   "url": "/assets/audio/sfx/impact_asphalt_3.mp3",
+   "bytes": 2239,
+   "hash": "d99f4cc035ba",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_metal_1.mp3": {
+   "url": "/assets/audio/sfx/impact_metal_1.mp3",
+   "bytes": 7568,
+   "hash": "d64b686b3475",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_metal_2.mp3": {
+   "url": "/assets/audio/sfx/impact_metal_2.mp3",
+   "bytes": 7568,
+   "hash": "36a7e96984dd",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_metal_3.mp3": {
+   "url": "/assets/audio/sfx/impact_metal_3.mp3",
+   "bytes": 7568,
+   "hash": "5b21c5f098bc",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_metal_4.mp3": {
+   "url": "/assets/audio/sfx/impact_metal_4.mp3",
+   "bytes": 7568,
+   "hash": "146a6da59181",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_glass_1.mp3": {
+   "url": "/assets/audio/sfx/impact_glass_1.mp3",
+   "bytes": 6314,
+   "hash": "0ca490c47e31",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_glass_2.mp3": {
+   "url": "/assets/audio/sfx/impact_glass_2.mp3",
+   "bytes": 5687,
+   "hash": "324b492b21d9",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_glass_3.mp3": {
+   "url": "/assets/audio/sfx/impact_glass_3.mp3",
+   "bytes": 5687,
+   "hash": "1672727a5160",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_dirt_1.mp3": {
+   "url": "/assets/audio/sfx/impact_dirt_1.mp3",
+   "bytes": 4120,
+   "hash": "763bce199ab1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_dirt_2.mp3": {
+   "url": "/assets/audio/sfx/impact_dirt_2.mp3",
+   "bytes": 4120,
+   "hash": "4e019b4e0c1b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_dirt_3.mp3": {
+   "url": "/assets/audio/sfx/impact_dirt_3.mp3",
+   "bytes": 4120,
+   "hash": "8797540c16ac",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_wood_1.mp3": {
+   "url": "/assets/audio/sfx/impact_wood_1.mp3",
+   "bytes": 3180,
+   "hash": "ccd57cc44ea0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_wood_2.mp3": {
+   "url": "/assets/audio/sfx/impact_wood_2.mp3",
+   "bytes": 3180,
+   "hash": "6653ab122cd8",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_wood_3.mp3": {
+   "url": "/assets/audio/sfx/impact_wood_3.mp3",
+   "bytes": 3180,
+   "hash": "dd1f88099da8",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_foliage_1.mp3": {
+   "url": "/assets/audio/sfx/impact_foliage_1.mp3",
+   "bytes": 5374,
+   "hash": "755ee35a9a8d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_foliage_2.mp3": {
+   "url": "/assets/audio/sfx/impact_foliage_2.mp3",
+   "bytes": 5374,
+   "hash": "1eb2975534b4",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_foliage_3.mp3": {
+   "url": "/assets/audio/sfx/impact_foliage_3.mp3",
+   "bytes": 5374,
+   "hash": "14c4816fffc2",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_water_1.mp3": {
+   "url": "/assets/audio/sfx/impact_water_1.mp3",
+   "bytes": 5374,
+   "hash": "cf612a314aa7",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_water_2.mp3": {
+   "url": "/assets/audio/sfx/impact_water_2.mp3",
+   "bytes": 5374,
+   "hash": "1b003860a93c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_flesh_1.mp3": {
+   "url": "/assets/audio/sfx/impact_flesh_1.mp3",
+   "bytes": 2866,
+   "hash": "d13869ae9064",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_flesh_2.mp3": {
+   "url": "/assets/audio/sfx/impact_flesh_2.mp3",
+   "bytes": 2866,
+   "hash": "c3fe6b83b3b5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_flesh_3.mp3": {
+   "url": "/assets/audio/sfx/impact_flesh_3.mp3",
+   "bytes": 2866,
+   "hash": "f67ffa55ea49",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/impact_flesh_4.mp3": {
+   "url": "/assets/audio/sfx/impact_flesh_4.mp3",
+   "bytes": 2866,
+   "hash": "6198ba6bc46f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/whiz_1.mp3": {
+   "url": "/assets/audio/sfx/whiz_1.mp3",
+   "bytes": 3180,
+   "hash": "05210aa0d3f3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/whiz_2.mp3": {
+   "url": "/assets/audio/sfx/whiz_2.mp3",
+   "bytes": 3180,
+   "hash": "72577bf4a9f8",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/whiz_3.mp3": {
+   "url": "/assets/audio/sfx/whiz_3.mp3",
+   "bytes": 3180,
+   "hash": "573ab98ef077",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/hit_marker_1.mp3": {
+   "url": "/assets/audio/sfx/hit_marker_1.mp3",
+   "bytes": 1299,
+   "hash": "b7bd64909e4a",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/head_marker_1.mp3": {
+   "url": "/assets/audio/sfx/head_marker_1.mp3",
+   "bytes": 2239,
+   "hash": "2cbab2931c77",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/kill_marker_1.mp3": {
+   "url": "/assets/audio/sfx/kill_marker_1.mp3",
+   "bytes": 6001,
+   "hash": "e17411a167b5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/hurt_1.mp3": {
+   "url": "/assets/audio/sfx/hurt_1.mp3",
+   "bytes": 4120,
+   "hash": "6fd1d1dd2652",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/hurt_2.mp3": {
+   "url": "/assets/audio/sfx/hurt_2.mp3",
+   "bytes": 4120,
+   "hash": "77b0f3829aaf",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/hurt_3.mp3": {
+   "url": "/assets/audio/sfx/hurt_3.mp3",
+   "bytes": 4120,
+   "hash": "2cb2fb51f9d5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/low_health_1.mp3": {
+   "url": "/assets/audio/sfx/low_health_1.mp3",
+   "bytes": 12584,
+   "hash": "2519f97a830b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/explosion_1.mp3": {
+   "url": "/assets/audio/sfx/explosion_1.mp3",
+   "bytes": 38602,
+   "hash": "63a806a7da77",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/explosion_2.mp3": {
+   "url": "/assets/audio/sfx/explosion_2.mp3",
+   "bytes": 41110,
+   "hash": "ec743a7c2d47",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/explosion_far_1.mp3": {
+   "url": "/assets/audio/sfx/explosion_far_1.mp3",
+   "bytes": 69008,
+   "hash": "7f90013562dc",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/grenade_bounce_1.mp3": {
+   "url": "/assets/audio/sfx/grenade_bounce_1.mp3",
+   "bytes": 2866,
+   "hash": "cf35da3d9d47",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/grenade_bounce_2.mp3": {
+   "url": "/assets/audio/sfx/grenade_bounce_2.mp3",
+   "bytes": 2866,
+   "hash": "a45af828430d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/grenade_bounce_3.mp3": {
+   "url": "/assets/audio/sfx/grenade_bounce_3.mp3",
+   "bytes": 2866,
+   "hash": "9395c81c73bc",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/grenade_pin_1.mp3": {
+   "url": "/assets/audio/sfx/grenade_pin_1.mp3",
+   "bytes": 4120,
+   "hash": "5b1a25d327eb",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/melee_swing_1.mp3": {
+   "url": "/assets/audio/sfx/melee_swing_1.mp3",
+   "bytes": 4747,
+   "hash": "0caf2f36372b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/melee_swing_2.mp3": {
+   "url": "/assets/audio/sfx/melee_swing_2.mp3",
+   "bytes": 4747,
+   "hash": "5678c5d13fd8",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/melee_swing_3.mp3": {
+   "url": "/assets/audio/sfx/melee_swing_3.mp3",
+   "bytes": 4747,
+   "hash": "cfb554e721ca",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/melee_hit_1.mp3": {
+   "url": "/assets/audio/sfx/melee_hit_1.mp3",
+   "bytes": 2866,
+   "hash": "d424796c0cad",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/melee_hit_2.mp3": {
+   "url": "/assets/audio/sfx/melee_hit_2.mp3",
+   "bytes": 2866,
+   "hash": "46e13a3ff3a1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bat_charge_1.mp3": {
+   "url": "/assets/audio/sfx/bat_charge_1.mp3",
+   "bytes": 10076,
+   "hash": "71d8026ba93c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/cloak_on_1.mp3": {
+   "url": "/assets/audio/sfx/cloak_on_1.mp3",
+   "bytes": 13211,
+   "hash": "5b53112993cd",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/cloak_off_1.mp3": {
+   "url": "/assets/audio/sfx/cloak_off_1.mp3",
+   "bytes": 7568,
+   "hash": "6eefa904f700",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/dash_1.mp3": {
+   "url": "/assets/audio/sfx/dash_1.mp3",
+   "bytes": 4747,
+   "hash": "eb74a171dd62",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/drone_loop_1.mp3": {
+   "url": "/assets/audio/sfx/drone_loop_1.mp3",
+   "bytes": 24496,
+   "hash": "3b90cfa3c373",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/drone_pulse_1.mp3": {
+   "url": "/assets/audio/sfx/drone_pulse_1.mp3",
+   "bytes": 14465,
+   "hash": "e823e8fb95a7",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_deploy_1.mp3": {
+   "url": "/assets/audio/sfx/barricade_deploy_1.mp3",
+   "bytes": 20421,
+   "hash": "2a7173e1cf64",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_hit_1.mp3": {
+   "url": "/assets/audio/sfx/barricade_hit_1.mp3",
+   "bytes": 7568,
+   "hash": "fbf7879dbfb6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_hit_2.mp3": {
+   "url": "/assets/audio/sfx/barricade_hit_2.mp3",
+   "bytes": 7568,
+   "hash": "ef387c433525",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_hit_3.mp3": {
+   "url": "/assets/audio/sfx/barricade_hit_3.mp3",
+   "bytes": 7568,
+   "hash": "13c8b3ae6e8f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ability_ready_1.mp3": {
+   "url": "/assets/audio/sfx/ability_ready_1.mp3",
+   "bytes": 6941,
+   "hash": "f93ea15e87fe",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ui_click_1.mp3": {
+   "url": "/assets/audio/sfx/ui_click_1.mp3",
+   "bytes": 985,
+   "hash": "aaed7c518f69",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/amb_traffic_1.mp3": {
+   "url": "/assets/audio/sfx/amb_traffic_1.mp3",
+   "bytes": 310066,
+   "hash": "9af34b3df617",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/amb_birds_1.mp3": {
+   "url": "/assets/audio/sfx/amb_birds_1.mp3",
+   "bytes": 240476,
+   "hash": "0a515bcc81f5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/amb_rain_1.mp3": {
+   "url": "/assets/audio/sfx/amb_rain_1.mp3",
+   "bytes": 144554,
+   "hash": "9b0e293b604c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/horn_auto_1.mp3": {
+   "url": "/assets/audio/sfx/horn_auto_1.mp3",
+   "bytes": 8509,
+   "hash": "2ea123fa9c69",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/horn_auto_2.mp3": {
+   "url": "/assets/audio/sfx/horn_auto_2.mp3",
+   "bytes": 8509,
+   "hash": "77d5d51bff0d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/horn_auto_3.mp3": {
+   "url": "/assets/audio/sfx/horn_auto_3.mp3",
+   "bytes": 2553,
+   "hash": "f9c60bbb71cd",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/horn_taxi_1.mp3": {
+   "url": "/assets/audio/sfx/horn_taxi_1.mp3",
+   "bytes": 6628,
+   "hash": "f08899d4e411",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/horn_taxi_2.mp3": {
+   "url": "/assets/audio/sfx/horn_taxi_2.mp3",
+   "bytes": 6001,
+   "hash": "e57239b0d2bf",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/horn_taxi_3.mp3": {
+   "url": "/assets/audio/sfx/horn_taxi_3.mp3",
+   "bytes": 9136,
+   "hash": "5dee1e1ee65e",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/metro_pass_1.mp3": {
+   "url": "/assets/audio/sfx/metro_pass_1.mp3",
+   "bytes": 167438,
+   "hash": "a457a84ff8c5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/temple_bell_1.mp3": {
+   "url": "/assets/audio/sfx/temple_bell_1.mp3",
+   "bytes": 60545,
+   "hash": "f3655e12b819",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/temple_bell_2.mp3": {
+   "url": "/assets/audio/sfx/temple_bell_2.mp3",
+   "bytes": 60545,
+   "hash": "bae7d490068c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/conch_1.mp3": {
+   "url": "/assets/audio/sfx/conch_1.mp3",
+   "bytes": 41110,
+   "hash": "68df95b24b7f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/music_drone_1.mp3": {
+   "url": "/assets/audio/sfx/music_drone_1.mp3",
+   "bytes": 384358,
+   "hash": "41b3cb578ff9",
+   "kind": "audio_sfx"
+  },
+  "audio/voice_meta.json": {
+   "url": "/assets/audio/voice_meta.json",
+   "bytes": 30617,
+   "hash": "31702880806d",
+   "kind": "json"
+  },
+  "audio/voice/ananya_ability_1.mp3": {
+   "url": "/assets/audio/voice/ananya_ability_1.mp3",
+   "bytes": 9658,
+   "hash": "e004a72f874e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_ability_2.mp3": {
+   "url": "/assets/audio/voice/ananya_ability_2.mp3",
+   "bytes": 18435,
+   "hash": "a19b748445ef",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/ananya_enemySpotted_1.mp3",
+   "bytes": 16554,
+   "hash": "8da92c0cba9b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/ananya_enemySpotted_2.mp3",
+   "bytes": 13001,
+   "hash": "cc81ab55bbff",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_enemySpotted_3.mp3": {
+   "url": "/assets/audio/voice/ananya_enemySpotted_3.mp3",
+   "bytes": 17390,
+   "hash": "8c6b0750d4fd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_hit_1.mp3": {
+   "url": "/assets/audio/voice/ananya_hit_1.mp3",
+   "bytes": 6523,
+   "hash": "b82a8a18d44f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_hit_2.mp3": {
+   "url": "/assets/audio/voice/ananya_hit_2.mp3",
+   "bytes": 14882,
+   "hash": "7a99a0c5b3a5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_hit_3.mp3": {
+   "url": "/assets/audio/voice/ananya_hit_3.mp3",
+   "bytes": 16136,
+   "hash": "c5abe4c3b306",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_kill_1.mp3": {
+   "url": "/assets/audio/voice/ananya_kill_1.mp3",
+   "bytes": 10285,
+   "hash": "9e9fd96745cf",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_kill_2.mp3": {
+   "url": "/assets/audio/voice/ananya_kill_2.mp3",
+   "bytes": 10076,
+   "hash": "612ccd6b1ee4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_kill_3.mp3": {
+   "url": "/assets/audio/voice/ananya_kill_3.mp3",
+   "bytes": 7359,
+   "hash": "79aec67a355b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_kill_4.mp3": {
+   "url": "/assets/audio/voice/ananya_kill_4.mp3",
+   "bytes": 16345,
+   "hash": "596fb2bc9a5b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/ananya_lowAmmo_1.mp3",
+   "bytes": 8195,
+   "hash": "06e8d4b71b2d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/ananya_lowAmmo_2.mp3",
+   "bytes": 17181,
+   "hash": "2171b4e117ff",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/ananya_lowHealth_1.mp3",
+   "bytes": 15091,
+   "hash": "bd46bf1fecdf",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/ananya_lowHealth_2.mp3",
+   "bytes": 8195,
+   "hash": "5b41fa847bf2",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/ananya_multiKill_1.mp3",
+   "bytes": 13837,
+   "hash": "6b3f7abb3012",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/ananya_multiKill_2.mp3",
+   "bytes": 13210,
+   "hash": "5e94876702b5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_reload_1.mp3": {
+   "url": "/assets/audio/voice/ananya_reload_1.mp3",
+   "bytes": 11956,
+   "hash": "06271bd53241",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_reload_2.mp3": {
+   "url": "/assets/audio/voice/ananya_reload_2.mp3",
+   "bytes": 13837,
+   "hash": "1b72bf2714a5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_reload_3.mp3": {
+   "url": "/assets/audio/voice/ananya_reload_3.mp3",
+   "bytes": 14882,
+   "hash": "1fd5ccadcb5f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/ananya_roundLose_1.mp3",
+   "bytes": 12165,
+   "hash": "1de4b0b244c0",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/ananya_roundLose_2.mp3",
+   "bytes": 10493,
+   "hash": "794e51b8fb62",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/ananya_roundWin_1.mp3",
+   "bytes": 14882,
+   "hash": "2aaf3996a2db",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/ananya_roundWin_2.mp3",
+   "bytes": 20107,
+   "hash": "7529bc9fb4cd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_spawn_1.mp3": {
+   "url": "/assets/audio/voice/ananya_spawn_1.mp3",
+   "bytes": 17808,
+   "hash": "15cf7eedbed0",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_spawn_2.mp3": {
+   "url": "/assets/audio/voice/ananya_spawn_2.mp3",
+   "bytes": 15509,
+   "hash": "eaf21b1637c6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_spawn_3.mp3": {
+   "url": "/assets/audio/voice/ananya_spawn_3.mp3",
+   "bytes": 15091,
+   "hash": "29e7cddacfc6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/ananya_teammateDown_1.mp3",
+   "bytes": 14046,
+   "hash": "04351b524cc8",
+   "kind": "audio_voice"
+  },
+  "audio/voice/ananya_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/ananya_teammateDown_2.mp3",
+   "bytes": 12583,
+   "hash": "17e6f07ca21e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_ananya_bikram.mp3": {
+   "url": "/assets/audio/voice/banter_ananya_bikram.mp3",
+   "bytes": 27630,
+   "hash": "53aa20b9e8cc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_ananya_bikram_reply.mp3": {
+   "url": "/assets/audio/voice/banter_ananya_bikram_reply.mp3",
+   "bytes": 19062,
+   "hash": "71492da510c1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_bikram_joy.mp3": {
+   "url": "/assets/audio/voice/banter_bikram_joy.mp3",
+   "bytes": 20525,
+   "hash": "622bde3e94d4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_bikram_joy_reply.mp3": {
+   "url": "/assets/audio/voice/banter_bikram_joy_reply.mp3",
+   "bytes": 21151,
+   "hash": "fdf38ac6ada1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_joy_ananya.mp3": {
+   "url": "/assets/audio/voice/banter_joy_ananya.mp3",
+   "bytes": 16763,
+   "hash": "b23e8ec972e8",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_joy_ananya_reply.mp3": {
+   "url": "/assets/audio/voice/banter_joy_ananya_reply.mp3",
+   "bytes": 18226,
+   "hash": "cc00ef142e41",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_joy_riya.mp3": {
+   "url": "/assets/audio/voice/banter_joy_riya.mp3",
+   "bytes": 15718,
+   "hash": "1eb4396a9757",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_joy_riya_reply.mp3": {
+   "url": "/assets/audio/voice/banter_joy_riya_reply.mp3",
+   "bytes": 18644,
+   "hash": "b0847127a210",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_riya_ananya.mp3": {
+   "url": "/assets/audio/voice/banter_riya_ananya.mp3",
+   "bytes": 17181,
+   "hash": "0fd6df655efd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_riya_ananya_reply.mp3": {
+   "url": "/assets/audio/voice/banter_riya_ananya_reply.mp3",
+   "bytes": 16763,
+   "hash": "4ca41d4969f5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_riya_bikram.mp3": {
+   "url": "/assets/audio/voice/banter_riya_bikram.mp3",
+   "bytes": 19898,
+   "hash": "a10c2427f151",
+   "kind": "audio_voice"
+  },
+  "audio/voice/banter_riya_bikram_reply.mp3": {
+   "url": "/assets/audio/voice/banter_riya_bikram_reply.mp3",
+   "bytes": 24077,
+   "hash": "49234d6a9679",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_ability_1.mp3": {
+   "url": "/assets/audio/voice/bikram_ability_1.mp3",
+   "bytes": 6941,
+   "hash": "999f70fe354d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_ability_2.mp3": {
+   "url": "/assets/audio/voice/bikram_ability_2.mp3",
+   "bytes": 15091,
+   "hash": "cfc3397534b4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/bikram_enemySpotted_1.mp3",
+   "bytes": 11956,
+   "hash": "ebdc84fb83b2",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/bikram_enemySpotted_2.mp3",
+   "bytes": 15300,
+   "hash": "583bea22b0e1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_enemySpotted_3.mp3": {
+   "url": "/assets/audio/voice/bikram_enemySpotted_3.mp3",
+   "bytes": 9658,
+   "hash": "fd190fa0cbb3",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_hit_1.mp3": {
+   "url": "/assets/audio/voice/bikram_hit_1.mp3",
+   "bytes": 12165,
+   "hash": "665a483c56c1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_hit_2.mp3": {
+   "url": "/assets/audio/voice/bikram_hit_2.mp3",
+   "bytes": 8822,
+   "hash": "44e223c11fbf",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_hit_3.mp3": {
+   "url": "/assets/audio/voice/bikram_hit_3.mp3",
+   "bytes": 3179,
+   "hash": "dda496def3eb",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_kill_1.mp3": {
+   "url": "/assets/audio/voice/bikram_kill_1.mp3",
+   "bytes": 9240,
+   "hash": "16866e18a05c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_kill_2.mp3": {
+   "url": "/assets/audio/voice/bikram_kill_2.mp3",
+   "bytes": 10911,
+   "hash": "9685fcfafd57",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_kill_3.mp3": {
+   "url": "/assets/audio/voice/bikram_kill_3.mp3",
+   "bytes": 8195,
+   "hash": "cc00e63539d9",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_kill_4.mp3": {
+   "url": "/assets/audio/voice/bikram_kill_4.mp3",
+   "bytes": 6941,
+   "hash": "83d59aca2fc6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/bikram_lowAmmo_1.mp3",
+   "bytes": 15718,
+   "hash": "7c3c1586e719",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/bikram_lowAmmo_2.mp3",
+   "bytes": 10493,
+   "hash": "b385412f486b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/bikram_lowHealth_1.mp3",
+   "bytes": 12792,
+   "hash": "fb8e9cb212eb",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/bikram_lowHealth_2.mp3",
+   "bytes": 13628,
+   "hash": "36e3f887090a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/bikram_multiKill_1.mp3",
+   "bytes": 18435,
+   "hash": "0a3233849a2d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/bikram_multiKill_2.mp3",
+   "bytes": 13837,
+   "hash": "36fb6b920bb2",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_reload_1.mp3": {
+   "url": "/assets/audio/voice/bikram_reload_1.mp3",
+   "bytes": 15300,
+   "hash": "03974058fbbf",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_reload_2.mp3": {
+   "url": "/assets/audio/voice/bikram_reload_2.mp3",
+   "bytes": 13419,
+   "hash": "cbe8aee58638",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_reload_3.mp3": {
+   "url": "/assets/audio/voice/bikram_reload_3.mp3",
+   "bytes": 12583,
+   "hash": "74e2caaf43e1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/bikram_roundLose_1.mp3",
+   "bytes": 13419,
+   "hash": "899a8b2a4a42",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/bikram_roundLose_2.mp3",
+   "bytes": 12583,
+   "hash": "ef5991659df6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/bikram_roundWin_1.mp3",
+   "bytes": 16763,
+   "hash": "4f1132775d88",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/bikram_roundWin_2.mp3",
+   "bytes": 15091,
+   "hash": "d3e7e5e1e48f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_spawn_1.mp3": {
+   "url": "/assets/audio/voice/bikram_spawn_1.mp3",
+   "bytes": 15927,
+   "hash": "d1289890ce0c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_spawn_2.mp3": {
+   "url": "/assets/audio/voice/bikram_spawn_2.mp3",
+   "bytes": 22823,
+   "hash": "29526effa873",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_spawn_3.mp3": {
+   "url": "/assets/audio/voice/bikram_spawn_3.mp3",
+   "bytes": 9449,
+   "hash": "7331bd98fd22",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/bikram_teammateDown_1.mp3",
+   "bytes": 12374,
+   "hash": "888ee654867e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bikram_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/bikram_teammateDown_2.mp3",
+   "bytes": 13001,
+   "hash": "6c4c0a04ef1f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_ability_1.mp3": {
+   "url": "/assets/audio/voice/joy_ability_1.mp3",
+   "bytes": 18435,
+   "hash": "df07e0bdb61f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_ability_2.mp3": {
+   "url": "/assets/audio/voice/joy_ability_2.mp3",
+   "bytes": 3388,
+   "hash": "1c0390a4190d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/joy_enemySpotted_1.mp3",
+   "bytes": 11538,
+   "hash": "ee15799a6e06",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/joy_enemySpotted_2.mp3",
+   "bytes": 14673,
+   "hash": "5f60b4671cbe",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_enemySpotted_3.mp3": {
+   "url": "/assets/audio/voice/joy_enemySpotted_3.mp3",
+   "bytes": 14673,
+   "hash": "4043da960871",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_hit_1.mp3": {
+   "url": "/assets/audio/voice/joy_hit_1.mp3",
+   "bytes": 9031,
+   "hash": "f272624897a4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_hit_2.mp3": {
+   "url": "/assets/audio/voice/joy_hit_2.mp3",
+   "bytes": 5060,
+   "hash": "e0ab947d79bd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_hit_3.mp3": {
+   "url": "/assets/audio/voice/joy_hit_3.mp3",
+   "bytes": 10911,
+   "hash": "637b46d5e123",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_kill_1.mp3": {
+   "url": "/assets/audio/voice/joy_kill_1.mp3",
+   "bytes": 8404,
+   "hash": "a7246382405f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_kill_2.mp3": {
+   "url": "/assets/audio/voice/joy_kill_2.mp3",
+   "bytes": 9449,
+   "hash": "e48c03f5ba81",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_kill_3.mp3": {
+   "url": "/assets/audio/voice/joy_kill_3.mp3",
+   "bytes": 6105,
+   "hash": "77e12c6dfb46",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_kill_4.mp3": {
+   "url": "/assets/audio/voice/joy_kill_4.mp3",
+   "bytes": 12374,
+   "hash": "2539526c50e3",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/joy_lowAmmo_1.mp3",
+   "bytes": 10702,
+   "hash": "73209b096ec7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/joy_lowAmmo_2.mp3",
+   "bytes": 15718,
+   "hash": "fa2d2f8595c5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/joy_lowHealth_1.mp3",
+   "bytes": 11538,
+   "hash": "475bb96cedbe",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/joy_lowHealth_2.mp3",
+   "bytes": 15927,
+   "hash": "ec6f3b936e89",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/joy_multiKill_1.mp3",
+   "bytes": 15509,
+   "hash": "1ba500fc5adb",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/joy_multiKill_2.mp3",
+   "bytes": 14882,
+   "hash": "0b2c95ac0b6b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_reload_1.mp3": {
+   "url": "/assets/audio/voice/joy_reload_1.mp3",
+   "bytes": 13837,
+   "hash": "279d65ec38e1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_reload_2.mp3": {
+   "url": "/assets/audio/voice/joy_reload_2.mp3",
+   "bytes": 13628,
+   "hash": "698adea0a9f7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_reload_3.mp3": {
+   "url": "/assets/audio/voice/joy_reload_3.mp3",
+   "bytes": 9658,
+   "hash": "eade82d04005",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/joy_roundLose_1.mp3",
+   "bytes": 13837,
+   "hash": "df97db9896bc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/joy_roundLose_2.mp3",
+   "bytes": 13210,
+   "hash": "a05b7a5363cd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/joy_roundWin_1.mp3",
+   "bytes": 17390,
+   "hash": "2d42c555a238",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/joy_roundWin_2.mp3",
+   "bytes": 15300,
+   "hash": "7c88a3d3f560",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_spawn_1.mp3": {
+   "url": "/assets/audio/voice/joy_spawn_1.mp3",
+   "bytes": 14046,
+   "hash": "3b607eafaf9b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_spawn_2.mp3": {
+   "url": "/assets/audio/voice/joy_spawn_2.mp3",
+   "bytes": 15927,
+   "hash": "6a52c429826f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_spawn_3.mp3": {
+   "url": "/assets/audio/voice/joy_spawn_3.mp3",
+   "bytes": 9449,
+   "hash": "2bfaaafde559",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/joy_teammateDown_1.mp3",
+   "bytes": 13210,
+   "hash": "915a01668ada",
+   "kind": "audio_voice"
+  },
+  "audio/voice/joy_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/joy_teammateDown_2.mp3",
+   "bytes": 11329,
+   "hash": "dfbade80cd8f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_ability_1.mp3": {
+   "url": "/assets/audio/voice/riya_ability_1.mp3",
+   "bytes": 4851,
+   "hash": "f79e0ce4a713",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_ability_2.mp3": {
+   "url": "/assets/audio/voice/riya_ability_2.mp3",
+   "bytes": 14673,
+   "hash": "33ea6578855d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/riya_enemySpotted_1.mp3",
+   "bytes": 19271,
+   "hash": "00b9104726e8",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/riya_enemySpotted_2.mp3",
+   "bytes": 10076,
+   "hash": "b4c06b6cce25",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_enemySpotted_3.mp3": {
+   "url": "/assets/audio/voice/riya_enemySpotted_3.mp3",
+   "bytes": 6523,
+   "hash": "87c612f72a9b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_hit_1.mp3": {
+   "url": "/assets/audio/voice/riya_hit_1.mp3",
+   "bytes": 9031,
+   "hash": "681105b4b37a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_hit_2.mp3": {
+   "url": "/assets/audio/voice/riya_hit_2.mp3",
+   "bytes": 11747,
+   "hash": "1fed6c4e7863",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_hit_3.mp3": {
+   "url": "/assets/audio/voice/riya_hit_3.mp3",
+   "bytes": 5687,
+   "hash": "d778c0769d18",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_kill_1.mp3": {
+   "url": "/assets/audio/voice/riya_kill_1.mp3",
+   "bytes": 9240,
+   "hash": "5956abd126cc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_kill_2.mp3": {
+   "url": "/assets/audio/voice/riya_kill_2.mp3",
+   "bytes": 12583,
+   "hash": "efa99bb81052",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_kill_3.mp3": {
+   "url": "/assets/audio/voice/riya_kill_3.mp3",
+   "bytes": 13001,
+   "hash": "23d0293ea4e7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_kill_4.mp3": {
+   "url": "/assets/audio/voice/riya_kill_4.mp3",
+   "bytes": 3806,
+   "hash": "73f17327f382",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/riya_lowAmmo_1.mp3",
+   "bytes": 7150,
+   "hash": "2a7de18935b1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/riya_lowAmmo_2.mp3",
+   "bytes": 9031,
+   "hash": "6e9dc146a24a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/riya_lowHealth_1.mp3",
+   "bytes": 12583,
+   "hash": "f0ca405f550b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/riya_lowHealth_2.mp3",
+   "bytes": 9031,
+   "hash": "030964d7fa01",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/riya_multiKill_1.mp3",
+   "bytes": 19062,
+   "hash": "614c68982469",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/riya_multiKill_2.mp3",
+   "bytes": 6105,
+   "hash": "4236728c550e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_reload_1.mp3": {
+   "url": "/assets/audio/voice/riya_reload_1.mp3",
+   "bytes": 11747,
+   "hash": "9c158dcea5a1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_reload_2.mp3": {
+   "url": "/assets/audio/voice/riya_reload_2.mp3",
+   "bytes": 13001,
+   "hash": "08a78e983a67",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_reload_3.mp3": {
+   "url": "/assets/audio/voice/riya_reload_3.mp3",
+   "bytes": 10911,
+   "hash": "599ac4b22714",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/riya_roundLose_1.mp3",
+   "bytes": 12374,
+   "hash": "dd1c2b157842",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/riya_roundLose_2.mp3",
+   "bytes": 9449,
+   "hash": "c4f87c47e18f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/riya_roundWin_1.mp3",
+   "bytes": 14255,
+   "hash": "f143097d550a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/riya_roundWin_2.mp3",
+   "bytes": 6941,
+   "hash": "e51fafdfc116",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_spawn_1.mp3": {
+   "url": "/assets/audio/voice/riya_spawn_1.mp3",
+   "bytes": 17808,
+   "hash": "78f7119a50bd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_spawn_2.mp3": {
+   "url": "/assets/audio/voice/riya_spawn_2.mp3",
+   "bytes": 14673,
+   "hash": "68e13a7366c3",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_spawn_3.mp3": {
+   "url": "/assets/audio/voice/riya_spawn_3.mp3",
+   "bytes": 11538,
+   "hash": "cd230ee380d8",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/riya_teammateDown_1.mp3",
+   "bytes": 10076,
+   "hash": "22e25cf44bce",
+   "kind": "audio_voice"
+  },
+  "audio/voice/riya_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/riya_teammateDown_2.mp3",
+   "bytes": 10493,
+   "hash": "529dfff81d95",
+   "kind": "audio_voice"
+  }
+ },
+ "zones": [
+  {
+   "name": "zone_sw",
+   "minE": -250,
+   "maxE": -50,
+   "minN": -110,
+   "maxN": 97
+  },
+  {
+   "name": "zone_gate",
+   "minE": -50,
+   "maxE": 150,
+   "minN": -110,
+   "maxN": 97
+  },
+  {
+   "name": "zone_se",
+   "minE": 150,
+   "maxE": 350,
+   "minN": -110,
+   "maxN": 97
+  },
+  {
+   "name": "zone_w",
+   "minE": -250,
+   "maxE": -50,
+   "minN": 97,
+   "maxN": 303
+  },
+  {
+   "name": "zone_c",
+   "minE": -50,
+   "maxE": 150,
+   "minN": 97,
+   "maxN": 303
+  },
+  {
+   "name": "zone_e",
+   "minE": 150,
+   "maxE": 350,
+   "minN": 97,
+   "maxN": 303
+  },
+  {
+   "name": "zone_nw",
+   "minE": -250,
+   "maxE": -50,
+   "minN": 303,
+   "maxN": 510
+  },
+  {
+   "name": "zone_station",
+   "minE": -50,
+   "maxE": 150,
+   "minN": 303,
+   "maxN": 510
+  },
+  {
+   "name": "zone_ne",
+   "minE": 150,
+   "maxE": 350,
+   "minN": 303,
+   "maxN": 510
+  }
+ ],
+ "spawns": {
+  "A": [
+   -207.96,
+   29.23,
+   0
+  ],
+  "B": [
+   205.41,
+   43.66,
+   0.15
+  ]
+ },
+ "priority": {
+  "_note": "Load order. 'boot' blocks the loading screen; 'spawn' = materials, the spawn zone, the gate and props (also blocking); remaining zones stream in by distance from the spawn, skyline last.",
+  "spawnRadius": 120,
+  "streamConcurrency": 2,
+  "boot": [
+   "map/map_meta.json",
+   "map/colliders.glb",
+   "map/textures/materials.json"
+  ],
+  "characters": [
+   "characters/anims.glb",
+   "characters/anim_meta.json",
+   "characters/weapons.glb",
+   "characters/items.glb"
+  ]
+ },
+ "lods": {
+  "characters": {
+   "suffix": "_lod{n}",
+   "distances": [
+    0,
+    18,
+    45
+   ]
+  },
+  "gate": {
+   "nodes": [
+    "gate_LOD0",
+    "gate_LOD1",
+    "gate_LOD2"
+   ],
+   "distances": [
+    0,
+    220,
+    650
+   ]
+  },
+  "props": {
+   "auto": {
+    "levels": [
+     "auto",
+     "auto_LOD1",
+     "auto_LOD2"
+    ],
+    "tris": [
+     216,
+     108,
+     42
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 260
+   },
+   "barricade": {
+    "levels": [
+     "barricade",
+     "barricade_LOD1",
+     "barricade_LOD2"
+    ],
+    "tris": [
+     156,
+     62,
+     30
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 120
+   },
+   "bicycle": {
+    "levels": [
+     "bicycle"
+    ],
+    "tris": [
+     136
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 120
+   },
+   "bus": {
+    "levels": [
+     "bus",
+     "bus_LOD1",
+     "bus_LOD2"
+    ],
+    "tris": [
+     216,
+     108,
+     42
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 600
+   },
+   "bus_shelter": {
+    "levels": [
+     "bus_shelter"
+    ],
+    "tris": [
+     144
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 260
+   },
+   "car": {
+    "levels": [
+     "car",
+     "car_LOD1",
+     "car_LOD2"
+    ],
+    "tris": [
+     192,
+     96,
+     38
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 260
+   },
+   "erickshaw": {
+    "levels": [
+     "erickshaw",
+     "erickshaw_LOD1",
+     "erickshaw_LOD2"
+    ],
+    "tris": [
+     204,
+     102,
+     38
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 260
+   },
+   "hand_cart": {
+    "levels": [
+     "hand_cart",
+     "hand_cart_LOD1",
+     "hand_cart_LOD2"
+    ],
+    "tris": [
+     184,
+     92,
+     36
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 120
+   },
+   "hoarding_a": {
+    "levels": [
+     "hoarding_a"
+    ],
+    "tris": [
+     64
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "hoarding_b": {
+    "levels": [
+     "hoarding_b"
+    ],
+    "tris": [
+     64
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "hoarding_c": {
+    "levels": [
+     "hoarding_c"
+    ],
+    "tris": [
+     64
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "hoarding_d": {
+    "levels": [
+     "hoarding_d"
+    ],
+    "tris": [
+     64
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "manhole": {
+    "levels": [
+     "manhole"
+    ],
+    "tris": [
+     52
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 120
+   },
+   "railing": {
+    "levels": [
+     "railing"
+    ],
+    "tris": [
+     108
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 120
+   },
+   "shrub": {
+    "levels": [
+     "shrub"
+    ],
+    "tris": [
+     40
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 120
+   },
+   "signal": {
+    "levels": [
+     "signal",
+     "signal_LOD1",
+     "signal_LOD2"
+    ],
+    "tris": [
+     288,
+     144,
+     56
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 260
+   },
+   "stair_room": {
+    "levels": [
+     "stair_room"
+    ],
+    "tris": [
+     36
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 260
+   },
+   "street_sign": {
+    "levels": [
+     "street_sign"
+    ],
+    "tris": [
+     32
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 120
+   },
+   "streetlight": {
+    "levels": [
+     "streetlight"
+    ],
+    "tris": [
+     92
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 260
+   },
+   "taxi": {
+    "levels": [
+     "taxi",
+     "taxi_LOD1",
+     "taxi_LOD2"
+    ],
+    "tris": [
+     272,
+     148,
+     72
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 260
+   },
+   "tea_stall": {
+    "levels": [
+     "tea_stall",
+     "tea_stall_LOD1",
+     "tea_stall_LOD2"
+    ],
+    "tris": [
+     236,
+     118,
+     44
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     30,
+     70
+    ],
+    "cull": 260
+   },
+   "tree_gulmohar": {
+    "levels": [
+     "tree_gulmohar",
+     "tree_gulmohar_LOD1"
+    ],
+    "tris": [
+     232,
+     40
+    ],
+    "authored": true,
+    "distances": [
+     0,
+     90
+    ],
+    "cull": 600
+   },
+   "tree_neem": {
+    "levels": [
+     "tree_neem",
+     "tree_neem_LOD1"
+    ],
+    "tris": [
+     148,
+     40
+    ],
+    "authored": true,
+    "distances": [
+     0,
+     90
+    ],
+    "cull": 600
+   },
+   "tree_palm": {
+    "levels": [
+     "tree_palm",
+     "tree_palm_LOD1"
+    ],
+    "tris": [
+     156,
+     100
+    ],
+    "authored": true,
+    "distances": [
+     0,
+     90
+    ],
+    "cull": 600
+   },
+   "tree_rain": {
+    "levels": [
+     "tree_rain",
+     "tree_rain_LOD1"
+    ],
+    "tris": [
+     232,
+     40
+    ],
+    "authored": true,
+    "distances": [
+     0,
+     90
+    ],
+    "cull": 600
+   },
+   "water_tank": {
+    "levels": [
+     "water_tank"
+    ],
+    "tris": [
+     100
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 260
+   }
+  }
+ }
+}
