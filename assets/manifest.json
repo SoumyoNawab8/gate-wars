@@ -1,6 +1,6 @@
 {
- "version": "984f86971504",
- "generated": "2026-12-14T12:11:19.601Z",
+ "version": "a9f01134cd9e",
+ "generated": "2026-12-14T18:51:41.192Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -721,26 +721,26 @@
   },
   "characters/weapons.glb": {
    "url": "/assets/characters/weapons.glb",
-   "bytes": 453848,
-   "hash": "926929da486b",
+   "bytes": 773140,
+   "hash": "4f34e907b625",
    "kind": "kit"
   },
   "characters/items.glb": {
    "url": "/assets/characters/items.glb",
-   "bytes": 37972,
-   "hash": "5b9231c37dcd",
+   "bytes": 47344,
+   "hash": "7aeec791dc3a",
    "kind": "kit"
   },
   "characters/anims.glb": {
    "url": "/assets/characters/anims.glb",
-   "bytes": 3037892,
-   "hash": "0b61dc3c9aa6",
+   "bytes": 3197644,
+   "hash": "7619f85e662b",
    "kind": "anims"
   },
   "characters/anim_meta.json": {
    "url": "/assets/characters/anim_meta.json",
-   "bytes": 11294,
-   "hash": "b78ce3a83cac",
+   "bytes": 11760,
+   "hash": "b93dbadeb843",
    "kind": "json"
   },
   "characters/reload_paths.json": {
@@ -897,6 +897,216 @@
    "url": "/assets/audio/sfx/fire_shotgun_far_2.mp3",
    "bytes": 31704,
    "hash": "8806f379cea8",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_dmr_1.mp3": {
+   "url": "/assets/audio/sfx/fire_dmr_1.mp3",
+   "bytes": 15091,
+   "hash": "d720e20f7696",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_dmr_2.mp3": {
+   "url": "/assets/audio/sfx/fire_dmr_2.mp3",
+   "bytes": 14464,
+   "hash": "20575f619d73",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_dmr_3.mp3": {
+   "url": "/assets/audio/sfx/fire_dmr_3.mp3",
+   "bytes": 14150,
+   "hash": "1030555137fe",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_dmr_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_dmr_far_1.mp3",
+   "bytes": 29824,
+   "hash": "e15695d7af0c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_dmr_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_dmr_far_2.mp3",
+   "bytes": 28570,
+   "hash": "903bc59761f6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_heavy_1.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_heavy_1.mp3",
+   "bytes": 25122,
+   "hash": "883f9a7de62d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_heavy_2.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_heavy_2.mp3",
+   "bytes": 25122,
+   "hash": "8083452b2bae",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_heavy_3.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_heavy_3.mp3",
+   "bytes": 24495,
+   "hash": "423827cf4d19",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_heavy_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_heavy_far_1.mp3",
+   "bytes": 48945,
+   "hash": "da07b0971f3e",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_sniper_heavy_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_sniper_heavy_far_2.mp3",
+   "bytes": 51140,
+   "hash": "e932ee4fb61f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_heavy_1.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_heavy_1.mp3",
+   "bytes": 12269,
+   "hash": "3234eaf9ce38",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_heavy_2.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_heavy_2.mp3",
+   "bytes": 12583,
+   "hash": "b95788e4ded3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_heavy_3.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_heavy_3.mp3",
+   "bytes": 12896,
+   "hash": "204b86805428",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_heavy_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_heavy_far_1.mp3",
+   "bytes": 26062,
+   "hash": "425ee4ea308c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_rifle_heavy_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_rifle_heavy_far_2.mp3",
+   "bytes": 24808,
+   "hash": "4f63d7045bba",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pdw_1.mp3": {
+   "url": "/assets/audio/sfx/fire_pdw_1.mp3",
+   "bytes": 7881,
+   "hash": "b05ec19f6120",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pdw_2.mp3": {
+   "url": "/assets/audio/sfx/fire_pdw_2.mp3",
+   "bytes": 7881,
+   "hash": "10b845ee777b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pdw_3.mp3": {
+   "url": "/assets/audio/sfx/fire_pdw_3.mp3",
+   "bytes": 7567,
+   "hash": "27fb5dfe0f95",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pdw_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_pdw_far_1.mp3",
+   "bytes": 19479,
+   "hash": "7e85ce7389d7",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_pdw_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_pdw_far_2.mp3",
+   "bytes": 19166,
+   "hash": "c5a9062d166b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_auto_1.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_auto_1.mp3",
+   "bytes": 14150,
+   "hash": "83d9f0495688",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_auto_2.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_auto_2.mp3",
+   "bytes": 14150,
+   "hash": "225d99ce10e6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_auto_3.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_auto_3.mp3",
+   "bytes": 13210,
+   "hash": "d5e984df51e3",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_auto_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_auto_far_1.mp3",
+   "bytes": 27316,
+   "hash": "b956a05bc5de",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_shotgun_auto_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_shotgun_auto_far_2.mp3",
+   "bytes": 27943,
+   "hash": "81c2fe8c45fc",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_revolver_1.mp3": {
+   "url": "/assets/audio/sfx/fire_revolver_1.mp3",
+   "bytes": 12896,
+   "hash": "72a835962a77",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_revolver_2.mp3": {
+   "url": "/assets/audio/sfx/fire_revolver_2.mp3",
+   "bytes": 13523,
+   "hash": "9970d2a3e6d6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_revolver_3.mp3": {
+   "url": "/assets/audio/sfx/fire_revolver_3.mp3",
+   "bytes": 13837,
+   "hash": "be9efa7e4d97",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_revolver_far_1.mp3": {
+   "url": "/assets/audio/sfx/fire_revolver_far_1.mp3",
+   "bytes": 30137,
+   "hash": "846cff67c3af",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_revolver_far_2.mp3": {
+   "url": "/assets/audio/sfx/fire_revolver_far_2.mp3",
+   "bytes": 29510,
+   "hash": "128f8f0b624a",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/headshot_1.mp3": {
+   "url": "/assets/audio/sfx/headshot_1.mp3",
+   "bytes": 7254,
+   "hash": "53ca3c9b1bb1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/headshot_kill_1.mp3": {
+   "url": "/assets/audio/sfx/headshot_kill_1.mp3",
+   "bytes": 11642,
+   "hash": "10c57cf35f35",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_break_1.mp3": {
+   "url": "/assets/audio/sfx/barricade_break_1.mp3",
+   "bytes": 11015,
+   "hash": "1cb10a0a03bb",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_break_2.mp3": {
+   "url": "/assets/audio/sfx/barricade_break_2.mp3",
+   "bytes": 10075,
+   "hash": "a1065aab4b2c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/barricade_break_3.mp3": {
+   "url": "/assets/audio/sfx/barricade_break_3.mp3",
+   "bytes": 10389,
+   "hash": "a2f6aed4a13a",
    "kind": "audio_sfx"
   },
   "audio/sfx/fire_sniper_1.mp3": {
