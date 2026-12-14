@@ -1,6 +1,6 @@
 {
- "version": "7be08ece3aec",
- "generated": "2026-12-14T07:59:36.335Z",
+ "version": "984f86971504",
+ "generated": "2026-12-14T12:04:16.060Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -1407,6 +1407,30 @@
    "url": "/assets/audio/sfx/impact_metal_4.mp3",
    "bytes": 7567,
    "hash": "d8cd23127e31",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/glass_shatter_1.mp3": {
+   "url": "/assets/audio/sfx/glass_shatter_1.mp3",
+   "bytes": 9135,
+   "hash": "85451cb15fde",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/glass_shatter_2.mp3": {
+   "url": "/assets/audio/sfx/glass_shatter_2.mp3",
+   "bytes": 10702,
+   "hash": "21cf4182636b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/glass_shatter_3.mp3": {
+   "url": "/assets/audio/sfx/glass_shatter_3.mp3",
+   "bytes": 11329,
+   "hash": "6ed1f0d7bce1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/fire_loop_1.mp3": {
+   "url": "/assets/audio/sfx/fire_loop_1.mp3",
+   "bytes": 29197,
+   "hash": "c946a969271a",
    "kind": "audio_sfx"
   },
   "audio/sfx/impact_glass_1.mp3": {
