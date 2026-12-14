@@ -1,0 +1,1 @@
+import{Or as e,s as t}from"./index-uu3C5hGk.js";async function n(){return await t.init(),t.json(`map/${e.meta}`)}async function r(){await t.init();let n=await t.gltf(`map/${e.colliders}`);n.scene.updateMatrixWorld(!0);let r=[];return n.scene.traverse(e=>{e.isMesh&&r.push(e)}),r}export{n,r as t};
