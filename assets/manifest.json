@@ -1,6 +1,6 @@
 {
- "version": "a9f01134cd9e",
- "generated": "2026-12-14T18:51:41.192Z",
+ "version": "faea50843641",
+ "generated": "2026-12-14T19:30:15.543Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -77,12 +77,6 @@
    "hash": "5a4037558c6d",
    "kind": "json"
   },
-  "map/props.glb": {
-   "url": "/assets/map/props.glb",
-   "bytes": 702260,
-   "hash": "414773086b52",
-   "kind": "props"
-  },
   "map/colliders.glb": {
    "url": "/assets/map/colliders.glb",
    "bytes": 1054348,
@@ -95,16 +89,220 @@
    "hash": "164630e002bb",
    "kind": "json"
   },
-  "map/textures/materials.json": {
-   "url": "/assets/map/textures/materials.json",
-   "bytes": 5272,
-   "hash": "5032b71ab3c5",
-   "kind": "json"
-  },
   "map/pvs.json": {
    "url": "/assets/map/pvs.json",
    "bytes": 1889,
    "hash": "de251c46f9ae",
+   "kind": "json"
+  },
+  "map/ao/ao_zone_c.jpg": {
+   "url": "/assets/map/ao/ao_zone_c.ktx2",
+   "bytes": 407812,
+   "hash": "ee5fde0a5eba",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_e.jpg": {
+   "url": "/assets/map/ao/ao_zone_e.ktx2",
+   "bytes": 150320,
+   "hash": "6e8f8b19e039",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_gate.jpg": {
+   "url": "/assets/map/ao/ao_zone_gate.ktx2",
+   "bytes": 426481,
+   "hash": "dfa1cbb81b9c",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_ne.jpg": {
+   "url": "/assets/map/ao/ao_zone_ne.ktx2",
+   "bytes": 239454,
+   "hash": "639475512904",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_nw.jpg": {
+   "url": "/assets/map/ao/ao_zone_nw.ktx2",
+   "bytes": 380331,
+   "hash": "a2fe668d3b18",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_se.jpg": {
+   "url": "/assets/map/ao/ao_zone_se.ktx2",
+   "bytes": 381515,
+   "hash": "55e2c54c56be",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_station.jpg": {
+   "url": "/assets/map/ao/ao_zone_station.ktx2",
+   "bytes": 440097,
+   "hash": "5c5be364177b",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_sw.jpg": {
+   "url": "/assets/map/ao/ao_zone_sw.ktx2",
+   "bytes": 440331,
+   "hash": "6f47119bbdd7",
+   "kind": "tex_linear"
+  },
+  "map/ao/ao_zone_w.jpg": {
+   "url": "/assets/map/ao/ao_zone_w.ktx2",
+   "bytes": 426053,
+   "hash": "c49bb84ebad5",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/zone_sw.glb": {
+   "url": "/assets/maps/sectorv/zone_sw.glb",
+   "bytes": 103964,
+   "hash": "6eb225c6ba2a",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_s.glb": {
+   "url": "/assets/maps/sectorv/zone_s.glb",
+   "bytes": 57496,
+   "hash": "eb6383a304d4",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_se.glb": {
+   "url": "/assets/maps/sectorv/zone_se.glb",
+   "bytes": 84404,
+   "hash": "c3139026e16b",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_w.glb": {
+   "url": "/assets/maps/sectorv/zone_w.glb",
+   "bytes": 77484,
+   "hash": "050d676d424d",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_c.glb": {
+   "url": "/assets/maps/sectorv/zone_c.glb",
+   "bytes": 110412,
+   "hash": "4cbc92501aa6",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_e.glb": {
+   "url": "/assets/maps/sectorv/zone_e.glb",
+   "bytes": 52620,
+   "hash": "4374915bc77a",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_nw.glb": {
+   "url": "/assets/maps/sectorv/zone_nw.glb",
+   "bytes": 95592,
+   "hash": "487c1bf75d2b",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_n.glb": {
+   "url": "/assets/maps/sectorv/zone_n.glb",
+   "bytes": 108808,
+   "hash": "a4f99b44f502",
+   "kind": "env"
+  },
+  "maps/sectorv/zone_ne.glb": {
+   "url": "/assets/maps/sectorv/zone_ne.glb",
+   "bytes": 80496,
+   "hash": "78ec0f76ca72",
+   "kind": "env"
+  },
+  "maps/sectorv/skyline.glb": {
+   "url": "/assets/maps/sectorv/skyline.glb",
+   "bytes": 1239476,
+   "hash": "0645700a6cbd",
+   "kind": "env"
+  },
+  "maps/sectorv/gate.glb": {
+   "url": "/assets/maps/sectorv/gate.glb",
+   "bytes": 531888,
+   "hash": "70e900f6956a",
+   "kind": "env"
+  },
+  "maps/sectorv/facades.json": {
+   "url": "/assets/maps/sectorv/facades.json",
+   "bytes": 38593,
+   "hash": "bc847799f23a",
+   "kind": "json"
+  },
+  "maps/sectorv/colliders.glb": {
+   "url": "/assets/maps/sectorv/colliders.glb",
+   "bytes": 451264,
+   "hash": "2c34a6018e61",
+   "kind": "collider"
+  },
+  "maps/sectorv/map_meta.json": {
+   "url": "/assets/maps/sectorv/map_meta.json",
+   "bytes": 924154,
+   "hash": "eac701b10409",
+   "kind": "json"
+  },
+  "maps/sectorv/pvs.json": {
+   "url": "/assets/maps/sectorv/pvs.json",
+   "bytes": 1742,
+   "hash": "132a2da336a5",
+   "kind": "json"
+  },
+  "maps/sectorv/ao/ao_zone_c.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_c.ktx2",
+   "bytes": 386494,
+   "hash": "c26dc85e89f0",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_e.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_e.ktx2",
+   "bytes": 220501,
+   "hash": "6ea860a94ddb",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_n.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_n.ktx2",
+   "bytes": 399053,
+   "hash": "690cfc860458",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_ne.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_ne.ktx2",
+   "bytes": 389058,
+   "hash": "b7727ded703b",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_nw.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_nw.ktx2",
+   "bytes": 399081,
+   "hash": "375d6f361915",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_s.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_s.ktx2",
+   "bytes": 310270,
+   "hash": "a6517a87f706",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_se.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_se.ktx2",
+   "bytes": 398567,
+   "hash": "4450d5d3b85e",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_sw.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_sw.ktx2",
+   "bytes": 425620,
+   "hash": "93112e784e85",
+   "kind": "tex_linear"
+  },
+  "maps/sectorv/ao/ao_zone_w.jpg": {
+   "url": "/assets/maps/sectorv/ao/ao_zone_w.ktx2",
+   "bytes": 351612,
+   "hash": "698436539185",
+   "kind": "tex_linear"
+  },
+  "map/props.glb": {
+   "url": "/assets/map/props.glb",
+   "bytes": 730944,
+   "hash": "11b06294366b",
+   "kind": "props"
+  },
+  "map/textures/materials.json": {
+   "url": "/assets/map/textures/materials.json",
+   "bytes": 5314,
+   "hash": "47c81189bc6f",
    "kind": "json"
   },
   "map/textures/asphalt_basecolor.jpg": {
@@ -559,14 +757,14 @@
   },
   "map/textures/signage_basecolor.jpg": {
    "url": "/assets/map/textures/signage_basecolor.ktx2",
-   "bytes": 74658,
-   "hash": "6193f2d7e507",
+   "bytes": 81133,
+   "hash": "7a90af611a26",
    "kind": "tex_color"
   },
   "map/textures/signage_emissive.jpg": {
    "url": "/assets/map/textures/signage_emissive.ktx2",
-   "bytes": 36777,
-   "hash": "7920f175ab70",
+   "bytes": 39209,
+   "hash": "e2552b157e8e",
    "kind": "tex_color"
   },
   "map/textures/signage_normal.jpg": {
@@ -586,60 +784,6 @@
    "bytes": 248064,
    "hash": "abf3ad6d5727",
    "kind": "tex_data"
-  },
-  "map/ao/ao_zone_c.jpg": {
-   "url": "/assets/map/ao/ao_zone_c.ktx2",
-   "bytes": 407812,
-   "hash": "ee5fde0a5eba",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_e.jpg": {
-   "url": "/assets/map/ao/ao_zone_e.ktx2",
-   "bytes": 150320,
-   "hash": "6e8f8b19e039",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_gate.jpg": {
-   "url": "/assets/map/ao/ao_zone_gate.ktx2",
-   "bytes": 426481,
-   "hash": "dfa1cbb81b9c",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_ne.jpg": {
-   "url": "/assets/map/ao/ao_zone_ne.ktx2",
-   "bytes": 239454,
-   "hash": "639475512904",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_nw.jpg": {
-   "url": "/assets/map/ao/ao_zone_nw.ktx2",
-   "bytes": 380331,
-   "hash": "a2fe668d3b18",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_se.jpg": {
-   "url": "/assets/map/ao/ao_zone_se.ktx2",
-   "bytes": 381515,
-   "hash": "55e2c54c56be",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_station.jpg": {
-   "url": "/assets/map/ao/ao_zone_station.ktx2",
-   "bytes": 440097,
-   "hash": "5c5be364177b",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_sw.jpg": {
-   "url": "/assets/map/ao/ao_zone_sw.ktx2",
-   "bytes": 440331,
-   "hash": "6f47119bbdd7",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_w.jpg": {
-   "url": "/assets/map/ao/ao_zone_w.ktx2",
-   "bytes": 426053,
-   "hash": "c49bb84ebad5",
-   "kind": "tex_linear"
   },
   "map/sky/golden_env.hdr": {
    "url": "/assets/map/sky/golden_env.hdr",
@@ -2879,18 +3023,6 @@
    "maxN": 510
   }
  ],
- "spawns": {
-  "A": [
-   -207.96,
-   29.23,
-   0
-  ],
-  "B": [
-   205.41,
-   43.66,
-   0.15
-  ]
- },
  "priority": {
   "_note": "Load order. 'boot' blocks the loading screen; 'spawn' = materials, the spawn zone, the gate and props (also blocking); remaining zones stream in by distance from the spawn, skyline last.",
   "spawnRadius": 120,
@@ -3053,6 +3185,25 @@
      3158,
      948,
      261
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
+   "food_stall": {
+    "levels": [
+     "food_stall",
+     "food_stall_LOD1",
+     "food_stall_LOD2"
+    ],
+    "tris": [
+     920,
+     284,
+     142
     ],
     "authored": false,
     "distances": [
@@ -3251,6 +3402,44 @@
      "street_sign",
      "street_sign_LOD1",
      "street_sign_LOD2"
+    ],
+    "tris": [
+     168,
+     58,
+     28
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 120
+   },
+   "street_sign_v1": {
+    "levels": [
+     "street_sign_v1",
+     "street_sign_v1_LOD1",
+     "street_sign_v1_LOD2"
+    ],
+    "tris": [
+     168,
+     58,
+     28
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 120
+   },
+   "street_sign_v2": {
+    "levels": [
+     "street_sign_v2",
+     "street_sign_v2_LOD1",
+     "street_sign_v2_LOD2"
     ],
     "tris": [
      168,
