@@ -1,4 +1,4 @@
-import"./index-HmFIi2t7.js";import"./mapAssets-W5r5j9Hk.js";import"./overlay-BBlkOrib.js";async function e(e){e.innerHTML=`<div class="panel" style="position:static;margin:24px;max-width:560px"><h3>?debug=align</h3>
+import"./index-BK4FLpx5.js";import"./mapAssets-D66wsRD1.js";async function e(e){e.innerHTML=`<div class="panel" style="position:static;margin:24px;max-width:560px"><h3>?debug=align</h3>
       <p>This view aligns the optional Google Photorealistic 3D Tiles layer with the OSM map. It needs a key:
       set <code>VITE_GOOGLE_MAPS_KEY</code> in <code>client/.env.local</code> and restart <code>npm run dev:client</code>.
       The game itself never needs one.</p></div>`}export{e as startAlignView};

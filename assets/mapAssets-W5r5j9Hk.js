@@ -1,1 +1,0 @@
-import{r as e,wr as t}from"./index-HmFIi2t7.js";async function n(){return await e.init(),e.json(`map/${t.meta}`)}async function r(){await e.init();let n=await e.gltf(`map/${t.colliders}`);n.scene.updateMatrixWorld(!0);let r=[];return n.scene.traverse(e=>{e.isMesh&&r.push(e)}),r}export{n,r as t};
