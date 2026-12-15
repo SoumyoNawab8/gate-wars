@@ -1,6 +1,6 @@
 {
- "version": "1c35f494a74a",
- "generated": "2026-12-15T18:02:28.501Z",
+ "version": "63ee99b699ca",
+ "generated": "2026-12-15T19:11:40.324Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -2385,6 +2385,36 @@
    "url": "/assets/audio/sfx/barricade_hit_3.mp3",
    "bytes": 7567,
    "hash": "3f8fbc3ee7b6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_joy_1.mp3": {
+   "url": "/assets/audio/sfx/ult_joy_1.mp3",
+   "bytes": 13523,
+   "hash": "45f45fcedd5e",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_slam_1.mp3": {
+   "url": "/assets/audio/sfx/ult_slam_1.mp3",
+   "bytes": 19793,
+   "hash": "0a3fe97054db",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_riya_1.mp3": {
+   "url": "/assets/audio/sfx/ult_riya_1.mp3",
+   "bytes": 18539,
+   "hash": "1cd297ba4cba",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_ananya_1.mp3": {
+   "url": "/assets/audio/sfx/ult_ananya_1.mp3",
+   "bytes": 21046,
+   "hash": "e5d4c42ce0dd",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_bikram_1.mp3": {
+   "url": "/assets/audio/sfx/ult_bikram_1.mp3",
+   "bytes": 24495,
+   "hash": "680c8604c62c",
    "kind": "audio_sfx"
   },
   "audio/sfx/ability_ready_1.mp3": {
