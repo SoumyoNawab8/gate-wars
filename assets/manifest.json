@@ -1,6 +1,6 @@
 {
- "version": "faea50843641",
- "generated": "2026-12-14T19:30:15.543Z",
+ "version": "6b88e1ee2381",
+ "generated": "2026-12-15T15:22:38.870Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -293,16 +293,160 @@
    "hash": "698436539185",
    "kind": "tex_linear"
   },
+  "maps/parkstreet/zone_sw.glb": {
+   "url": "/assets/maps/parkstreet/zone_sw.glb",
+   "bytes": 54976,
+   "hash": "7bc3da77d1b8",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_s.glb": {
+   "url": "/assets/maps/parkstreet/zone_s.glb",
+   "bytes": 131832,
+   "hash": "81159c67e95b",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_se.glb": {
+   "url": "/assets/maps/parkstreet/zone_se.glb",
+   "bytes": 117728,
+   "hash": "f0c124e02a21",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_w.glb": {
+   "url": "/assets/maps/parkstreet/zone_w.glb",
+   "bytes": 69172,
+   "hash": "0f94857d27a9",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_c.glb": {
+   "url": "/assets/maps/parkstreet/zone_c.glb",
+   "bytes": 84296,
+   "hash": "e884cf445ca0",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_e.glb": {
+   "url": "/assets/maps/parkstreet/zone_e.glb",
+   "bytes": 108588,
+   "hash": "5958bcf52ed7",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_nw.glb": {
+   "url": "/assets/maps/parkstreet/zone_nw.glb",
+   "bytes": 85444,
+   "hash": "80cf376726cc",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_n.glb": {
+   "url": "/assets/maps/parkstreet/zone_n.glb",
+   "bytes": 90964,
+   "hash": "783ac729b0e8",
+   "kind": "env"
+  },
+  "maps/parkstreet/zone_ne.glb": {
+   "url": "/assets/maps/parkstreet/zone_ne.glb",
+   "bytes": 105276,
+   "hash": "d94ae0e1280a",
+   "kind": "env"
+  },
+  "maps/parkstreet/skyline.glb": {
+   "url": "/assets/maps/parkstreet/skyline.glb",
+   "bytes": 636384,
+   "hash": "4108fb2a2302",
+   "kind": "env"
+  },
+  "maps/parkstreet/gate.glb": {
+   "url": "/assets/maps/parkstreet/gate.glb",
+   "bytes": 3477300,
+   "hash": "91bb1187d061",
+   "kind": "env"
+  },
+  "maps/parkstreet/facades.json": {
+   "url": "/assets/maps/parkstreet/facades.json",
+   "bytes": 59811,
+   "hash": "163505480c11",
+   "kind": "json"
+  },
+  "maps/parkstreet/colliders.glb": {
+   "url": "/assets/maps/parkstreet/colliders.glb",
+   "bytes": 1038568,
+   "hash": "70afedc45d3b",
+   "kind": "collider"
+  },
+  "maps/parkstreet/map_meta.json": {
+   "url": "/assets/maps/parkstreet/map_meta.json",
+   "bytes": 717009,
+   "hash": "3d9f6d4bdb3a",
+   "kind": "json"
+  },
+  "maps/parkstreet/pvs.json": {
+   "url": "/assets/maps/parkstreet/pvs.json",
+   "bytes": 1747,
+   "hash": "c2e10132b18e",
+   "kind": "json"
+  },
+  "maps/parkstreet/ao/ao_zone_c.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_c.ktx2",
+   "bytes": 405039,
+   "hash": "7e44d4b1e73c",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_e.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_e.ktx2",
+   "bytes": 429526,
+   "hash": "ee0b2811de02",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_n.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_n.ktx2",
+   "bytes": 371730,
+   "hash": "b88625c32bef",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_ne.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_ne.ktx2",
+   "bytes": 425530,
+   "hash": "8cb725d85911",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_nw.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
+   "bytes": 415312,
+   "hash": "390b6273ef0f",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_s.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_s.ktx2",
+   "bytes": 413551,
+   "hash": "af7e4a1893c0",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_se.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_se.ktx2",
+   "bytes": 429776,
+   "hash": "aad0ed0c0f52",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_sw.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_sw.ktx2",
+   "bytes": 326797,
+   "hash": "d06bebf56668",
+   "kind": "tex_linear"
+  },
+  "maps/parkstreet/ao/ao_zone_w.jpg": {
+   "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
+   "bytes": 359135,
+   "hash": "bfb6263ba766",
+   "kind": "tex_linear"
+  },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 730944,
-   "hash": "11b06294366b",
+   "bytes": 1069328,
+   "hash": "3e6f49505386",
    "kind": "props"
   },
   "map/textures/materials.json": {
    "url": "/assets/map/textures/materials.json",
-   "bytes": 5314,
-   "hash": "47c81189bc6f",
+   "bytes": 6057,
+   "hash": "a35474877dac",
    "kind": "json"
   },
   "map/textures/asphalt_basecolor.jpg": {
@@ -785,6 +929,42 @@
    "hash": "abf3ad6d5727",
    "kind": "tex_data"
   },
+  "map/textures/xmas_banner_basecolor.jpg": {
+   "url": "/assets/map/textures/xmas_banner_basecolor.ktx2",
+   "bytes": 69704,
+   "hash": "0dfc099cc6c8",
+   "kind": "tex_color"
+  },
+  "map/textures/xmas_banner_emissive.jpg": {
+   "url": "/assets/map/textures/xmas_banner_emissive.ktx2",
+   "bytes": 36444,
+   "hash": "e9755c00ee4f",
+   "kind": "tex_color"
+  },
+  "map/textures/xmas_banner_normal.jpg": {
+   "url": "/assets/map/textures/xmas_banner_normal.ktx2",
+   "bytes": 817,
+   "hash": "a231602f1f00",
+   "kind": "tex_normal"
+  },
+  "map/textures/xmas_banner_orm.jpg": {
+   "url": "/assets/map/textures/xmas_banner_orm.ktx2",
+   "bytes": 1270,
+   "hash": "05b1a31fd7d5",
+   "kind": "tex_linear"
+  },
+  "map/sky/christmas_env.hdr": {
+   "url": "/assets/map/sky/christmas_env.hdr",
+   "bytes": 132657,
+   "hash": "5c3116069fd4",
+   "kind": "raw"
+  },
+  "map/sky/christmas_sky.png": {
+   "url": "/assets/map/sky/christmas_sky.ktx2",
+   "bytes": 1994134,
+   "hash": "a0bb1dc73c31",
+   "kind": "tex_sky"
+  },
   "map/sky/golden_env.hdr": {
    "url": "/assets/map/sky/golden_env.hdr",
    "bytes": 132657,
@@ -811,8 +991,8 @@
   },
   "map/sky/sky.json": {
    "url": "/assets/map/sky/sky.json",
-   "bytes": 155,
-   "hash": "6add71ff7754",
+   "bytes": 235,
+   "hash": "6b588e59a000",
    "kind": "json"
   },
   "characters/joy.glb": {
@@ -3156,6 +3336,25 @@
     ],
     "cull": 260
    },
+   "cake_stall": {
+    "levels": [
+     "cake_stall",
+     "cake_stall_LOD1",
+     "cake_stall_LOD2"
+    ],
+    "tris": [
+     1408,
+     490,
+     284
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
    "car": {
     "levels": [
      "car",
@@ -3194,6 +3393,22 @@
     ],
     "cull": 260
    },
+   "fairy_tree": {
+    "levels": [
+     "fairy_tree",
+     "fairy_tree_LOD1"
+    ],
+    "tris": [
+     1274,
+     638
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22
+    ],
+    "cull": 260
+   },
    "food_stall": {
     "levels": [
      "food_stall",
@@ -3212,6 +3427,25 @@
      60
     ],
     "cull": 260
+   },
+   "gift_stack": {
+    "levels": [
+     "gift_stack",
+     "gift_stack_LOD1",
+     "gift_stack_LOD2"
+    ],
+    "tris": [
+     388,
+     160,
+     86
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 120
    },
    "hand_cart": {
     "levels": [
@@ -3337,6 +3571,25 @@
      396,
      118,
      30
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 120
+   },
+   "santa_cutout": {
+    "levels": [
+     "santa_cutout",
+     "santa_cutout_LOD1",
+     "santa_cutout_LOD2"
+    ],
+    "tris": [
+     492,
+     146,
+     38
     ],
     "authored": false,
     "distances": [
@@ -3605,6 +3858,41 @@
      60
     ],
     "cull": 260
+   },
+   "xmas_star": {
+    "levels": [
+     "xmas_star",
+     "xmas_star_LOD1"
+    ],
+    "tris": [
+     632,
+     388
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22
+    ],
+    "cull": 260
+   },
+   "xmas_tree": {
+    "levels": [
+     "xmas_tree",
+     "xmas_tree_LOD1",
+     "xmas_tree_LOD2"
+    ],
+    "tris": [
+     2144,
+     932,
+     778
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
    }
   }
  }
