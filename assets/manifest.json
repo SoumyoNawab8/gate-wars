@@ -1,6 +1,6 @@
 {
- "version": "6b88e1ee2381",
- "generated": "2026-12-15T15:22:38.870Z",
+ "version": "1c35f494a74a",
+ "generated": "2026-12-15T18:02:28.501Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -295,86 +295,86 @@
   },
   "maps/parkstreet/zone_sw.glb": {
    "url": "/assets/maps/parkstreet/zone_sw.glb",
-   "bytes": 54976,
-   "hash": "7bc3da77d1b8",
+   "bytes": 54988,
+   "hash": "efa1250ab6b3",
    "kind": "env"
   },
   "maps/parkstreet/zone_s.glb": {
    "url": "/assets/maps/parkstreet/zone_s.glb",
-   "bytes": 131832,
-   "hash": "81159c67e95b",
+   "bytes": 128088,
+   "hash": "fe0fe4f5fd7e",
    "kind": "env"
   },
   "maps/parkstreet/zone_se.glb": {
    "url": "/assets/maps/parkstreet/zone_se.glb",
-   "bytes": 117728,
-   "hash": "f0c124e02a21",
+   "bytes": 115856,
+   "hash": "be84f7711f2a",
    "kind": "env"
   },
   "maps/parkstreet/zone_w.glb": {
    "url": "/assets/maps/parkstreet/zone_w.glb",
-   "bytes": 69172,
-   "hash": "0f94857d27a9",
+   "bytes": 69136,
+   "hash": "ff169f7509f2",
    "kind": "env"
   },
   "maps/parkstreet/zone_c.glb": {
    "url": "/assets/maps/parkstreet/zone_c.glb",
-   "bytes": 84296,
-   "hash": "e884cf445ca0",
+   "bytes": 84360,
+   "hash": "334c248f6b3e",
    "kind": "env"
   },
   "maps/parkstreet/zone_e.glb": {
    "url": "/assets/maps/parkstreet/zone_e.glb",
-   "bytes": 108588,
-   "hash": "5958bcf52ed7",
+   "bytes": 106732,
+   "hash": "7048d0a39821",
    "kind": "env"
   },
   "maps/parkstreet/zone_nw.glb": {
    "url": "/assets/maps/parkstreet/zone_nw.glb",
-   "bytes": 85444,
-   "hash": "80cf376726cc",
+   "bytes": 87380,
+   "hash": "b6f34304c4d8",
    "kind": "env"
   },
   "maps/parkstreet/zone_n.glb": {
    "url": "/assets/maps/parkstreet/zone_n.glb",
-   "bytes": 90964,
-   "hash": "783ac729b0e8",
+   "bytes": 87372,
+   "hash": "69b77b76c79e",
    "kind": "env"
   },
   "maps/parkstreet/zone_ne.glb": {
    "url": "/assets/maps/parkstreet/zone_ne.glb",
-   "bytes": 105276,
-   "hash": "d94ae0e1280a",
+   "bytes": 105060,
+   "hash": "6af0fbea0c24",
    "kind": "env"
   },
   "maps/parkstreet/skyline.glb": {
    "url": "/assets/maps/parkstreet/skyline.glb",
-   "bytes": 636384,
-   "hash": "4108fb2a2302",
+   "bytes": 636444,
+   "hash": "e1663511269a",
    "kind": "env"
   },
   "maps/parkstreet/gate.glb": {
    "url": "/assets/maps/parkstreet/gate.glb",
-   "bytes": 3477300,
-   "hash": "91bb1187d061",
+   "bytes": 4873272,
+   "hash": "77c12f064deb",
    "kind": "env"
   },
   "maps/parkstreet/facades.json": {
    "url": "/assets/maps/parkstreet/facades.json",
-   "bytes": 59811,
-   "hash": "163505480c11",
+   "bytes": 61110,
+   "hash": "34ad96902dda",
    "kind": "json"
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 1038568,
-   "hash": "70afedc45d3b",
+   "bytes": 1044116,
+   "hash": "d187dcc60417",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 717009,
-   "hash": "3d9f6d4bdb3a",
+   "bytes": 720934,
+   "hash": "bd7c9745386e",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
@@ -385,68 +385,68 @@
   },
   "maps/parkstreet/ao/ao_zone_c.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_c.ktx2",
-   "bytes": 405039,
-   "hash": "7e44d4b1e73c",
+   "bytes": 417139,
+   "hash": "e9c3c32c6ac0",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_e.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_e.ktx2",
-   "bytes": 429526,
-   "hash": "ee0b2811de02",
+   "bytes": 433704,
+   "hash": "6d8b25bc5fc2",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_n.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_n.ktx2",
-   "bytes": 371730,
-   "hash": "b88625c32bef",
+   "bytes": 380092,
+   "hash": "d67a758214f1",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_ne.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_ne.ktx2",
-   "bytes": 425530,
-   "hash": "8cb725d85911",
+   "bytes": 430265,
+   "hash": "1f5626869bca",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
-   "bytes": 415312,
-   "hash": "390b6273ef0f",
+   "bytes": 426504,
+   "hash": "d46e476b01f6",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_s.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_s.ktx2",
-   "bytes": 413551,
-   "hash": "af7e4a1893c0",
+   "bytes": 420887,
+   "hash": "17bf414a7db1",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_se.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_se.ktx2",
-   "bytes": 429776,
-   "hash": "aad0ed0c0f52",
+   "bytes": 436040,
+   "hash": "596ca5930062",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_sw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_sw.ktx2",
-   "bytes": 326797,
-   "hash": "d06bebf56668",
+   "bytes": 336068,
+   "hash": "d60152916fd9",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
-   "bytes": 359135,
-   "hash": "bfb6263ba766",
+   "bytes": 374398,
+   "hash": "332a08d003e4",
    "kind": "tex_linear"
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
    "bytes": 1069328,
-   "hash": "3e6f49505386",
+   "hash": "a230def115b1",
    "kind": "props"
   },
   "map/textures/materials.json": {
    "url": "/assets/map/textures/materials.json",
-   "bytes": 6057,
-   "hash": "a35474877dac",
+   "bytes": 7528,
+   "hash": "e52217e0f838",
    "kind": "json"
   },
   "map/textures/asphalt_basecolor.jpg": {
@@ -549,6 +549,102 @@
    "url": "/assets/map/textures/concrete_orm.ktx2",
    "bytes": 164472,
    "hash": "d27bb4df1043",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_arcade_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_arcade_basecolor.ktx2",
+   "bytes": 157568,
+   "hash": "34297f102ecc",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_arcade_emissive.jpg": {
+   "url": "/assets/map/textures/facade_arcade_emissive.ktx2",
+   "bytes": 25282,
+   "hash": "ab5776ad07a1",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_arcade_normal.jpg": {
+   "url": "/assets/map/textures/facade_arcade_normal.ktx2",
+   "bytes": 220078,
+   "hash": "373eea9c9e48",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_arcade_orm.jpg": {
+   "url": "/assets/map/textures/facade_arcade_orm.ktx2",
+   "bytes": 62374,
+   "hash": "6d64afefe5cc",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_colonial_cream_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_colonial_cream_basecolor.ktx2",
+   "bytes": 156295,
+   "hash": "1647fdfb5aa6",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_colonial_cream_emissive.jpg": {
+   "url": "/assets/map/textures/facade_colonial_cream_emissive.ktx2",
+   "bytes": 15051,
+   "hash": "1f667a4f7df3",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_colonial_cream_normal.jpg": {
+   "url": "/assets/map/textures/facade_colonial_cream_normal.ktx2",
+   "bytes": 238333,
+   "hash": "649bb4022407",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_colonial_cream_orm.jpg": {
+   "url": "/assets/map/textures/facade_colonial_cream_orm.ktx2",
+   "bytes": 62251,
+   "hash": "01415f8a1863",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_colonial_ochre_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_colonial_ochre_basecolor.ktx2",
+   "bytes": 151635,
+   "hash": "e78116708f68",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_colonial_ochre_emissive.jpg": {
+   "url": "/assets/map/textures/facade_colonial_ochre_emissive.ktx2",
+   "bytes": 11369,
+   "hash": "f4b2b2161221",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_colonial_ochre_normal.jpg": {
+   "url": "/assets/map/textures/facade_colonial_ochre_normal.ktx2",
+   "bytes": 240510,
+   "hash": "897053112007",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_colonial_ochre_orm.jpg": {
+   "url": "/assets/map/textures/facade_colonial_ochre_orm.ktx2",
+   "bytes": 67939,
+   "hash": "9273a6b4edd6",
+   "kind": "tex_linear"
+  },
+  "map/textures/facade_colonial_red_basecolor.jpg": {
+   "url": "/assets/map/textures/facade_colonial_red_basecolor.ktx2",
+   "bytes": 139576,
+   "hash": "70c171415d22",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_colonial_red_emissive.jpg": {
+   "url": "/assets/map/textures/facade_colonial_red_emissive.ktx2",
+   "bytes": 11649,
+   "hash": "37af33f96773",
+   "kind": "tex_color"
+  },
+  "map/textures/facade_colonial_red_normal.jpg": {
+   "url": "/assets/map/textures/facade_colonial_red_normal.ktx2",
+   "bytes": 238713,
+   "hash": "3cb15927b841",
+   "kind": "tex_normal"
+  },
+  "map/textures/facade_colonial_red_orm.jpg": {
+   "url": "/assets/map/textures/facade_colonial_red_orm.ktx2",
+   "bytes": 67632,
+   "hash": "3aab2b3183fe",
    "kind": "tex_linear"
   },
   "map/textures/facade_kit_basecolor.jpg": {
@@ -881,6 +977,30 @@
    "hash": "c4fa8f2c5c61",
    "kind": "tex_linear"
   },
+  "map/textures/shopfront_basecolor.jpg": {
+   "url": "/assets/map/textures/shopfront_basecolor.ktx2",
+   "bytes": 84238,
+   "hash": "b4123310016b",
+   "kind": "tex_color"
+  },
+  "map/textures/shopfront_emissive.jpg": {
+   "url": "/assets/map/textures/shopfront_emissive.ktx2",
+   "bytes": 37503,
+   "hash": "f501a23f3284",
+   "kind": "tex_color"
+  },
+  "map/textures/shopfront_normal.jpg": {
+   "url": "/assets/map/textures/shopfront_normal.ktx2",
+   "bytes": 817,
+   "hash": "a231602f1f00",
+   "kind": "tex_normal"
+  },
+  "map/textures/shopfront_orm.jpg": {
+   "url": "/assets/map/textures/shopfront_orm.ktx2",
+   "bytes": 1270,
+   "hash": "b9b28005c57f",
+   "kind": "tex_linear"
+  },
   "map/textures/sidewalk_basecolor.jpg": {
    "url": "/assets/map/textures/sidewalk_basecolor.ktx2",
    "bytes": 203978,
@@ -937,8 +1057,8 @@
   },
   "map/textures/xmas_banner_emissive.jpg": {
    "url": "/assets/map/textures/xmas_banner_emissive.ktx2",
-   "bytes": 36444,
-   "hash": "e9755c00ee4f",
+   "bytes": 33527,
+   "hash": "00153a65c06e",
    "kind": "tex_color"
   },
   "map/textures/xmas_banner_normal.jpg": {
