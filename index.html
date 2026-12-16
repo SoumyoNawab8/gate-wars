@@ -2,19 +2,171 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0e1116" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="/gate-wars/manifest.webmanifest" />
-    <title>Gate Wars: New Town</title>
+    <title>Gate Wars: free browser shooter set in Kolkata</title>
+    <meta name="description" content="Free multiplayer shooter in your browser, set around Biswa Bangla Gate, Sector V and Park Street. No download, no sign-up. Phone or PC." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0e13'/%3E%3Cpath d='M7 27C7 3 25 3 25 27' fill='none' stroke='%23f0b04a' stroke-width='3'/%3E%3Cellipse cx='16' cy='15' rx='10' ry='3' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="canonical" href="https://soumyonawab8.github.io/gate-wars/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://soumyonawab8.github.io/gate-wars/" />
+    <meta property="og:title" content="Gate Wars: Kolkata is the battlefield" />
+    <meta property="og:description" content="Free multiplayer shooter in your browser, set around Biswa Bangla Gate, Sector V and Park Street. No download, no sign-up. Phone or PC." />
+    <meta property="og:image" content="https://soumyonawab8.github.io/gate-wars/landing/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // The landing page is the front door. Links into the game (?play, ?room, ?debug, ?home),
+      // the installed app and a reload during a match go straight past it.
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var lock = function () {
+          document.querySelector('meta[name=viewport]').content += ', maximum-scale=1, user-scalable=no';
+        };
+        window.gwLockZoom = lock;
+        if (['play', 'room', 'debug', 'home'].some(function (k) { return q.has(k); })) return lock();
+        if (matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) return lock();
+        try {
+          var r = JSON.parse(sessionStorage.getItem('gw.reconnect'));
+          if (r && Date.now() - r.at < 20000) return lock();
+        } catch (e) {}
+        document.documentElement.classList.add('landing', 'portrait-ok');
+      })();
+    </script>
     <style>html,body{background:#0e1116;margin:0}#boot{z-index:19;text-align:center;color:#e8eaee;background:radial-gradient(circle at 50% 40%,#1d2430,#0b0e13);flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:24px;font:14px/1.4 system-ui,sans-serif;display:flex;position:fixed;inset:0}#boot h1{letter-spacing:.04em;margin:0;font-size:20px}#boot i{border:4px solid #232a35;border-top-color:#e0a03a;border-radius:50%;width:36px;height:36px;animation:.9s linear infinite bootspin}#boot p{color:#aab3c0;margin:0}#boot button{color:#fff;background:#2b6cb0;border:0;border-radius:8px;padding:10px 22px;font:600 14px system-ui,sans-serif;display:none}#boot.slow button{display:block}@keyframes bootspin{to{transform:rotate(360deg)}}</style>
-    <script type="module" crossorigin src="/gate-wars/assets/index-BxlJyday.js"></script>
-    <link rel="stylesheet" crossorigin href="/gate-wars/assets/index-GUdl4utE.css">
+    <script type="module" crossorigin src="/gate-wars/assets/index-ks3NN4fL.js"></script>
+    <link rel="stylesheet" crossorigin href="/gate-wars/assets/index-9LZrdG56.css">
   </head>
   <body>
     <div id="app"></div>
+    <main id="landing">
+      <header class="lp-hero">
+        <video class="lp-video" poster="/gate-wars/landing/hero.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="lp-hero-text">
+          <p class="lp-brand">Gate Wars</p>
+          <h1>Kolkata is the battlefield.</h1>
+          <p class="lp-sub">A free multiplayer shooter in your browser. Fight around Biswa Bangla Gate, Sector V and Park Street.</p>
+          <div class="lp-ctas">
+            <a class="lp-btn lp-primary" href="?play=quick">Play now <span lang="bn">· চলো খেলি</span></a>
+            <a class="lp-btn" href="?play=private">Play with friends</a>
+          </div>
+          <p class="lp-note">No download · No sign-up · Phone or PC</p>
+        </div>
+        <button type="button" class="lp-pause" hidden>Pause video</button>
+      </header>
+
+      <section>
+        <p class="lp-eyebrow" lang="bn">তিনটে ময়দান</p>
+        <h2>Streets you already know</h2>
+        <p class="lp-lead">Built from OpenStreetMap data, so the roads run where they really run.</p>
+        <div class="lp-maps">
+          <a class="lp-card" href="?play&amp;map=newtown">
+            <img src="/gate-wars/menu/newtown.jpg" alt="The New Town map" width="640" height="360" loading="lazy" decoding="async" />
+            <span><b>New Town</b><span>Fight under the Biswa Bangla Gate. Climb to the glass ring, hold the metro station, sweep the underpass.</span><em>Play this map →</em></span>
+          </a>
+          <a class="lp-card" href="?play&amp;map=sectorv">
+            <img src="/gate-wars/menu/sectorv.jpg" alt="The Sector V map" width="640" height="360" loading="lazy" decoding="async" />
+            <span><b>Sector V</b><span>Mini Times Square after dark: screen spires, food stalls and a parking deck to snipe from.</span><em>Play this map →</em></span>
+          </a>
+          <a class="lp-card" href="?play&amp;map=parkstreet">
+            <img src="/gate-wars/menu/parkstreet.jpg" alt="The Park Street map" width="640" height="360" loading="lazy" decoding="async" />
+            <span><b>Park Street</b><span>Christmas night. Light arches, star lanterns, yellow taxis and nowhere quiet to reload.</span><em>Play this map →</em></span>
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <p class="lp-eyebrow" lang="bn">চার যোদ্ধা</p>
+        <h2>Pick your fighter</h2>
+        <p class="lp-lead">Each has an ability, an ultimate and plenty to say in Bengali.</p>
+        <ul class="lp-fighters">
+          <li>
+            <img src="/gate-wars/landing/joy.jpg" alt="Joy" width="290" height="680" loading="lazy" decoding="async" />
+            <div><b>Joy</b><small>Assault · Brawler</small><p><strong>Bat Charge:</strong> Dashes in swinging a cricket bat.</p><p class="lp-ult">Ultimate: Chhakka</p></div>
+          </li>
+          <li>
+            <img src="/gate-wars/landing/riya.jpg" alt="Riya" width="290" height="680" loading="lazy" decoding="async" />
+            <div><b>Riya</b><small>Infiltrator</small><p><strong>Ghost Step:</strong> Dashes, turns nearly invisible, strikes from behind.</p><p class="lp-ult">Ultimate: Bhoot Raat</p></div>
+          </li>
+          <li>
+            <img src="/gate-wars/landing/ananya.jpg" alt="Ananya" width="290" height="680" loading="lazy" decoding="async" />
+            <div><b>Ananya</b><small>Tech · Controller</small><p><strong>Recon Drone:</strong> Marks enemies through walls.</p><p class="lp-ult">Ultimate: Blackout</p></div>
+          </li>
+          <li>
+            <img src="/gate-wars/landing/bikram.jpg" alt="Bikram" width="290" height="680" loading="lazy" decoding="async" />
+            <div><b>Bikram</b><small>Heavy · Specialist</small><p><strong>Steel Barricade:</strong> Drops cover that heals the team.</p><p class="lp-ult">Ultimate: Lohar Dhal</p></div>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>13 guns, 3 ways to win</h2>
+        <ul class="lp-modes">
+          <li><b>Team Deathmatch</b><span>First team to 50 kills.</span></li>
+          <li><b>Free-for-All</b><span>Everyone for themselves. First to 25.</span></li>
+          <li><b>Domination</b><span>Hold the landmarks to score.</span></li>
+        </ul>
+        <ul class="lp-guns">
+          <li><img src="/gate-wars/menu/guns/rifle.png" alt="" loading="lazy" decoding="async" /><span>Kalboishakhi AR</span></li>
+          <li><img src="/gate-wars/menu/guns/rifle_burst.png" alt="" loading="lazy" decoding="async" /><span>Teen-Tala BR</span></li>
+          <li><img src="/gate-wars/menu/guns/rifle_heavy.png" alt="" loading="lazy" decoding="async" /><span>Sher AR-7</span></li>
+          <li><img src="/gate-wars/menu/guns/smg.png" alt="" loading="lazy" decoding="async" /><span>Bijli SMG</span></li>
+          <li><img src="/gate-wars/menu/guns/pdw.png" alt="" loading="lazy" decoding="async" /><span>Jhinjhi PDW</span></li>
+          <li><img src="/gate-wars/menu/guns/lmg.png" alt="" loading="lazy" decoding="async" /><span>Garjan LMG</span></li>
+          <li><img src="/gate-wars/menu/guns/shotgun.png" alt="" loading="lazy" decoding="async" /><span>Hathoda 12</span></li>
+          <li><img src="/gate-wars/menu/guns/shotgun_auto.png" alt="" loading="lazy" decoding="async" /><span>Dhaaka 8</span></li>
+          <li><img src="/gate-wars/menu/guns/dmr.png" alt="" loading="lazy" decoding="async" /><span>Baaz DMR</span></li>
+          <li><img src="/gate-wars/menu/guns/sniper.png" alt="" loading="lazy" decoding="async" /><span>Tirandaz SR</span></li>
+          <li><img src="/gate-wars/menu/guns/sniper_heavy.png" alt="" loading="lazy" decoding="async" /><span>Bajra .50</span></li>
+          <li><img src="/gate-wars/menu/guns/pistol.png" alt="" loading="lazy" decoding="async" /><span>Chhota P9</span></li>
+          <li><img src="/gate-wars/menu/guns/revolver.png" alt="" loading="lazy" decoding="async" /><span>Nawab .44</span></li>
+        </ul>
+      </section>
+
+      <section class="lp-friends">
+        <p class="lp-eyebrow" lang="bn">বন্ধুদের ডাকো</p>
+        <h2>Settle it with your own para</h2>
+        <ol>
+          <li><b>Open a private room.</b> One tap, no account.</li>
+          <li><b>Send the link.</b> WhatsApp, Discord, anywhere.</li>
+          <li><b>Play.</b> Up to 10 in a match.</li>
+        </ol>
+        <div class="lp-ctas">
+          <a class="lp-btn lp-primary" href="?play=private">Create a private room</a>
+          <a class="lp-btn lp-share" href="https://wa.me/?text=Gate%20Wars%3A%20https%3A%2F%2Fsoumyonawab8.github.io%2Fgate-wars%2F" target="_blank" rel="noopener">Share on WhatsApp</a>
+        </div>
+      </section>
+
+      <section class="lp-faq">
+        <h2>Before you jump in</h2>
+          <details><summary>Is it really free?</summary><p>Yes. There is nothing to pay and no account to make.</p></details>
+          <details><summary>Do I have to download or sign up?</summary><p>No app and no sign-up. Your first match loads the map and fighters into the browser (tens of MB), so Wi-Fi is best.</p></details>
+          <details><summary>Does it work on my phone?</summary><p>It has touch controls and plays sideways. Newer phones run it best. On a computer use mouse and keyboard, or a gamepad.</p></details>
+          <details><summary>What if nobody else is online?</summary><p>Public matches fill up with bots, and bots make room as people join. Private rooms have no bots, so bring your friends.</p></details>
+          <details><summary>What if the server is full?</summary><p>It is a small free server. If it is full or still waking up, choose Practice offline and fight bots straight away.</p></details>
+          <details><summary>What are the controls?</summary><p>WASD to move, mouse to aim and shoot, R to reload, Q for your ability, V for your ultimate, G for a grenade.</p></details>
+      </section>
+
+      <section class="lp-final">
+        <h2>The Gate is waiting.</h2>
+        <div class="lp-ctas">
+            <a class="lp-btn lp-primary" href="?play=quick">Play now <span lang="bn">· চলো খেলি</span></a>
+            <a class="lp-btn" href="?play=private">Play with friends</a>
+          </div>
+      </section>
+
+      <footer class="lp-foot">
+        <p>Map data <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="licenses.txt">Licences</a></p>
+        <p>An independent game, not affiliated with any government body, or with the places shown.</p>
+      </footer>
+
+      <a class="lp-btn lp-primary lp-sticky" href="?play=quick">Play now</a>
+    </main>
     <div id="boot">
       <h1>Gate Wars</h1>
       <i aria-hidden="true"></i>

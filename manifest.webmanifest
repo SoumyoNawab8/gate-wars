@@ -1,7 +1,7 @@
 {
   "name": "Gate Wars: New Town",
   "short_name": "Gate Wars",
-  "start_url": "./",
+  "start_url": "./?play",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
