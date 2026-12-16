@@ -1,6 +1,6 @@
 {
- "version": "63ee99b699ca",
- "generated": "2026-12-15T19:53:19.699Z",
+ "version": "3ddcdae0a163",
+ "generated": "2026-12-16T18:54:11.153Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -2487,6 +2487,18 @@
    "url": "/assets/audio/sfx/metro_pass_1.mp3",
    "bytes": 167437,
    "hash": "d74d63214f79",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/knife_kill_1.mp3": {
+   "url": "/assets/audio/sfx/knife_kill_1.mp3",
+   "bytes": 28925,
+   "hash": "bbda893fbae1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/rooster_1.mp3": {
+   "url": "/assets/audio/sfx/rooster_1.mp3",
+   "bytes": 58546,
+   "hash": "c40d347f05fd",
    "kind": "audio_sfx"
   },
   "audio/voice_meta.json": {
