@@ -1,6 +1,6 @@
 {
- "version": "bc749664f7f4",
- "generated": "2026-12-16T21:59:23.977Z",
+ "version": "d1b345f11030",
+ "generated": "2026-12-17T17:55:29.603Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -1165,50 +1165,98 @@
   },
   "characters/joy.glb": {
    "url": "/assets/characters/joy.glb",
-   "bytes": 2118396,
-   "hash": "4e235eeabe81",
+   "bytes": 2116256,
+   "hash": "81276f08e9ac",
    "kind": "char"
   },
   "characters/viewmodel_joy.glb": {
    "url": "/assets/characters/viewmodel_joy.glb",
-   "bytes": 578384,
-   "hash": "9dde46fba8bf",
+   "bytes": 578896,
+   "hash": "ae82bce5d0af",
    "kind": "char"
   },
   "characters/riya.glb": {
    "url": "/assets/characters/riya.glb",
-   "bytes": 2124316,
-   "hash": "5edd13236418",
+   "bytes": 2122468,
+   "hash": "97646130839b",
    "kind": "char"
   },
   "characters/viewmodel_riya.glb": {
    "url": "/assets/characters/viewmodel_riya.glb",
-   "bytes": 794920,
-   "hash": "7142eb59bfa6",
+   "bytes": 795256,
+   "hash": "176f21155e35",
    "kind": "char"
   },
   "characters/ananya.glb": {
    "url": "/assets/characters/ananya.glb",
-   "bytes": 2249608,
-   "hash": "bd48acececd3",
+   "bytes": 2249760,
+   "hash": "837f7b805594",
    "kind": "char"
   },
   "characters/viewmodel_ananya.glb": {
    "url": "/assets/characters/viewmodel_ananya.glb",
-   "bytes": 625448,
-   "hash": "72d4ed112b2b",
+   "bytes": 623936,
+   "hash": "0efa7075f22c",
    "kind": "char"
   },
   "characters/bikram.glb": {
    "url": "/assets/characters/bikram.glb",
-   "bytes": 2248548,
-   "hash": "dc041a5f7a27",
+   "bytes": 2260484,
+   "hash": "a88572694314",
    "kind": "char"
   },
   "characters/viewmodel_bikram.glb": {
    "url": "/assets/characters/viewmodel_bikram.glb",
-   "bytes": 735752,
-   "hash": "0e160634c2b8",
+   "bytes": 740820,
+   "hash": "d7e9662a102e",
+   "kind": "char"
+  },
+  "characters/bhuban.glb": {
+   "url": "/assets/characters/bhuban.glb",
+   "bytes": 2100640,
+   "hash": "517aec2a3072",
+   "kind": "char"
+  },
+  "characters/viewmodel_bhuban.glb": {
+   "url": "/assets/characters/viewmodel_bhuban.glb",
+   "bytes": 608368,
+   "hash": "232117189711",
+   "kind": "char"
+  },
+  "characters/rolly.glb": {
+   "url": "/assets/characters/rolly.glb",
+   "bytes": 2061740,
+   "hash": "5458a34f4141",
+   "kind": "char"
+  },
+  "characters/viewmodel_rolly.glb": {
+   "url": "/assets/characters/viewmodel_rolly.glb",
+   "bytes": 448620,
+   "hash": "9670daacf110",
+   "kind": "char"
+  },
+  "characters/punish.glb": {
+   "url": "/assets/characters/punish.glb",
+   "bytes": 2117736,
+   "hash": "fa7491f093d2",
+   "kind": "char"
+  },
+  "characters/viewmodel_punish.glb": {
+   "url": "/assets/characters/viewmodel_punish.glb",
+   "bytes": 464892,
+   "hash": "00676f0fc480",
+   "kind": "char"
+  },
+  "characters/bhupen.glb": {
+   "url": "/assets/characters/bhupen.glb",
+   "bytes": 2074488,
+   "hash": "8e9c0a59e029",
+   "kind": "char"
+  },
+  "characters/viewmodel_bhupen.glb": {
+   "url": "/assets/characters/viewmodel_bhupen.glb",
+   "bytes": 515068,
+   "hash": "8d1818ec5be4",
    "kind": "char"
   },
   "characters/weapons.glb": {
@@ -1219,20 +1267,20 @@
   },
   "characters/items.glb": {
    "url": "/assets/characters/items.glb",
-   "bytes": 47344,
-   "hash": "7aeec791dc3a",
+   "bytes": 106112,
+   "hash": "4071621ae09c",
    "kind": "kit"
   },
   "characters/anims.glb": {
    "url": "/assets/characters/anims.glb",
-   "bytes": 3197644,
-   "hash": "7619f85e662b",
+   "bytes": 3330716,
+   "hash": "3c399b1012d5",
    "kind": "anims"
   },
   "characters/anim_meta.json": {
    "url": "/assets/characters/anim_meta.json",
-   "bytes": 11760,
-   "hash": "b93dbadeb843",
+   "bytes": 12178,
+   "hash": "0e20bb747674",
    "kind": "json"
   },
   "characters/reload_paths.json": {
@@ -2579,10 +2627,94 @@
    "hash": "c40d347f05fd",
    "kind": "audio_sfx"
   },
+  "audio/sfx/bell_ring_1.mp3": {
+   "url": "/assets/audio/sfx/bell_ring_1.mp3",
+   "bytes": 21673,
+   "hash": "af486f9c48a1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mine_set_1.mp3": {
+   "url": "/assets/audio/sfx/mine_set_1.mp3",
+   "bytes": 2238,
+   "hash": "f058489ac5bb",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mine_blast_1.mp3": {
+   "url": "/assets/audio/sfx/mine_blast_1.mp3",
+   "bytes": 6627,
+   "hash": "5d57c7f45ea0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/steam_hiss_1.mp3": {
+   "url": "/assets/audio/sfx/steam_hiss_1.mp3",
+   "bytes": 12269,
+   "hash": "dfec0d946035",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/chai_burst_1.mp3": {
+   "url": "/assets/audio/sfx/chai_burst_1.mp3",
+   "bytes": 10389,
+   "hash": "71b79fbd57c8",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/foam_splat_1.mp3": {
+   "url": "/assets/audio/sfx/foam_splat_1.mp3",
+   "bytes": 6940,
+   "hash": "e04523cdf2d6",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/roar_blast_1.mp3": {
+   "url": "/assets/audio/sfx/roar_blast_1.mp3",
+   "bytes": 12583,
+   "hash": "32e9a4fb279f",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mortar_thump_1.mp3": {
+   "url": "/assets/audio/sfx/mortar_thump_1.mp3",
+   "bytes": 17285,
+   "hash": "a23c10d9c65d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/pin_warp_1.mp3": {
+   "url": "/assets/audio/sfx/pin_warp_1.mp3",
+   "bytes": 10075,
+   "hash": "a0a82ba98f94",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/pickup_1.mp3": {
+   "url": "/assets/audio/sfx/pickup_1.mp3",
+   "bytes": 4746,
+   "hash": "6afb73685aaf",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_bhuban_1.mp3": {
+   "url": "/assets/audio/sfx/ult_bhuban_1.mp3",
+   "bytes": 17285,
+   "hash": "9140ff30f659",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_rolly_1.mp3": {
+   "url": "/assets/audio/sfx/ult_rolly_1.mp3",
+   "bytes": 18852,
+   "hash": "1a70dbb546ce",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_punish_1.mp3": {
+   "url": "/assets/audio/sfx/ult_punish_1.mp3",
+   "bytes": 19479,
+   "hash": "e278b62c28c0",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_bhupen_1.mp3": {
+   "url": "/assets/audio/sfx/ult_bhupen_1.mp3",
+   "bytes": 22300,
+   "hash": "b973a4506428",
+   "kind": "audio_sfx"
+  },
   "audio/voice_meta.json": {
    "url": "/assets/audio/voice_meta.json",
-   "bytes": 30570,
-   "hash": "f3bb5e2de43f",
+   "bytes": 63775,
+   "hash": "d82fca33886b",
    "kind": "json"
   },
   "audio/voice/ananya_ability_1.mp3": {
@@ -2835,6 +2967,354 @@
    "url": "/assets/audio/voice/banter_riya_bikram_reply.mp3",
    "bytes": 21986,
    "hash": "0000668df3ef",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_ability_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_ability_1.mp3",
+   "bytes": 17389,
+   "hash": "fc4458dac74b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_ability_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_ability_2.mp3",
+   "bytes": 13209,
+   "hash": "a9dfc171aafd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_enemySpotted_1.mp3",
+   "bytes": 14672,
+   "hash": "2bc44f9be689",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_enemySpotted_2.mp3",
+   "bytes": 12373,
+   "hash": "4296db80a2dc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_hit_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_hit_1.mp3",
+   "bytes": 13000,
+   "hash": "37918808ba13",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_hit_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_hit_2.mp3",
+   "bytes": 12164,
+   "hash": "d2543b13e921",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_kill_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_kill_1.mp3",
+   "bytes": 24285,
+   "hash": "25ff4a768f57",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_kill_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_kill_2.mp3",
+   "bytes": 11537,
+   "hash": "fb12dbd8020a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_kill_3.mp3": {
+   "url": "/assets/audio/voice/bhuban_kill_3.mp3",
+   "bytes": 10910,
+   "hash": "e764947d2512",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_lowAmmo_1.mp3",
+   "bytes": 9657,
+   "hash": "ce42681bb768",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_lowAmmo_2.mp3",
+   "bytes": 7985,
+   "hash": "ad50c222efba",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_lowHealth_1.mp3",
+   "bytes": 20941,
+   "hash": "69d812dedc4c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_lowHealth_2.mp3",
+   "bytes": 24494,
+   "hash": "7e49ce143989",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_multiKill_1.mp3",
+   "bytes": 42884,
+   "hash": "3406bec09ab3",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_multiKill_2.mp3",
+   "bytes": 18016,
+   "hash": "85ac9d98f63c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_reload_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_reload_1.mp3",
+   "bytes": 20941,
+   "hash": "a987f70243d1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_reload_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_reload_2.mp3",
+   "bytes": 16971,
+   "hash": "7d1dd83966be",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_respawn_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_respawn_1.mp3",
+   "bytes": 28465,
+   "hash": "71c3f996f351",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_roundLose_1.mp3",
+   "bytes": 14254,
+   "hash": "5a3aee3be8c6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_roundLose_2.mp3",
+   "bytes": 12582,
+   "hash": "15a24470b79c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_roundWin_1.mp3",
+   "bytes": 10284,
+   "hash": "835a168efbf4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_roundWin_2.mp3",
+   "bytes": 13000,
+   "hash": "1aaa7fa82a20",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_select_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_select_1.mp3",
+   "bytes": 25957,
+   "hash": "1649be321efb",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_spawn_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_spawn_1.mp3",
+   "bytes": 32435,
+   "hash": "220b09e2dc02",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_spawn_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_spawn_2.mp3",
+   "bytes": 17389,
+   "hash": "5ecdf711f2da",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_taunt_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_taunt_1.mp3",
+   "bytes": 23240,
+   "hash": "d477c804ce1c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_teammateDown_1.mp3",
+   "bytes": 12791,
+   "hash": "edba0443c631",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/bhuban_teammateDown_2.mp3",
+   "bytes": 15508,
+   "hash": "fd0340379a24",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhuban_ultimate_1.mp3": {
+   "url": "/assets/audio/voice/bhuban_ultimate_1.mp3",
+   "bytes": 27629,
+   "hash": "06736dd180c2",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_ability_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_ability_1.mp3",
+   "bytes": 10910,
+   "hash": "1320b129bf39",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_ability_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_ability_2.mp3",
+   "bytes": 21359,
+   "hash": "e0061abaecdc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_enemySpotted_1.mp3",
+   "bytes": 14045,
+   "hash": "b0ead3762a56",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_enemySpotted_2.mp3",
+   "bytes": 18643,
+   "hash": "82637097bba6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_hit_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_hit_1.mp3",
+   "bytes": 19061,
+   "hash": "2eafac4173ea",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_hit_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_hit_2.mp3",
+   "bytes": 14045,
+   "hash": "17c210a9bf6c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_kill_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_kill_1.mp3",
+   "bytes": 27838,
+   "hash": "fd6121bf6dde",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_kill_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_kill_2.mp3",
+   "bytes": 8194,
+   "hash": "3c42654ec2d0",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_kill_3.mp3": {
+   "url": "/assets/audio/voice/bhupen_kill_3.mp3",
+   "bytes": 13000,
+   "hash": "0eed7569cea5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_lowAmmo_1.mp3",
+   "bytes": 19897,
+   "hash": "227af16f8c31",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_lowAmmo_2.mp3",
+   "bytes": 10284,
+   "hash": "0a3708a57a06",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_lowHealth_1.mp3",
+   "bytes": 27211,
+   "hash": "fc80091cd927",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_lowHealth_2.mp3",
+   "bytes": 17180,
+   "hash": "a0b1c8570e80",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_multiKill_1.mp3",
+   "bytes": 60021,
+   "hash": "f23b4f76e6c0",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_multiKill_2.mp3",
+   "bytes": 16135,
+   "hash": "4419ea6040e1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_reload_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_reload_1.mp3",
+   "bytes": 22613,
+   "hash": "fd569e8da350",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_reload_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_reload_2.mp3",
+   "bytes": 15299,
+   "hash": "9815d80283bc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_respawn_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_respawn_1.mp3",
+   "bytes": 28883,
+   "hash": "9408c1ceda9b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_roundLose_1.mp3",
+   "bytes": 12373,
+   "hash": "8bd7fca7265c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_roundLose_2.mp3",
+   "bytes": 20315,
+   "hash": "9d520437eea5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_roundWin_1.mp3",
+   "bytes": 15717,
+   "hash": "eaf714ef7bb2",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_roundWin_2.mp3",
+   "bytes": 15299,
+   "hash": "431ae0690f83",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_select_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_select_1.mp3",
+   "bytes": 17180,
+   "hash": "507aef00919f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_spawn_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_spawn_1.mp3",
+   "bytes": 33898,
+   "hash": "2fec425938bc",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_spawn_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_spawn_2.mp3",
+   "bytes": 26375,
+   "hash": "d770c434e42c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_taunt_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_taunt_1.mp3",
+   "bytes": 15926,
+   "hash": "9a1b00531b11",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_teammateDown_1.mp3",
+   "bytes": 22404,
+   "hash": "927e89b12f6f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/bhupen_teammateDown_2.mp3",
+   "bytes": 17389,
+   "hash": "3f83fea9cadb",
+   "kind": "audio_voice"
+  },
+  "audio/voice/bhupen_ultimate_1.mp3": {
+   "url": "/assets/audio/voice/bhupen_ultimate_1.mp3",
+   "bytes": 51870,
+   "hash": "fe3b6f87d770",
    "kind": "audio_voice"
   },
   "audio/voice/bikram_ability_1.mp3": {
@@ -3197,6 +3677,186 @@
    "hash": "486ec210c59a",
    "kind": "audio_voice"
   },
+  "audio/voice/punish_ability_1.mp3": {
+   "url": "/assets/audio/voice/punish_ability_1.mp3",
+   "bytes": 12164,
+   "hash": "e15bb949a63b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_ability_2.mp3": {
+   "url": "/assets/audio/voice/punish_ability_2.mp3",
+   "bytes": 13000,
+   "hash": "243bb8c6b183",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_ability_3.mp3": {
+   "url": "/assets/audio/voice/punish_ability_3.mp3",
+   "bytes": 7358,
+   "hash": "a448e76185b4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/punish_enemySpotted_1.mp3",
+   "bytes": 15090,
+   "hash": "6e303d328c51",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/punish_enemySpotted_2.mp3",
+   "bytes": 10910,
+   "hash": "6d97bd0299af",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_hit_1.mp3": {
+   "url": "/assets/audio/voice/punish_hit_1.mp3",
+   "bytes": 11746,
+   "hash": "11434ecffd1e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_hit_2.mp3": {
+   "url": "/assets/audio/voice/punish_hit_2.mp3",
+   "bytes": 9239,
+   "hash": "07ee6bb33b96",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_kill_1.mp3": {
+   "url": "/assets/audio/voice/punish_kill_1.mp3",
+   "bytes": 17807,
+   "hash": "d1c28a1dfd7c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_kill_2.mp3": {
+   "url": "/assets/audio/voice/punish_kill_2.mp3",
+   "bytes": 6522,
+   "hash": "c9a13be43012",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_kill_3.mp3": {
+   "url": "/assets/audio/voice/punish_kill_3.mp3",
+   "bytes": 12791,
+   "hash": "df266a64eedb",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/punish_lowAmmo_1.mp3",
+   "bytes": 10075,
+   "hash": "5b2007783f4d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/punish_lowAmmo_2.mp3",
+   "bytes": 5477,
+   "hash": "28da884ee261",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/punish_lowHealth_1.mp3",
+   "bytes": 36615,
+   "hash": "436ad2fe807e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/punish_lowHealth_2.mp3",
+   "bytes": 19270,
+   "hash": "3daada615416",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/punish_multiKill_1.mp3",
+   "bytes": 27420,
+   "hash": "d4a681f11725",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/punish_multiKill_2.mp3",
+   "bytes": 10910,
+   "hash": "65a2f3640ac7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_reload_1.mp3": {
+   "url": "/assets/audio/voice/punish_reload_1.mp3",
+   "bytes": 17598,
+   "hash": "175af03e1ab7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_reload_2.mp3": {
+   "url": "/assets/audio/voice/punish_reload_2.mp3",
+   "bytes": 13836,
+   "hash": "e22b290d459f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_respawn_1.mp3": {
+   "url": "/assets/audio/voice/punish_respawn_1.mp3",
+   "bytes": 25957,
+   "hash": "20b97685f217",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/punish_roundLose_1.mp3",
+   "bytes": 14881,
+   "hash": "3913baa4b255",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/punish_roundLose_2.mp3",
+   "bytes": 12373,
+   "hash": "30713bed7ae6",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/punish_roundWin_1.mp3",
+   "bytes": 11328,
+   "hash": "79532cad5a38",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/punish_roundWin_2.mp3",
+   "bytes": 8821,
+   "hash": "a4dfa36b6ce4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_select_1.mp3": {
+   "url": "/assets/audio/voice/punish_select_1.mp3",
+   "bytes": 25121,
+   "hash": "1012d07da087",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_spawn_1.mp3": {
+   "url": "/assets/audio/voice/punish_spawn_1.mp3",
+   "bytes": 31390,
+   "hash": "1580c4581c9d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_spawn_2.mp3": {
+   "url": "/assets/audio/voice/punish_spawn_2.mp3",
+   "bytes": 16971,
+   "hash": "117737b8fe67",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_taunt_1.mp3": {
+   "url": "/assets/audio/voice/punish_taunt_1.mp3",
+   "bytes": 33689,
+   "hash": "4d88b353d358",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/punish_teammateDown_1.mp3",
+   "bytes": 8821,
+   "hash": "c9374f2e769e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/punish_teammateDown_2.mp3",
+   "bytes": 15717,
+   "hash": "6fb7904ffa61",
+   "kind": "audio_voice"
+  },
+  "audio/voice/punish_ultimate_1.mp3": {
+   "url": "/assets/audio/voice/punish_ultimate_1.mp3",
+   "bytes": 21777,
+   "hash": "b72a8e3fd44d",
+   "kind": "audio_voice"
+  },
   "audio/voice/riya_ability_1.mp3": {
    "url": "/assets/audio/voice/riya_ability_1.mp3",
    "bytes": 6522,
@@ -3375,6 +4035,180 @@
    "url": "/assets/audio/voice/riya_teammateDown_2.mp3",
    "bytes": 10284,
    "hash": "3f3508099569",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_ability_1.mp3": {
+   "url": "/assets/audio/voice/rolly_ability_1.mp3",
+   "bytes": 20315,
+   "hash": "6e460f152073",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_ability_2.mp3": {
+   "url": "/assets/audio/voice/rolly_ability_2.mp3",
+   "bytes": 16135,
+   "hash": "2575eba5f841",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_enemySpotted_1.mp3": {
+   "url": "/assets/audio/voice/rolly_enemySpotted_1.mp3",
+   "bytes": 7567,
+   "hash": "da044d3ce0d2",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_enemySpotted_2.mp3": {
+   "url": "/assets/audio/voice/rolly_enemySpotted_2.mp3",
+   "bytes": 14254,
+   "hash": "2b7c9efef02f",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_hit_1.mp3": {
+   "url": "/assets/audio/voice/rolly_hit_1.mp3",
+   "bytes": 12582,
+   "hash": "8f10aeb0da9a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_hit_2.mp3": {
+   "url": "/assets/audio/voice/rolly_hit_2.mp3",
+   "bytes": 8194,
+   "hash": "7576ef213662",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_kill_1.mp3": {
+   "url": "/assets/audio/voice/rolly_kill_1.mp3",
+   "bytes": 28256,
+   "hash": "4f7cd009bd69",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_kill_2.mp3": {
+   "url": "/assets/audio/voice/rolly_kill_2.mp3",
+   "bytes": 13418,
+   "hash": "06c762e32b54",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_kill_3.mp3": {
+   "url": "/assets/audio/voice/rolly_kill_3.mp3",
+   "bytes": 18434,
+   "hash": "483b7ece7775",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_lowAmmo_1.mp3": {
+   "url": "/assets/audio/voice/rolly_lowAmmo_1.mp3",
+   "bytes": 10492,
+   "hash": "5e3214b87234",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_lowAmmo_2.mp3": {
+   "url": "/assets/audio/voice/rolly_lowAmmo_2.mp3",
+   "bytes": 13836,
+   "hash": "beafb3cad10a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_lowHealth_1.mp3": {
+   "url": "/assets/audio/voice/rolly_lowHealth_1.mp3",
+   "bytes": 15717,
+   "hash": "077496e38dd5",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_lowHealth_2.mp3": {
+   "url": "/assets/audio/voice/rolly_lowHealth_2.mp3",
+   "bytes": 16344,
+   "hash": "53eb24f6bade",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_multiKill_1.mp3": {
+   "url": "/assets/audio/voice/rolly_multiKill_1.mp3",
+   "bytes": 33271,
+   "hash": "0b211253690d",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_multiKill_2.mp3": {
+   "url": "/assets/audio/voice/rolly_multiKill_2.mp3",
+   "bytes": 8403,
+   "hash": "f7a692c43f12",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_reload_1.mp3": {
+   "url": "/assets/audio/voice/rolly_reload_1.mp3",
+   "bytes": 20315,
+   "hash": "bfc92ae257d4",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_reload_2.mp3": {
+   "url": "/assets/audio/voice/rolly_reload_2.mp3",
+   "bytes": 7358,
+   "hash": "2081a88b5c94",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_respawn_1.mp3": {
+   "url": "/assets/audio/voice/rolly_respawn_1.mp3",
+   "bytes": 24703,
+   "hash": "6981d9a4c73b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_roundLose_1.mp3": {
+   "url": "/assets/audio/voice/rolly_roundLose_1.mp3",
+   "bytes": 11955,
+   "hash": "5a44a7977219",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_roundLose_2.mp3": {
+   "url": "/assets/audio/voice/rolly_roundLose_2.mp3",
+   "bytes": 12582,
+   "hash": "12176826c336",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_roundWin_1.mp3": {
+   "url": "/assets/audio/voice/rolly_roundWin_1.mp3",
+   "bytes": 12582,
+   "hash": "98aeb2558a78",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_roundWin_2.mp3": {
+   "url": "/assets/audio/voice/rolly_roundWin_2.mp3",
+   "bytes": 8403,
+   "hash": "b3538cfca8ee",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_select_1.mp3": {
+   "url": "/assets/audio/voice/rolly_select_1.mp3",
+   "bytes": 28883,
+   "hash": "72ca4fd24737",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_spawn_1.mp3": {
+   "url": "/assets/audio/voice/rolly_spawn_1.mp3",
+   "bytes": 33689,
+   "hash": "9a86b9b388a0",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_spawn_2.mp3": {
+   "url": "/assets/audio/voice/rolly_spawn_2.mp3",
+   "bytes": 14881,
+   "hash": "476719f51546",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_taunt_1.mp3": {
+   "url": "/assets/audio/voice/rolly_taunt_1.mp3",
+   "bytes": 33062,
+   "hash": "500efcc3073c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_teammateDown_1.mp3": {
+   "url": "/assets/audio/voice/rolly_teammateDown_1.mp3",
+   "bytes": 10075,
+   "hash": "a494bc891228",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_teammateDown_2.mp3": {
+   "url": "/assets/audio/voice/rolly_teammateDown_2.mp3",
+   "bytes": 16344,
+   "hash": "cb71552c8071",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rolly_ultimate_1.mp3": {
+   "url": "/assets/audio/voice/rolly_ultimate_1.mp3",
+   "bytes": 32435,
+   "hash": "98850ceab9f7",
    "kind": "audio_voice"
   }
  },
