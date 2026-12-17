@@ -26,7 +26,8 @@ async function cacheFirst(req, url) {
   const hit = await cache.match(key);
   if (hit) return hit;
   const res = await fetch(req);
-  if (res.ok && res.status === 200) cache.put(key, res.clone());
+  // never cache a dev-server HTML fallback (missing file) under an immutable asset URL
+  if (res.ok && res.status === 200 && !(res.headers.get('content-type') || '').includes('text/html')) cache.put(key, res.clone());
   return res;
 }
 
