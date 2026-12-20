@@ -1,4 +1,13 @@
-Third-party software shipped with this game, with the notices its licences require.
+Third-party software and data shipped with this game, with the notices their licences require.
+
+========================================================================
+Character movement (motion capture)
+========================================================================
+The 100STYLE Dataset by Ian Mason, https://doi.org/10.1145/3522618
+Licensed under Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+Changed for this game: strides were cut out of the recordings, looped, moved
+onto the game's skeleton and straightened. No endorsement is implied.
 
 ========================================================================
 three.js
