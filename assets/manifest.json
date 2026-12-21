@@ -1,6 +1,6 @@
 {
- "version": "f7d9f668bf84",
- "generated": "2026-12-20T21:21:35.507Z",
+ "version": "f4f1f0f0cd82",
+ "generated": "2026-12-21T21:00:18.555Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -2739,6 +2739,42 @@
    "url": "/assets/audio/sfx/amb_rain_1.mp3",
    "bytes": 144553,
    "hash": "fe41d2bd1f47",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/amb_wind_1.mp3": {
+   "url": "/assets/audio/sfx/amb_wind_1.mp3",
+   "bytes": 216651,
+   "hash": "1fbffbb0b38c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/thunder_1.mp3": {
+   "url": "/assets/audio/sfx/thunder_1.mp3",
+   "bytes": 84994,
+   "hash": "eca322f520f5",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/thunder_2.mp3": {
+   "url": "/assets/audio/sfx/thunder_2.mp3",
+   "bytes": 79979,
+   "hash": "9548f7e123b1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/thunder_3.mp3": {
+   "url": "/assets/audio/sfx/thunder_3.mp3",
+   "bytes": 74023,
+   "hash": "5fe565bb07ea",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/thunder_far_1.mp3": {
+   "url": "/assets/audio/sfx/thunder_far_1.mp3",
+   "bytes": 83427,
+   "hash": "7c2d4c6d6eb2",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/thunder_far_2.mp3": {
+   "url": "/assets/audio/sfx/thunder_far_2.mp3",
+   "bytes": 93458,
+   "hash": "718cc0e7c802",
    "kind": "audio_sfx"
   },
   "audio/sfx/amb_crowd_1.mp3": {
