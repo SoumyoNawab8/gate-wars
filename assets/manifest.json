@@ -1,6 +1,6 @@
 {
- "version": "93d974a40796",
- "generated": "2026-12-22T16:37:44.789Z",
+ "version": "ec9d162a189e",
+ "generated": "2026-12-22T18:10:52.621Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -1357,14 +1357,14 @@
   },
   "characters/anims.glb": {
    "url": "/assets/characters/anims.glb",
-   "bytes": 3895940,
-   "hash": "4c3d0e833128",
+   "bytes": 4087744,
+   "hash": "92e6f666c78b",
    "kind": "anims"
   },
   "characters/anim_meta.json": {
    "url": "/assets/characters/anim_meta.json",
-   "bytes": 12784,
-   "hash": "119e7a377fd4",
+   "bytes": 13635,
+   "hash": "4c5e5f68beef",
    "kind": "json"
   },
   "audio/sfx/fire_rifle_1.mp3": {
