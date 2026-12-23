@@ -1,6 +1,6 @@
 {
- "version": "ec9d162a189e",
- "generated": "2026-12-22T18:10:52.621Z",
+ "version": "d402e13b80a4",
+ "generated": "2026-12-23T19:10:11.103Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -295,158 +295,122 @@
   },
   "maps/parkstreet/zone_sw.glb": {
    "url": "/assets/maps/parkstreet/zone_sw.glb",
-   "bytes": 54984,
-   "hash": "850cccb9e4ae",
-   "kind": "env"
-  },
-  "maps/parkstreet/zone_s.glb": {
-   "url": "/assets/maps/parkstreet/zone_s.glb",
-   "bytes": 128152,
-   "hash": "03e168544d5d",
+   "bytes": 117084,
+   "hash": "5aa2642a9afd",
    "kind": "env"
   },
   "maps/parkstreet/zone_se.glb": {
    "url": "/assets/maps/parkstreet/zone_se.glb",
-   "bytes": 115856,
-   "hash": "78553e3ddadb",
+   "bytes": 126356,
+   "hash": "156eff238d15",
    "kind": "env"
   },
   "maps/parkstreet/zone_w.glb": {
    "url": "/assets/maps/parkstreet/zone_w.glb",
-   "bytes": 69144,
-   "hash": "8c19867448e1",
-   "kind": "env"
-  },
-  "maps/parkstreet/zone_c.glb": {
-   "url": "/assets/maps/parkstreet/zone_c.glb",
-   "bytes": 84408,
-   "hash": "18466b230372",
+   "bytes": 84464,
+   "hash": "75f599326040",
    "kind": "env"
   },
   "maps/parkstreet/zone_e.glb": {
    "url": "/assets/maps/parkstreet/zone_e.glb",
-   "bytes": 106736,
-   "hash": "1f8e804a4bc9",
+   "bytes": 138504,
+   "hash": "edbf325a6e07",
    "kind": "env"
   },
   "maps/parkstreet/zone_nw.glb": {
    "url": "/assets/maps/parkstreet/zone_nw.glb",
-   "bytes": 87404,
-   "hash": "b82d215f982f",
-   "kind": "env"
-  },
-  "maps/parkstreet/zone_n.glb": {
-   "url": "/assets/maps/parkstreet/zone_n.glb",
-   "bytes": 95320,
-   "hash": "bb37b33572da",
+   "bytes": 126632,
+   "hash": "8c10819a30c1",
    "kind": "env"
   },
   "maps/parkstreet/zone_ne.glb": {
    "url": "/assets/maps/parkstreet/zone_ne.glb",
-   "bytes": 105048,
-   "hash": "4d0f80668372",
+   "bytes": 112204,
+   "hash": "2a5f87b4202a",
    "kind": "env"
   },
   "maps/parkstreet/skyline.glb": {
    "url": "/assets/maps/parkstreet/skyline.glb",
-   "bytes": 636444,
-   "hash": "0172e0e7782a",
+   "bytes": 646784,
+   "hash": "85715ea81c09",
    "kind": "env"
   },
   "maps/parkstreet/gate.glb": {
    "url": "/assets/maps/parkstreet/gate.glb",
-   "bytes": 4873356,
-   "hash": "9c47e2d2ac2b",
+   "bytes": 5625588,
+   "hash": "ab15516e1702",
    "kind": "env"
   },
   "maps/parkstreet/facades.json": {
    "url": "/assets/maps/parkstreet/facades.json",
-   "bytes": 61110,
-   "hash": "34ad96902dda",
+   "bytes": 56944,
+   "hash": "3d99b0964bb1",
    "kind": "json"
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 1106632,
-   "hash": "98b913cb28d6",
+   "bytes": 499324,
+   "hash": "1d060c78173d",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 806035,
-   "hash": "7e1a2effcb9e",
+   "bytes": 541610,
+   "hash": "70603b22fdc0",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
    "url": "/assets/maps/parkstreet/pvs.json",
-   "bytes": 1747,
-   "hash": "c2e10132b18e",
+   "bytes": 1635,
+   "hash": "0b6c6e53660e",
    "kind": "json"
-  },
-  "maps/parkstreet/ao/ao_zone_c.jpg": {
-   "url": "/assets/maps/parkstreet/ao/ao_zone_c.ktx2",
-   "bytes": 418324,
-   "hash": "e8f72a65f3e6",
-   "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_e.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_e.ktx2",
-   "bytes": 433889,
-   "hash": "f7b2dcce6638",
-   "kind": "tex_linear"
-  },
-  "maps/parkstreet/ao/ao_zone_n.jpg": {
-   "url": "/assets/maps/parkstreet/ao/ao_zone_n.ktx2",
-   "bytes": 392350,
-   "hash": "84ec24b508bc",
+   "bytes": 428471,
+   "hash": "ae3706630708",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_ne.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_ne.ktx2",
-   "bytes": 427310,
-   "hash": "c1817eac7957",
+   "bytes": 413983,
+   "hash": "982bfa67cb3e",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
-   "bytes": 428081,
-   "hash": "a74214fae5e2",
-   "kind": "tex_linear"
-  },
-  "maps/parkstreet/ao/ao_zone_s.jpg": {
-   "url": "/assets/maps/parkstreet/ao/ao_zone_s.ktx2",
-   "bytes": 421148,
-   "hash": "c1ea3e0f6c9f",
+   "bytes": 411933,
+   "hash": "331460f54d7c",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_se.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_se.ktx2",
-   "bytes": 439118,
-   "hash": "61481721617c",
+   "bytes": 410428,
+   "hash": "83ad9f807752",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_sw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_sw.ktx2",
-   "bytes": 337548,
-   "hash": "93301efae984",
+   "bytes": 418481,
+   "hash": "cd42eb35e749",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
-   "bytes": 376010,
-   "hash": "a7ca058a67e6",
+   "bytes": 394917,
+   "hash": "1ea3ee6cc9ba",
    "kind": "tex_linear"
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 1961848,
-   "hash": "73d6bddc2063",
+   "bytes": 3082092,
+   "hash": "ae7572159c1f",
    "kind": "props"
   },
   "map/textures/materials.json": {
    "url": "/assets/map/textures/materials.json",
-   "bytes": 10839,
-   "hash": "ee3657f61398",
+   "bytes": 11862,
+   "hash": "e83bdacc1d52",
    "kind": "json"
   },
   "map/textures/asphalt_basecolor.jpg": {
@@ -1155,6 +1119,30 @@
    "url": "/assets/map/textures/xmas_banner_orm.ktx2",
    "bytes": 1270,
    "hash": "05b1a31fd7d5",
+   "kind": "tex_linear"
+  },
+  "map/textures/xmas_motif_basecolor.jpg": {
+   "url": "/assets/map/textures/xmas_motif_basecolor.ktx2",
+   "bytes": 90543,
+   "hash": "e9157f4fc2f4",
+   "kind": "tex_color"
+  },
+  "map/textures/xmas_motif_emissive.jpg": {
+   "url": "/assets/map/textures/xmas_motif_emissive.ktx2",
+   "bytes": 107280,
+   "hash": "e10b44845c9b",
+   "kind": "tex_color"
+  },
+  "map/textures/xmas_motif_normal.jpg": {
+   "url": "/assets/map/textures/xmas_motif_normal.ktx2",
+   "bytes": 817,
+   "hash": "a231602f1f00",
+   "kind": "tex_normal"
+  },
+  "map/textures/xmas_motif_orm.jpg": {
+   "url": "/assets/map/textures/xmas_motif_orm.ktx2",
+   "bytes": 1270,
+   "hash": "108d98498c71",
    "kind": "tex_linear"
   },
   "map/sky/christmas_env.hdr": {
@@ -4576,7 +4564,7 @@
     "tris": [
      8776,
      2629,
-     718
+     715
     ],
     "authored": false,
     "distances": [
@@ -4681,6 +4669,25 @@
     ],
     "cull": 260
    },
+   "cap_seller": {
+    "levels": [
+     "cap_seller",
+     "cap_seller_LOD1",
+     "cap_seller_LOD2"
+    ],
+    "tris": [
+     2592,
+     878,
+     630
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
    "car": {
     "levels": [
      "car",
@@ -4709,7 +4716,7 @@
     "tris": [
      1648,
      494,
-     118
+     122
     ],
     "authored": false,
     "distances": [
@@ -4740,8 +4747,27 @@
     ],
     "tris": [
      8754,
-     2625,
-     710
+     2619,
+     706
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
+   "fairy_figure": {
+    "levels": [
+     "fairy_figure",
+     "fairy_figure_LOD1",
+     "fairy_figure_LOD2"
+    ],
+    "tris": [
+     872,
+     312,
+     240
     ],
     "authored": false,
     "distances": [
@@ -4825,7 +4851,7 @@
      22,
      60
     ],
-    "cull": 120
+    "cull": 260
    },
    "hand_cart": {
     "levels": [
@@ -4941,6 +4967,79 @@
     ],
     "cull": 120
    },
+   "mary_figure": {
+    "levels": [
+     "mary_figure",
+     "mary_figure_LOD1",
+     "mary_figure_LOD2"
+    ],
+    "tris": [
+     624,
+     316,
+     140
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
+   "nativity_crib": {
+    "levels": [
+     "nativity_crib",
+     "nativity_crib_LOD1",
+     "nativity_crib_LOD2"
+    ],
+    "tris": [
+     1416,
+     558,
+     342
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
+   },
+   "park_bench": {
+    "levels": [
+     "park_bench",
+     "park_bench_LOD1",
+     "park_bench_LOD2"
+    ],
+    "tris": [
+     396,
+     118,
+     30
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 120
+   },
+   "park_gate": {
+    "levels": [
+     "park_gate",
+     "park_gate_LOD1"
+    ],
+    "tris": [
+     5568,
+     3518
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22
+    ],
+    "cull": 600
+   },
    "planter": {
     "levels": [
      "planter",
@@ -4968,7 +5067,7 @@
     ],
     "tris": [
      722,
-     172,
+     166,
      56
     ],
     "authored": false,
@@ -4998,6 +5097,25 @@
     ],
     "cull": 120
    },
+   "reindeer_gold": {
+    "levels": [
+     "reindeer_gold",
+     "reindeer_gold_LOD1",
+     "reindeer_gold_LOD2"
+    ],
+    "tris": [
+     676,
+     334,
+     150
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
    "rickshaw": {
     "levels": [
      "rickshaw",
@@ -5007,7 +5125,7 @@
     "tris": [
      1894,
      568,
-     150
+     148
     ],
     "authored": false,
     "distances": [
@@ -5044,7 +5162,7 @@
     ],
     "tris": [
      4004,
-     1200,
+     1201,
      320
     ],
     "authored": false,
@@ -5077,7 +5195,26 @@
     "tris": [
      828,
      284,
-     166
+     160
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
+   "sleigh_santa": {
+    "levels": [
+     "sleigh_santa",
+     "sleigh_santa_LOD1",
+     "sleigh_santa_LOD2"
+    ],
+    "tris": [
+     1576,
+     448,
+     136
     ],
     "authored": false,
     "distances": [
@@ -5142,7 +5279,7 @@
      22,
      60
     ],
-    "cull": 120
+    "cull": 260
    },
    "street_sign_v2": {
     "levels": [
@@ -5161,7 +5298,7 @@
      22,
      60
     ],
-    "cull": 120
+    "cull": 260
    },
    "streetlight": {
     "levels": [
@@ -5190,8 +5327,8 @@
     ],
     "tris": [
      9820,
-     2937,
-     800
+     2931,
+     801
     ],
     "authored": false,
     "distances": [
@@ -5352,6 +5489,63 @@
      60
     ],
     "cull": 260
+   },
+   "xmas_boot": {
+    "levels": [
+     "xmas_boot",
+     "xmas_boot_LOD1",
+     "xmas_boot_LOD2"
+    ],
+    "tris": [
+     960,
+     446,
+     368
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
+   },
+   "xmas_giant_tree": {
+    "levels": [
+     "xmas_giant_tree",
+     "xmas_giant_tree_LOD1",
+     "xmas_giant_tree_LOD2"
+    ],
+    "tris": [
+     8972,
+     4530,
+     3580
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
+   },
+   "xmas_stage": {
+    "levels": [
+     "xmas_stage",
+     "xmas_stage_LOD1",
+     "xmas_stage_LOD2"
+    ],
+    "tris": [
+     2176,
+     840,
+     570
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
    },
    "xmas_star": {
     "levels": [
