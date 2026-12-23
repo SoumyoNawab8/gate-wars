@@ -1,6 +1,6 @@
 {
- "version": "f5354bf46969",
- "generated": "2026-12-23T19:44:49.198Z",
+ "version": "eae48a5eeae1",
+ "generated": "2026-12-23T19:54:34.669Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -79,14 +79,14 @@
   },
   "map/colliders.glb": {
    "url": "/assets/map/colliders.glb",
-   "bytes": 1173708,
-   "hash": "a01ef21a8fc2",
+   "bytes": 1234300,
+   "hash": "2b33c6268482",
    "kind": "collider"
   },
   "map/map_meta.json": {
    "url": "/assets/map/map_meta.json",
    "bytes": 1099777,
-   "hash": "2534251763b2",
+   "hash": "c7364e107e7c",
    "kind": "json"
   },
   "map/pvs.json": {
@@ -223,14 +223,14 @@
   },
   "maps/sectorv/colliders.glb": {
    "url": "/assets/maps/sectorv/colliders.glb",
-   "bytes": 254292,
-   "hash": "162797514ffd",
+   "bytes": 270696,
+   "hash": "85cc4bed0ffc",
    "kind": "collider"
   },
   "maps/sectorv/map_meta.json": {
    "url": "/assets/maps/sectorv/map_meta.json",
-   "bytes": 207289,
-   "hash": "afe4e657889f",
+   "bytes": 207435,
+   "hash": "3bc8ce973c90",
    "kind": "json"
   },
   "maps/sectorv/pvs.json": {
@@ -349,14 +349,14 @@
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 499324,
-   "hash": "1d060c78173d",
+   "bytes": 586804,
+   "hash": "0f7b3218ebee",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 541610,
-   "hash": "70603b22fdc0",
+   "bytes": 541758,
+   "hash": "181c6fc71844",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
