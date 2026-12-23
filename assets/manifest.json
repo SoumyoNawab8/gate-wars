@@ -1,6 +1,6 @@
 {
- "version": "d402e13b80a4",
- "generated": "2026-12-23T19:10:11.103Z",
+ "version": "f5354bf46969",
+ "generated": "2026-12-23T19:44:49.198Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -1331,6 +1331,24 @@
    "hash": "8148aed9702f",
    "kind": "char"
   },
+  "characters/rani.glb": {
+   "url": "/assets/characters/rani.glb",
+   "bytes": 2922392,
+   "hash": "87ccfcf506f6",
+   "kind": "char"
+  },
+  "characters/low/rani.glb": {
+   "url": "/assets/characters/low/rani.glb",
+   "bytes": 1910220,
+   "hash": "8112270b42c8",
+   "kind": "char_low"
+  },
+  "characters/viewmodel_rani.glb": {
+   "url": "/assets/characters/viewmodel_rani.glb",
+   "bytes": 494832,
+   "hash": "698a3813b326",
+   "kind": "char"
+  },
   "characters/weapons.glb": {
    "url": "/assets/characters/weapons.glb",
    "bytes": 2570540,
@@ -1339,20 +1357,20 @@
   },
   "characters/items.glb": {
    "url": "/assets/characters/items.glb",
-   "bytes": 108240,
-   "hash": "5e9c0587bc82",
+   "bytes": 135992,
+   "hash": "f8db2bb3ae52",
    "kind": "kit"
   },
   "characters/anims.glb": {
    "url": "/assets/characters/anims.glb",
-   "bytes": 4087744,
-   "hash": "92e6f666c78b",
+   "bytes": 4616372,
+   "hash": "cebab61b7dd9",
    "kind": "anims"
   },
   "characters/anim_meta.json": {
    "url": "/assets/characters/anim_meta.json",
-   "bytes": 13635,
-   "hash": "4c5e5f68beef",
+   "bytes": 15810,
+   "hash": "33a4f8df6677",
    "kind": "json"
   },
   "audio/sfx/fire_rifle_1.mp3": {
@@ -3155,10 +3173,82 @@
    "hash": "b973a4506428",
    "kind": "audio_sfx"
   },
+  "audio/sfx/lathi_sweep_1.mp3": {
+   "url": "/assets/audio/sfx/lathi_sweep_1.mp3",
+   "bytes": 6940,
+   "hash": "772fd4aab044",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/lathi_sweep_2.mp3": {
+   "url": "/assets/audio/sfx/lathi_sweep_2.mp3",
+   "bytes": 6940,
+   "hash": "169ed9d15e7d",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bullet_freeze_1.mp3": {
+   "url": "/assets/audio/sfx/bullet_freeze_1.mp3",
+   "bytes": 5373,
+   "hash": "87ce03225fe4",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bullet_freeze_2.mp3": {
+   "url": "/assets/audio/sfx/bullet_freeze_2.mp3",
+   "bytes": 5373,
+   "hash": "136654ab9316",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bullet_freeze_3.mp3": {
+   "url": "/assets/audio/sfx/bullet_freeze_3.mp3",
+   "bytes": 5373,
+   "hash": "a4d44b78d5c1",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bullet_return_1.mp3": {
+   "url": "/assets/audio/sfx/bullet_return_1.mp3",
+   "bytes": 5373,
+   "hash": "2b4422980902",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/bullet_return_2.mp3": {
+   "url": "/assets/audio/sfx/bullet_return_2.mp3",
+   "bytes": 5373,
+   "hash": "d89ee9fbaf64",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/conch_1.mp3": {
+   "url": "/assets/audio/sfx/conch_1.mp3",
+   "bytes": 32958,
+   "hash": "62cd2caa867b",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/mudra_slam_1.mp3": {
+   "url": "/assets/audio/sfx/mudra_slam_1.mp3",
+   "bytes": 21987,
+   "hash": "e76be0afaa1c",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/reflect_flash_1.mp3": {
+   "url": "/assets/audio/sfx/reflect_flash_1.mp3",
+   "bytes": 7567,
+   "hash": "6aa38a54cf70",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/reflect_flash_2.mp3": {
+   "url": "/assets/audio/sfx/reflect_flash_2.mp3",
+   "bytes": 7567,
+   "hash": "077f14c9ae9e",
+   "kind": "audio_sfx"
+  },
+  "audio/sfx/ult_rani_1.mp3": {
+   "url": "/assets/audio/sfx/ult_rani_1.mp3",
+   "bytes": 27002,
+   "hash": "91aa66516573",
+   "kind": "audio_sfx"
+  },
   "audio/voice_meta.json": {
    "url": "/assets/audio/voice_meta.json",
-   "bytes": 48121,
-   "hash": "258c8dccd5d3",
+   "bytes": 54287,
+   "hash": "f9b3ca650fd6",
    "kind": "json"
   },
   "audio/voice/ananya_ability_1.mp3": {
@@ -4125,6 +4215,162 @@
    "url": "/assets/audio/voice/punish_ultimate_r1.mp3",
    "bytes": 7776,
    "hash": "11b7aab23a1e",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_ability3_d1.mp3": {
+   "url": "/assets/audio/voice/rani_ability3_d1.mp3",
+   "bytes": 17598,
+   "hash": "7829be754eb1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_ability_d1.mp3": {
+   "url": "/assets/audio/voice/rani_ability_d1.mp3",
+   "bytes": 5895,
+   "hash": "80236b089934",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_backup_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_backup_d1.mp3",
+   "bytes": 11328,
+   "hash": "331fd70a7073",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_goingIn_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_goingIn_d1.mp3",
+   "bytes": 16135,
+   "hash": "177716b623cd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_hold_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_hold_d1.mp3",
+   "bytes": 12582,
+   "hash": "7a101ee005fd",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_niceShot_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_niceShot_d1.mp3",
+   "bytes": 7358,
+   "hash": "2aad345d8641",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_onMyWay_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_onMyWay_d1.mp3",
+   "bytes": 13000,
+   "hash": "43971b5b3cf0",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_reloading_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_reloading_d1.mp3",
+   "bytes": 15926,
+   "hash": "7a22d6e71061",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_spotted_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_spotted_d1.mp3",
+   "bytes": 13836,
+   "hash": "9f0f426e1e82",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_callout_thanks_d1.mp3": {
+   "url": "/assets/audio/voice/rani_callout_thanks_d1.mp3",
+   "bytes": 16762,
+   "hash": "91d00cffaa8a",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_enemySpotted_above_d1.mp3": {
+   "url": "/assets/audio/voice/rani_enemySpotted_above_d1.mp3",
+   "bytes": 10910,
+   "hash": "29af4797ce44",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_enemySpotted_behind_d1.mp3": {
+   "url": "/assets/audio/voice/rani_enemySpotted_behind_d1.mp3",
+   "bytes": 10910,
+   "hash": "04f0e79a27a1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_enemySpotted_d1.mp3": {
+   "url": "/assets/audio/voice/rani_enemySpotted_d1.mp3",
+   "bytes": 15299,
+   "hash": "f25d68ba8436",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_enemySpotted_left_d1.mp3": {
+   "url": "/assets/audio/voice/rani_enemySpotted_left_d1.mp3",
+   "bytes": 13836,
+   "hash": "f1b78531f394",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_enemySpotted_right_d1.mp3": {
+   "url": "/assets/audio/voice/rani_enemySpotted_right_d1.mp3",
+   "bytes": 7985,
+   "hash": "8159620a1200",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_hit_d1.mp3": {
+   "url": "/assets/audio/voice/rani_hit_d1.mp3",
+   "bytes": 7985,
+   "hash": "1f81391bbe8c",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_kill_d1.mp3": {
+   "url": "/assets/audio/voice/rani_kill_d1.mp3",
+   "bytes": 6940,
+   "hash": "6d991f711625",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_lowAmmo_d1.mp3": {
+   "url": "/assets/audio/voice/rani_lowAmmo_d1.mp3",
+   "bytes": 16553,
+   "hash": "3ecfc55661f7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_lowHealth_d1.mp3": {
+   "url": "/assets/audio/voice/rani_lowHealth_d1.mp3",
+   "bytes": 20732,
+   "hash": "6bc02ea3e0e1",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_multiKill_d1.mp3": {
+   "url": "/assets/audio/voice/rani_multiKill_d1.mp3",
+   "bytes": 9239,
+   "hash": "91f6954eeb10",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_roundLose_d1.mp3": {
+   "url": "/assets/audio/voice/rani_roundLose_d1.mp3",
+   "bytes": 15717,
+   "hash": "27ae50806b06",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_roundWin_d1.mp3": {
+   "url": "/assets/audio/voice/rani_roundWin_d1.mp3",
+   "bytes": 14881,
+   "hash": "0f900028f17b",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_select_d1.mp3": {
+   "url": "/assets/audio/voice/rani_select_d1.mp3",
+   "bytes": 21568,
+   "hash": "7b8baa3cff58",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_spawn_d1.mp3": {
+   "url": "/assets/audio/voice/rani_spawn_d1.mp3",
+   "bytes": 5477,
+   "hash": "f1583ddb1ef7",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_teammateDown_d1.mp3": {
+   "url": "/assets/audio/voice/rani_teammateDown_d1.mp3",
+   "bytes": 21777,
+   "hash": "70061c1e4162",
+   "kind": "audio_voice"
+  },
+  "audio/voice/rani_ultimate_d1.mp3": {
+   "url": "/assets/audio/voice/rani_ultimate_d1.mp3",
+   "bytes": 16553,
+   "hash": "46ad111c9448",
    "kind": "audio_voice"
   },
   "audio/voice/riya_ability_r1.mp3": {
