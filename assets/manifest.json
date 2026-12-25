@@ -1,6 +1,6 @@
 {
- "version": "d2ae8a6dd6fb",
- "generated": "2026-12-25T14:46:15.153Z",
+ "version": "9e635093c859",
+ "generated": "2026-12-25T15:13:06.681Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -349,14 +349,14 @@
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 1227980,
-   "hash": "015ca9b54446",
+   "bytes": 1227812,
+   "hash": "4a61c5b72224",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 764563,
-   "hash": "4c242608bf37",
+   "bytes": 764616,
+   "hash": "827bcb439dbe",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
@@ -379,8 +379,8 @@
   },
   "maps/parkstreet/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
-   "bytes": 423068,
-   "hash": "5d4c1b0957f4",
+   "bytes": 421811,
+   "hash": "b848d553f3ee",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_se.jpg": {
@@ -397,14 +397,14 @@
   },
   "maps/parkstreet/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
-   "bytes": 429902,
-   "hash": "edc0ee98a755",
+   "bytes": 430016,
+   "hash": "bcb64f78a918",
    "kind": "tex_linear"
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 3113268,
-   "hash": "23fd978dd3f6",
+   "bytes": 3115428,
+   "hash": "e19b0853e29d",
    "kind": "props"
   },
   "map/textures/materials.json": {
@@ -4942,8 +4942,8 @@
     ],
     "tris": [
      9592,
-     2874,
-     781
+     2873,
+     779
     ],
     "authored": false,
     "distances": [
@@ -4962,7 +4962,7 @@
     "tris": [
      1648,
      494,
-     118
+     114
     ],
     "authored": false,
     "distances": [
@@ -5051,7 +5051,7 @@
     "tris": [
      920,
      284,
-     134
+     140
     ],
     "authored": false,
     "distances": [
@@ -5070,7 +5070,7 @@
     "tris": [
      4408,
      1322,
-     352
+     350
     ],
     "authored": false,
     "distances": [
@@ -5222,7 +5222,7 @@
     "tris": [
      624,
      316,
-     140
+     136
     ],
     "authored": false,
     "distances": [
@@ -5241,7 +5241,7 @@
     "tris": [
      1416,
      558,
-     350
+     344
     ],
     "authored": false,
     "distances": [
@@ -5313,7 +5313,7 @@
     ],
     "tris": [
      722,
-     172,
+     174,
      56
     ],
     "authored": false,
@@ -5595,7 +5595,7 @@
     "tris": [
      828,
      284,
-     168
+     160
     ],
     "authored": false,
     "distances": [
@@ -5613,7 +5613,7 @@
     ],
     "tris": [
      1576,
-     450,
+     448,
      136
     ],
     "authored": false,
@@ -5727,8 +5727,8 @@
     ],
     "tris": [
      9820,
-     2937,
-     800
+     2941,
+     801
     ],
     "authored": false,
     "distances": [
@@ -5937,7 +5937,7 @@
     "tris": [
      2176,
      840,
-     570
+     558
     ],
     "authored": false,
     "distances": [
