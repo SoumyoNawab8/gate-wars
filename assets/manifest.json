@@ -1,6 +1,6 @@
 {
- "version": "3c966c1de12a",
- "generated": "2026-12-25T12:46:01.100Z",
+ "version": "d2ae8a6dd6fb",
+ "generated": "2026-12-25T14:46:15.153Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -79,14 +79,14 @@
   },
   "map/colliders.glb": {
    "url": "/assets/map/colliders.glb",
-   "bytes": 1328572,
-   "hash": "4670a74dc84e",
+   "bytes": 2533200,
+   "hash": "9541e9ce1bbd",
    "kind": "collider"
   },
   "map/map_meta.json": {
    "url": "/assets/map/map_meta.json",
-   "bytes": 1162235,
-   "hash": "8a69dfc6e741",
+   "bytes": 1338329,
+   "hash": "a614864fa03f",
    "kind": "json"
   },
   "map/pvs.json": {
@@ -97,56 +97,56 @@
   },
   "map/ao/ao_zone_c.jpg": {
    "url": "/assets/map/ao/ao_zone_c.ktx2",
-   "bytes": 436669,
-   "hash": "b4835354d205",
+   "bytes": 438118,
+   "hash": "29efefdcf8e8",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_e.jpg": {
    "url": "/assets/map/ao/ao_zone_e.ktx2",
-   "bytes": 428631,
-   "hash": "680bc673bfbd",
+   "bytes": 432485,
+   "hash": "42b43f7d4792",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_gate.jpg": {
    "url": "/assets/map/ao/ao_zone_gate.ktx2",
-   "bytes": 433509,
-   "hash": "4a1909ecaccc",
+   "bytes": 435075,
+   "hash": "c0a005f8fe70",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_ne.jpg": {
    "url": "/assets/map/ao/ao_zone_ne.ktx2",
-   "bytes": 250451,
-   "hash": "5ab0721b56b3",
+   "bytes": 251534,
+   "hash": "3f988e6a3c28",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_nw.jpg": {
    "url": "/assets/map/ao/ao_zone_nw.ktx2",
-   "bytes": 428087,
-   "hash": "7f92afeffd06",
+   "bytes": 430729,
+   "hash": "0396051d3613",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_se.jpg": {
    "url": "/assets/map/ao/ao_zone_se.ktx2",
-   "bytes": 440876,
-   "hash": "f7f2295714e8",
+   "bytes": 446663,
+   "hash": "158d6a2e16d2",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_station.jpg": {
    "url": "/assets/map/ao/ao_zone_station.ktx2",
-   "bytes": 442034,
-   "hash": "4ba22ec9de52",
+   "bytes": 447494,
+   "hash": "c461d71fcf4e",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_sw.jpg": {
    "url": "/assets/map/ao/ao_zone_sw.ktx2",
-   "bytes": 447150,
-   "hash": "267208e2dd58",
+   "bytes": 449855,
+   "hash": "ec7761f2bdc1",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_w.jpg": {
    "url": "/assets/map/ao/ao_zone_w.ktx2",
-   "bytes": 438479,
-   "hash": "3e9e18fe2799",
+   "bytes": 442507,
+   "hash": "045d2646ab85",
    "kind": "tex_linear"
   },
   "maps/sectorv/zone_sw.glb": {
@@ -223,14 +223,14 @@
   },
   "maps/sectorv/colliders.glb": {
    "url": "/assets/maps/sectorv/colliders.glb",
-   "bytes": 276948,
-   "hash": "0c730d1edf55",
+   "bytes": 390852,
+   "hash": "8f921248adfe",
    "kind": "collider"
   },
   "maps/sectorv/map_meta.json": {
    "url": "/assets/maps/sectorv/map_meta.json",
-   "bytes": 218281,
-   "hash": "3a28d37428f2",
+   "bytes": 253586,
+   "hash": "7d8c67cb6614",
    "kind": "json"
   },
   "maps/sectorv/pvs.json": {
@@ -241,92 +241,92 @@
   },
   "maps/sectorv/ao/ao_zone_c.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_c.ktx2",
-   "bytes": 370219,
-   "hash": "48f1fea111bd",
+   "bytes": 371883,
+   "hash": "e875852b9ff9",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_e.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_e.ktx2",
-   "bytes": 325080,
-   "hash": "45511f5d500f",
+   "bytes": 335369,
+   "hash": "4f11847ab6d2",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_n.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_n.ktx2",
-   "bytes": 374166,
-   "hash": "562dcdc60261",
+   "bytes": 376724,
+   "hash": "e26bbcb5530c",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_ne.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_ne.ktx2",
-   "bytes": 303699,
-   "hash": "30e795dbbfa8",
+   "bytes": 319771,
+   "hash": "ccad449c7906",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_nw.ktx2",
-   "bytes": 370702,
-   "hash": "dd3db435c7f9",
+   "bytes": 373332,
+   "hash": "ee8f7389812f",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_s.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_s.ktx2",
-   "bytes": 444919,
-   "hash": "a5694fddbd42",
+   "bytes": 446024,
+   "hash": "6691d9b29b3b",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_se.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_se.ktx2",
-   "bytes": 404049,
-   "hash": "0d9c232cb872",
+   "bytes": 406695,
+   "hash": "0b97e8275d61",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_sw.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_sw.ktx2",
-   "bytes": 453769,
-   "hash": "1eb1fa49c90f",
+   "bytes": 459698,
+   "hash": "98a3a43bc2fd",
    "kind": "tex_linear"
   },
   "maps/sectorv/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/sectorv/ao/ao_zone_w.ktx2",
-   "bytes": 339344,
-   "hash": "0461421a39ed",
+   "bytes": 340144,
+   "hash": "4e0212cc68a5",
    "kind": "tex_linear"
   },
   "maps/parkstreet/zone_sw.glb": {
    "url": "/assets/maps/parkstreet/zone_sw.glb",
-   "bytes": 158784,
-   "hash": "4a2da734c9d0",
+   "bytes": 161512,
+   "hash": "52c7bb4179a0",
    "kind": "env"
   },
   "maps/parkstreet/zone_se.glb": {
    "url": "/assets/maps/parkstreet/zone_se.glb",
-   "bytes": 145708,
-   "hash": "84134dc06324",
+   "bytes": 145308,
+   "hash": "2239b8da648a",
    "kind": "env"
   },
   "maps/parkstreet/zone_w.glb": {
    "url": "/assets/maps/parkstreet/zone_w.glb",
-   "bytes": 129792,
-   "hash": "e1ac11b4413c",
+   "bytes": 130800,
+   "hash": "2d21b2064e63",
    "kind": "env"
   },
   "maps/parkstreet/zone_e.glb": {
    "url": "/assets/maps/parkstreet/zone_e.glb",
-   "bytes": 145924,
-   "hash": "5cb3a4ceb1c4",
+   "bytes": 146748,
+   "hash": "cb0b1b005254",
    "kind": "env"
   },
   "maps/parkstreet/zone_nw.glb": {
    "url": "/assets/maps/parkstreet/zone_nw.glb",
-   "bytes": 142564,
-   "hash": "a45e832b65b4",
+   "bytes": 143608,
+   "hash": "07656d2283ad",
    "kind": "env"
   },
   "maps/parkstreet/zone_ne.glb": {
    "url": "/assets/maps/parkstreet/zone_ne.glb",
-   "bytes": 153432,
-   "hash": "4cab37f29489",
+   "bytes": 153372,
+   "hash": "b3fe5f0482e8",
    "kind": "env"
   },
   "maps/parkstreet/skyline.glb": {
@@ -337,26 +337,26 @@
   },
   "maps/parkstreet/gate.glb": {
    "url": "/assets/maps/parkstreet/gate.glb",
-   "bytes": 5864624,
-   "hash": "900d044d8507",
+   "bytes": 5846364,
+   "hash": "ca7904fd2f00",
    "kind": "env"
   },
   "maps/parkstreet/facades.json": {
    "url": "/assets/maps/parkstreet/facades.json",
-   "bytes": 90706,
-   "hash": "9c1e71eefcd5",
+   "bytes": 91346,
+   "hash": "4cf22ab87b65",
    "kind": "json"
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 636484,
-   "hash": "0c5141389ffb",
+   "bytes": 1227980,
+   "hash": "015ca9b54446",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 576507,
-   "hash": "1a6a2c49c8f2",
+   "bytes": 764563,
+   "hash": "4c242608bf37",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
@@ -367,44 +367,44 @@
   },
   "maps/parkstreet/ao/ao_zone_e.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_e.ktx2",
-   "bytes": 427126,
-   "hash": "e601f8e62dc8",
+   "bytes": 429835,
+   "hash": "736c0386c591",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_ne.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_ne.ktx2",
-   "bytes": 427337,
-   "hash": "33582afb0538",
+   "bytes": 423586,
+   "hash": "6eb3542dfa76",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
-   "bytes": 419184,
-   "hash": "d54c2e8b6e07",
+   "bytes": 423068,
+   "hash": "5d4c1b0957f4",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_se.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_se.ktx2",
-   "bytes": 417808,
-   "hash": "7cf9d7d6f811",
+   "bytes": 420978,
+   "hash": "3c1a431f2fba",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_sw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_sw.ktx2",
-   "bytes": 428983,
-   "hash": "5fe27ce5dc4d",
+   "bytes": 424713,
+   "hash": "07c8e780648b",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
-   "bytes": 423500,
-   "hash": "b0ab7bb7f038",
+   "bytes": 429902,
+   "hash": "edc0ee98a755",
    "kind": "tex_linear"
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 3082896,
-   "hash": "fa7d0ddd3670",
+   "bytes": 3113268,
+   "hash": "23fd978dd3f6",
    "kind": "props"
   },
   "map/textures/materials.json": {
@@ -4810,7 +4810,7 @@
     "tris": [
      8776,
      2629,
-     715
+     719
     ],
     "authored": false,
     "distances": [
@@ -4905,7 +4905,7 @@
     "tris": [
      1408,
      490,
-     282
+     276
     ],
     "authored": false,
     "distances": [
@@ -4942,8 +4942,8 @@
     ],
     "tris": [
      9592,
-     2873,
-     783
+     2874,
+     781
     ],
     "authored": false,
     "distances": [
@@ -4962,7 +4962,7 @@
     "tris": [
      1648,
      494,
-     122
+     118
     ],
     "authored": false,
     "distances": [
@@ -4993,8 +4993,8 @@
     ],
     "tris": [
      8754,
-     2619,
-     712
+     2618,
+     718
     ],
     "authored": false,
     "distances": [
@@ -5051,7 +5051,7 @@
     "tris": [
      920,
      284,
-     140
+     134
     ],
     "authored": false,
     "distances": [
@@ -5089,7 +5089,7 @@
     "tris": [
      388,
      160,
-     86
+     84
     ],
     "authored": false,
     "distances": [
@@ -5222,7 +5222,7 @@
     "tris": [
      624,
      316,
-     136
+     140
     ],
     "authored": false,
     "distances": [
@@ -5241,7 +5241,7 @@
     "tris": [
      1416,
      558,
-     336
+     350
     ],
     "authored": false,
     "distances": [
@@ -5313,7 +5313,7 @@
     ],
     "tris": [
      722,
-     166,
+     172,
      56
     ],
     "authored": false,
@@ -5408,7 +5408,7 @@
     ],
     "tris": [
      4004,
-     1200,
+     1201,
      320
     ],
     "authored": false,
@@ -5418,6 +5418,160 @@
      60
     ],
     "cull": 120
+   },
+   "shop_a": {
+    "levels": [
+     "shop_a",
+     "shop_a_LOD1",
+     "shop_a_LOD2"
+    ],
+    "tris": [
+     212,
+     80,
+     50
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
+   },
+   "shop_awning_a": {
+    "levels": [
+     "shop_awning_a"
+    ],
+    "tris": [
+     120
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "shop_awning_b": {
+    "levels": [
+     "shop_awning_b"
+    ],
+    "tris": [
+     120
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "shop_awning_c": {
+    "levels": [
+     "shop_awning_c"
+    ],
+    "tris": [
+     120
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "shop_b": {
+    "levels": [
+     "shop_b",
+     "shop_b_LOD1",
+     "shop_b_LOD2"
+    ],
+    "tris": [
+     212,
+     80,
+     38
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
+   },
+   "shop_c": {
+    "levels": [
+     "shop_c",
+     "shop_c_LOD1",
+     "shop_c_LOD2"
+    ],
+    "tris": [
+     212,
+     80,
+     38
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 600
+   },
+   "shop_counter": {
+    "levels": [
+     "shop_counter"
+    ],
+    "tris": [
+     148
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 260
+   },
+   "shop_shelf": {
+    "levels": [
+     "shop_shelf",
+     "shop_shelf_LOD1",
+     "shop_shelf_LOD2"
+    ],
+    "tris": [
+     204,
+     164,
+     16
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 120
+   },
+   "shop_shutter": {
+    "levels": [
+     "shop_shutter"
+    ],
+    "tris": [
+     120
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
+   },
+   "shop_wall": {
+    "levels": [
+     "shop_wall"
+    ],
+    "tris": [
+     24
+    ],
+    "authored": false,
+    "distances": [
+     0
+    ],
+    "cull": 600
    },
    "shrub": {
     "levels": [
@@ -5441,7 +5595,7 @@
     "tris": [
      828,
      284,
-     162
+     168
     ],
     "authored": false,
     "distances": [
@@ -5573,7 +5727,7 @@
     ],
     "tris": [
      9820,
-     2931,
+     2937,
      800
     ],
     "authored": false,
@@ -5744,7 +5898,7 @@
     ],
     "tris": [
      960,
-     446,
+     450,
      368
     ],
     "authored": false,
@@ -5783,7 +5937,7 @@
     "tris": [
      2176,
      840,
-     562
+     570
     ],
     "authored": false,
     "distances": [
