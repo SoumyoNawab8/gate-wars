@@ -1,6 +1,6 @@
 {
- "version": "9e635093c859",
- "generated": "2026-12-25T15:13:06.681Z",
+ "version": "d1e4b5fd4f94",
+ "generated": "2026-12-25T15:50:22.108Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -79,14 +79,14 @@
   },
   "map/colliders.glb": {
    "url": "/assets/map/colliders.glb",
-   "bytes": 2533200,
-   "hash": "9541e9ce1bbd",
+   "bytes": 2569680,
+   "hash": "8359f391402b",
    "kind": "collider"
   },
   "map/map_meta.json": {
    "url": "/assets/map/map_meta.json",
-   "bytes": 1338329,
-   "hash": "a614864fa03f",
+   "bytes": 1343379,
+   "hash": "14049fbbc74b",
    "kind": "json"
   },
   "map/pvs.json": {
@@ -223,14 +223,14 @@
   },
   "maps/sectorv/colliders.glb": {
    "url": "/assets/maps/sectorv/colliders.glb",
-   "bytes": 390852,
-   "hash": "8f921248adfe",
+   "bytes": 402948,
+   "hash": "1a66c65b85d6",
    "kind": "collider"
   },
   "maps/sectorv/map_meta.json": {
    "url": "/assets/maps/sectorv/map_meta.json",
-   "bytes": 253586,
-   "hash": "7d8c67cb6614",
+   "bytes": 255988,
+   "hash": "34948b8d64cf",
    "kind": "json"
   },
   "maps/sectorv/pvs.json": {
@@ -349,14 +349,14 @@
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 1227812,
-   "hash": "4a61c5b72224",
+   "bytes": 1288292,
+   "hash": "9471b14fe85f",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 764616,
-   "hash": "827bcb439dbe",
+   "bytes": 776636,
+   "hash": "6289bdc1b107",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
@@ -403,8 +403,8 @@
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 3115428,
-   "hash": "e19b0853e29d",
+   "bytes": 3236628,
+   "hash": "ecebe97acd05",
    "kind": "props"
   },
   "map/textures/materials.json": {
@@ -4905,7 +4905,7 @@
     "tris": [
      1408,
      490,
-     276
+     284
     ],
     "authored": false,
     "distances": [
@@ -4924,7 +4924,7 @@
     "tris": [
      2592,
      878,
-     626
+     630
     ],
     "authored": false,
     "distances": [
@@ -4943,7 +4943,7 @@
     "tris": [
      9592,
      2873,
-     779
+     783
     ],
     "authored": false,
     "distances": [
@@ -4962,7 +4962,7 @@
     "tris": [
      1648,
      494,
-     114
+     118
     ],
     "authored": false,
     "distances": [
@@ -4993,8 +4993,8 @@
     ],
     "tris": [
      8754,
-     2618,
-     718
+     2619,
+     710
     ],
     "authored": false,
     "distances": [
@@ -5051,7 +5051,7 @@
     "tris": [
      920,
      284,
-     140
+     134
     ],
     "authored": false,
     "distances": [
@@ -5070,7 +5070,7 @@
     "tris": [
      4408,
      1322,
-     350
+     352
     ],
     "authored": false,
     "distances": [
@@ -5089,7 +5089,7 @@
     "tris": [
      388,
      160,
-     84
+     86
     ],
     "authored": false,
     "distances": [
@@ -5117,6 +5117,25 @@
      60
     ],
     "cull": 120
+   },
+   "hand_rickshaw": {
+    "levels": [
+     "hand_rickshaw",
+     "hand_rickshaw_LOD1",
+     "hand_rickshaw_LOD2"
+    ],
+    "tris": [
+     3348,
+     994,
+     260
+    ],
+    "authored": false,
+    "distances": [
+     0,
+     22,
+     60
+    ],
+    "cull": 260
    },
    "hoarding_a": {
     "levels": [
@@ -5241,7 +5260,7 @@
     "tris": [
      1416,
      558,
-     344
+     336
     ],
     "authored": false,
     "distances": [
@@ -5313,7 +5332,7 @@
     ],
     "tris": [
      722,
-     174,
+     170,
      56
     ],
     "authored": false,
@@ -5408,7 +5427,7 @@
     ],
     "tris": [
      4004,
-     1201,
+     1200,
      320
     ],
     "authored": false,
@@ -5595,7 +5614,7 @@
     "tris": [
      828,
      284,
-     160
+     162
     ],
     "authored": false,
     "distances": [
@@ -5726,9 +5745,9 @@
      "taxi_LOD2"
     ],
     "tris": [
-     9820,
-     2941,
-     801
+     12392,
+     3713,
+     1014
     ],
     "authored": false,
     "distances": [
@@ -5937,7 +5956,7 @@
     "tris": [
      2176,
      840,
-     558
+     572
     ],
     "authored": false,
     "distances": [
