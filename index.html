@@ -33,18 +33,18 @@
         if (matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) return lock();
         try {
           var r = JSON.parse(sessionStorage.getItem('gw.reconnect'));
-          if (r && Date.now() - r.at < 60000) return lock(); // NET.reconnectSeconds
+          if (r && Date.now() - r.at < 120000) return lock(); // NET.reconnectSeconds
         } catch (e) {}
         document.documentElement.classList.add('landing', 'portrait-ok');
       })();
     </script>
     <style>html,body{background:#0e1116;margin:0}#boot{z-index:19;text-align:center;color:#e8eaee;background:radial-gradient(circle at 50% 40%,#1d2430,#0b0e13);flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:24px;font:14px/1.4 system-ui,sans-serif;display:flex;position:fixed;inset:0}#boot h1{letter-spacing:.04em;margin:0;font-size:20px}#boot i{border:4px solid #232a35;border-top-color:#e0a03a;border-radius:50%;width:36px;height:36px;animation:.9s linear infinite bootspin}#boot p{color:#aab3c0;margin:0}#boot button{color:#fff;background:#2b6cb0;border:0;border-radius:8px;padding:10px 22px;font:600 14px system-ui,sans-serif;display:none}#boot.slow button{display:block}@keyframes bootspin{to{transform:rotate(360deg)}}</style>
-    <script type="module" crossorigin src="/gate-wars/assets/index-CelfT5ob.js"></script>
-    <link rel="stylesheet" crossorigin href="/gate-wars/assets/index-D4tS6BPq.css">
+    <script type="module" crossorigin src="/gate-wars/assets/index-C_RwBnGi.js"></script>
+    <link rel="stylesheet" crossorigin href="/gate-wars/assets/index-C8SrjAPq.css">
   </head>
   <body>
     <div id="app"></div>
-    <main id="landing">
+    <main id="landing" class="dark">
       <canvas class="lp-3d" aria-hidden="true"></canvas>
       <div class="lp-atmo" aria-hidden="true"></div>
       <div class="lp-reticle" aria-hidden="true"><div class="lp-reticle-ring"><div></div></div><span>SCROLL</span></div>
@@ -54,7 +54,7 @@
           <a class="lp-brandmark" href="#lp-gate" data-zone="0" data-cursor="TOP"><span class="lp-glyph"></span><span class="lp-mono">Gate Wars</span></a>
           <div class="lp-chrome-ctrl">
             <button type="button" class="lp-sound lp-mono" data-cursor="AUDIO" aria-pressed="true"><span>Sound on</span><span class="lp-bars"><i></i><i></i><i></i></span></button>
-            <a class="lp-hair lp-mono" href="?play=quick" data-cursor="PLAY">Play now ↗</a>
+            <a class="lp-hair lp-mono lp-top-play" href="?play=quick" data-cursor="PLAY">Play ↗</a>
           </div>
         </div>
         <div class="lp-chrome-bottom">
@@ -69,9 +69,10 @@
       </header>
 
       <section id="lp-gate" class="lp-zone">
+        <img class="lp-hero" src="/gate-wars/landing/hero.jpg" alt="Biswa Bangla Gate in the game, with a yellow Kolkata taxi, auto rickshaws and krishnachura trees in flower" width="1600" height="900" fetchpriority="high" />
         <div class="lp-zone-text">
-          <p class="lp-eyebrow lp-mono" data-scramble="22.5786° N · 88.4718° E · New Town, Kolkata">22.5786° N · 88.4718° E · New Town, Kolkata</p>
-          <h1 class="lp-title" data-scramble="Gate Wars">Gate Wars</h1>
+          <p class="lp-eyebrow lp-mono">22.5786° N · 88.4718° E · New Town, Kolkata</p>
+          <h1 class="lp-title">Gate Wars</h1>
           <p class="lp-sub">Kolkata is the battlefield. A free multiplayer shooter in your browser: fight around Biswa Bangla Gate, Sector V and Park Street.</p>
           <div class="lp-ctas">
             <a class="lp-hair lp-mono lp-primary" href="?play=quick" data-cursor="PLAY">[ Play now <span lang="bn">· চলো খেলি</span> ↗ ]</a>
@@ -83,8 +84,8 @@
 
       <section id="lp-fighters" class="lp-zone">
         <div class="lp-zone-text">
-          <p class="lp-eyebrow lp-mono" lang="bn" data-scramble="02 · নয় যোদ্ধা · Nine fighters">02 · নয় যোদ্ধা · Nine fighters</p>
-          <h2 class="lp-heading" data-scramble="Pick your fighter">Pick your fighter</h2>
+          <p class="lp-eyebrow lp-mono" lang="bn">02 · নয় যোদ্ধা · Nine fighters</p>
+          <h2 class="lp-heading">Pick your fighter</h2>
           <p class="lp-sub">Each has an ability, an ultimate and plenty to say in Bengali. Click a fighter, or a name below, to look round them and hear them talk.</p>
         </div>
         <ul class="lp-roster">
@@ -112,11 +113,11 @@
       <section id="lp-arenas" class="lp-zone">
         <div class="lp-arena-grid">
           <div>
-            <p class="lp-eyebrow lp-mono" lang="bn" data-scramble="03 · তিনটে ময়দান · Three arenas">03 · তিনটে ময়দান · Three arenas</p>
-            <h2 class="lp-heading" data-scramble="Streets you already know">Streets you already know</h2>
+            <p class="lp-eyebrow lp-mono" lang="bn">03 · তিনটে ময়দান · Three arenas</p>
+            <h2 class="lp-heading">Streets you already know</h2>
             <p class="lp-sub">Built from OpenStreetMap data, so the roads run where they really run.</p>
             <dl class="lp-facts">
-              <div><dt class="lp-mono-xs">In a match</dt><dd>Up to 10 players, bots fill the rest</dd></div>
+              <div><dt class="lp-mono-xs">In a match</dt><dd>40 fighters, 20 against 20: bots fill the empty places</dd></div>
               <div><dt class="lp-mono-xs">Ways to win</dt><dd>Team Deathmatch to 240 · Free-for-All to 40 · Domination</dd></div>
               <div><dt class="lp-mono-xs">Arsenal</dt><dd>13 guns, from the Chhota P9 to the Bajra .50</dd></div>
               <div><dt class="lp-mono-xs">Costs</dt><dd>Nothing. No account either.</dd></div>
@@ -124,9 +125,9 @@
           </div>
           <div class="lp-maps">
             <p class="lp-mono-xs lp-dim">Choose a map</p>
-            <a class="lp-map lp-mono on" href="?play=practice&amp;map=newtown" data-map="0" data-cursor="PLAY"><span>New Town</span><span>Biswa Bangla Gate · Practice ↗</span></a>
-            <a class="lp-map lp-mono" href="?play=practice&amp;map=sectorv" data-map="1" data-cursor="PLAY"><span>Sector V</span><span>Screens after dark · Practice ↗</span></a>
-            <a class="lp-map lp-mono" href="?play=practice&amp;map=parkstreet" data-map="2" data-cursor="PLAY"><span>Park Street</span><span>Christmas night · Practice ↗</span></a>
+            <a class="lp-map lp-mono on" href="?play=quick&amp;map=newtown" data-map="0" data-cursor="PLAY"><span>New Town</span><span>Biswa Bangla Gate ↗</span></a>
+            <a class="lp-map lp-mono" href="?play=quick&amp;map=sectorv" data-map="1" data-cursor="PLAY"><span>Sector V</span><span>Screens after dark ↗</span></a>
+            <a class="lp-map lp-mono" href="?play=quick&amp;map=parkstreet" data-map="2" data-cursor="PLAY"><span>Park Street</span><span>Christmas night ↗</span></a>
             <p class="lp-map-text lp-mono-xs">Fight under the Biswa Bangla Gate. Climb to the glass ring, hold the metro station, sweep the underpass.</p>
             <div class="lp-arsenal">
               <p class="lp-mono-xs lp-dim">Arsenal <span class="lp-gun-n"></span></p>
@@ -147,9 +148,9 @@
 
       <section id="lp-play" class="lp-zone">
         <div class="lp-final">
-          <p class="lp-eyebrow lp-mono" lang="bn" data-scramble="04 · বন্ধুদের ডাকো · Bring your para">04 · বন্ধুদের ডাকো · Bring your para</p>
-          <h2 class="lp-heading" data-scramble="The Gate is waiting">The Gate is waiting</h2>
-          <p class="lp-sub">Press Play and you are in the match that is on right now. Send friends the link: they land in the same one. Up to 10 in a match.</p>
+          <p class="lp-eyebrow lp-mono" lang="bn">04 · বন্ধুদের ডাকো · Bring your para</p>
+          <h2 class="lp-heading">The Gate is waiting</h2>
+          <p class="lp-sub">Pick a map and a mode, or leave both on Any to join the match that is on right now. Send friends the link: they land in the same one, 20 against 20.</p>
           <form class="lp-fields" action="" autocomplete="off">
             <label><span class="lp-mono-xs">Your name</span><input class="lp-name" type="text" maxlength="16" placeholder="Player" /></label>
             <button class="lp-ice lp-mono" type="submit" data-cursor="PLAY">[ Play ↗ ]</button>
@@ -161,10 +162,10 @@
           <div class="lp-faq">
             <details><summary>Is it really free?</summary><p>Yes. There is nothing to pay and no account to make.</p></details>
             <details><summary>Do I have to download or sign up?</summary><p>No app and no sign-up. Your first match loads the map and fighters into the browser (tens of MB), so Wi-Fi is best.</p></details>
-            <details><summary>Does it work on my phone?</summary><p>It has touch controls and plays sideways. Newer phones run it best. On a computer use mouse and keyboard, or a gamepad.</p></details>
-            <details><summary>What if nobody else is online?</summary><p>Matches fill up with bots, and bots make room as people join. Everyone who presses Play joins the same match, so friends only need the link to this page.</p></details>
+            <details><summary>Does it work on my phone?</summary><p>It has touch controls and plays sideways. The graphics adjust to your phone or laptop by themselves, and the menu tells you if yours is too old to run it. On a computer use mouse and keyboard, or a gamepad.</p></details>
+            <details><summary>What if nobody else is online?</summary><p>Matches fill up with bots, and bots make room as people join. Everyone who leaves map and mode on Any joins the same match, so friends only need the link to this page. The menu also lists the matches going on now.</p></details>
             <details><summary>What if the server is full?</summary><p>It is a small free server. If it is full or still waking up, choose Practice and fight bots straight away.</p></details>
-            <details><summary>What are the controls?</summary><p>WASD to move, mouse to aim and shoot, R to reload, Q for your ability, V for your ultimate, G for a grenade, T for quick chat.</p></details>
+            <details><summary>What are the controls?</summary><p>WASD to move, mouse to aim and shoot, R to reload, Q, E and Z for your abilities, X for your ultimate, G for a grenade, B to change guns, T for quick chat. On a touchpad, F shoots too. Every key can be changed in Settings.</p></details>
           </div>
           <footer class="lp-foot lp-mono-xs">
             <p>Map data <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · Motion capture: 100STYLE by Ian Mason (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) · <a href="licenses.txt">Licences</a></p>
