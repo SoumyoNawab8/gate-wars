@@ -1,6 +1,6 @@
 {
- "version": "ea5d813472b8",
- "generated": "2026-12-25T23:32:53.194Z",
+ "version": "30697eaafb12",
+ "generated": "2026-12-26T01:12:26.188Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -1195,8 +1195,8 @@
   },
   "characters/low/joy.glb": {
    "url": "/assets/characters/low/joy.glb",
-   "bytes": 2584644,
-   "hash": "76e5f0b26df6",
+   "bytes": 1991780,
+   "hash": "04e50380b529",
    "kind": "char_low"
   },
   "characters/viewmodel_joy.glb": {
@@ -1213,8 +1213,8 @@
   },
   "characters/low/riya.glb": {
    "url": "/assets/characters/low/riya.glb",
-   "bytes": 2630172,
-   "hash": "4e28001abee6",
+   "bytes": 2007656,
+   "hash": "92b84934a343",
    "kind": "char_low"
   },
   "characters/viewmodel_riya.glb": {
@@ -1231,8 +1231,8 @@
   },
   "characters/low/ananya.glb": {
    "url": "/assets/characters/low/ananya.glb",
-   "bytes": 2511260,
-   "hash": "a7e7d48d0f29",
+   "bytes": 1915172,
+   "hash": "9f3617ce1719",
    "kind": "char_low"
   },
   "characters/viewmodel_ananya.glb": {
@@ -1249,8 +1249,8 @@
   },
   "characters/low/bikram.glb": {
    "url": "/assets/characters/low/bikram.glb",
-   "bytes": 2933820,
-   "hash": "3c2e2cc41d14",
+   "bytes": 2290212,
+   "hash": "0badf39bef80",
    "kind": "char_low"
   },
   "characters/viewmodel_bikram.glb": {
@@ -1267,8 +1267,8 @@
   },
   "characters/low/bhuban.glb": {
    "url": "/assets/characters/low/bhuban.glb",
-   "bytes": 2484952,
-   "hash": "5194cd552851",
+   "bytes": 1951956,
+   "hash": "b6b54ddb9d0d",
    "kind": "char_low"
   },
   "characters/viewmodel_bhuban.glb": {
@@ -1285,8 +1285,8 @@
   },
   "characters/low/rolly.glb": {
    "url": "/assets/characters/low/rolly.glb",
-   "bytes": 2708844,
-   "hash": "ece042552c44",
+   "bytes": 2112904,
+   "hash": "6fdae8a7f4ad",
    "kind": "char_low"
   },
   "characters/viewmodel_rolly.glb": {
@@ -1303,8 +1303,8 @@
   },
   "characters/low/punish.glb": {
    "url": "/assets/characters/low/punish.glb",
-   "bytes": 2585768,
-   "hash": "e91b9e437d3f",
+   "bytes": 2057108,
+   "hash": "9c117b0afe5d",
    "kind": "char_low"
   },
   "characters/viewmodel_punish.glb": {
@@ -1321,8 +1321,8 @@
   },
   "characters/low/bhupen.glb": {
    "url": "/assets/characters/low/bhupen.glb",
-   "bytes": 2484836,
-   "hash": "db3aec267ee3",
+   "bytes": 1936072,
+   "hash": "2e5a493d0457",
    "kind": "char_low"
   },
   "characters/viewmodel_bhupen.glb": {
@@ -1339,8 +1339,8 @@
   },
   "characters/low/rani.glb": {
    "url": "/assets/characters/low/rani.glb",
-   "bytes": 1910220,
-   "hash": "8112270b42c8",
+   "bytes": 1586152,
+   "hash": "86c0caf52d4e",
    "kind": "char_low"
   },
   "characters/viewmodel_rani.glb": {
