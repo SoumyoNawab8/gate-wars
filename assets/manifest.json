@@ -1,6 +1,6 @@
 {
- "version": "0c21c92816fd",
- "generated": "2026-12-26T08:22:52.408Z",
+ "version": "5b37e6fbbcbf",
+ "generated": "2026-12-26T09:13:24.505Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
@@ -259,116 +259,116 @@
   },
   "maps/parkstreet/zone_sw.glb": {
    "url": "/assets/maps/parkstreet/zone_sw.glb",
-   "bytes": 55544,
-   "hash": "c469aa18ad5a",
+   "bytes": 31780,
+   "hash": "0a6e988c85f6",
    "kind": "env"
   },
   "maps/parkstreet/zone_se.glb": {
    "url": "/assets/maps/parkstreet/zone_se.glb",
-   "bytes": 57520,
-   "hash": "5a1b020e7539",
+   "bytes": 48468,
+   "hash": "0811a618f23a",
    "kind": "env"
   },
   "maps/parkstreet/zone_w.glb": {
    "url": "/assets/maps/parkstreet/zone_w.glb",
-   "bytes": 39348,
-   "hash": "43842d58ba2b",
+   "bytes": 25552,
+   "hash": "348a4725ba56",
    "kind": "env"
   },
   "maps/parkstreet/zone_e.glb": {
    "url": "/assets/maps/parkstreet/zone_e.glb",
-   "bytes": 53372,
-   "hash": "843db8a7bdeb",
+   "bytes": 33640,
+   "hash": "dfbfef43dc68",
    "kind": "env"
   },
   "maps/parkstreet/zone_nw.glb": {
    "url": "/assets/maps/parkstreet/zone_nw.glb",
-   "bytes": 36972,
-   "hash": "e8d5a893055a",
+   "bytes": 32832,
+   "hash": "c8afb21393c5",
    "kind": "env"
   },
   "maps/parkstreet/zone_ne.glb": {
    "url": "/assets/maps/parkstreet/zone_ne.glb",
-   "bytes": 42472,
-   "hash": "8d83c49eb1d5",
+   "bytes": 28536,
+   "hash": "c979526cd9f0",
    "kind": "env"
   },
   "maps/parkstreet/skyline.glb": {
    "url": "/assets/maps/parkstreet/skyline.glb",
-   "bytes": 692000,
-   "hash": "9e1f171aa8b1",
+   "bytes": 690648,
+   "hash": "0affc1bb495c",
    "kind": "env"
   },
   "maps/parkstreet/gate.glb": {
    "url": "/assets/maps/parkstreet/gate.glb",
-   "bytes": 3182468,
-   "hash": "f967a3e61ffa",
+   "bytes": 3150936,
+   "hash": "970e88cec2f2",
    "kind": "env"
   },
   "maps/parkstreet/facades.json": {
    "url": "/assets/maps/parkstreet/facades.json",
-   "bytes": 14551,
-   "hash": "ecc584af0c8b",
+   "bytes": 8458,
+   "hash": "216f1bf51c1e",
    "kind": "json"
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 387500,
-   "hash": "371f07a08059",
+   "bytes": 232152,
+   "hash": "8da119e8089c",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 465951,
-   "hash": "7d4c5e13e0a0",
+   "bytes": 403883,
+   "hash": "4a15443e0bd4",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
    "url": "/assets/maps/parkstreet/pvs.json",
-   "bytes": 640,
-   "hash": "c5991f71e0ce",
+   "bytes": 649,
+   "hash": "86a3f874551a",
    "kind": "json"
   },
   "maps/parkstreet/ao/ao_zone_e.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_e.ktx2",
-   "bytes": 411805,
-   "hash": "ce52cf10ecd8",
+   "bytes": 320712,
+   "hash": "58489048fa5d",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_ne.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_ne.ktx2",
-   "bytes": 385091,
-   "hash": "db9fe2c09760",
+   "bytes": 316722,
+   "hash": "6634afd0d029",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
-   "bytes": 408374,
-   "hash": "af4f7b7f07ee",
+   "bytes": 403752,
+   "hash": "5aa14eef4c1d",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_se.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_se.ktx2",
-   "bytes": 437727,
-   "hash": "d12157978fc5",
+   "bytes": 473564,
+   "hash": "5c61486b9a9a",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_sw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_sw.ktx2",
-   "bytes": 453341,
-   "hash": "1d709eff28fb",
+   "bytes": 398811,
+   "hash": "5ab432365ae1",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
-   "bytes": 408809,
-   "hash": "816e4ba01eb3",
+   "bytes": 350832,
+   "hash": "97e1528e553b",
    "kind": "tex_linear"
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 3218848,
-   "hash": "443af0954530",
+   "bytes": 3218280,
+   "hash": "c74f8c047f1d",
    "kind": "props"
   },
   "map/textures/materials.json": {
@@ -4752,7 +4752,7 @@
     ],
     "tris": [
      8776,
-     2639,
+     2637,
      719
     ],
     "authored": false,
@@ -4848,7 +4848,7 @@
     "tris": [
      1408,
      490,
-     276
+     284
     ],
     "authored": false,
     "distances": [
@@ -4886,7 +4886,7 @@
     "tris": [
      9592,
      2874,
-     781
+     779
     ],
     "authored": false,
     "distances": [
@@ -4905,7 +4905,7 @@
     "tris": [
      1648,
      494,
-     122
+     118
     ],
     "authored": false,
     "distances": [
@@ -4936,8 +4936,8 @@
     ],
     "tris": [
      8754,
-     2617,
-     726
+     2620,
+     722
     ],
     "authored": false,
     "distances": [
@@ -4994,7 +4994,7 @@
     "tris": [
      920,
      284,
-     142
+     134
     ],
     "authored": false,
     "distances": [
@@ -5032,7 +5032,7 @@
     "tris": [
      388,
      160,
-     84
+     86
     ],
     "authored": false,
     "distances": [
@@ -5184,7 +5184,7 @@
     "tris": [
      624,
      316,
-     140
+     134
     ],
     "authored": false,
     "distances": [
@@ -5203,7 +5203,7 @@
     "tris": [
      1416,
      558,
-     350
+     344
     ],
     "authored": false,
     "distances": [
@@ -5275,7 +5275,7 @@
     ],
     "tris": [
      722,
-     166,
+     168,
      56
     ],
     "authored": false,
@@ -5557,7 +5557,7 @@
     "tris": [
      828,
      284,
-     160
+     162
     ],
     "authored": false,
     "distances": [
@@ -5690,7 +5690,7 @@
     "tris": [
      12392,
      3713,
-     1014
+     1008
     ],
     "authored": false,
     "distances": [
@@ -5841,7 +5841,7 @@
     ],
     "tris": [
      1140,
-     341,
+     342,
      91
     ],
     "authored": false,
@@ -5899,7 +5899,7 @@
     "tris": [
      2176,
      840,
-     566
+     568
     ],
     "authored": false,
     "distances": [
