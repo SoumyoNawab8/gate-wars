@@ -1,4 +1,4 @@
-import{$ as e,Bt as t,Cr as n,Ct as r,Gn as i,Rt as a,_r as o,b as s,gr as c,p as l,wt as u}from"./assets-C1_bi-3Q.js";import{s as d}from"./gameplay-BTojE8ND.js";var f=d.scopes,p=[`duplex`,`mildot`,`chevron`],m=Math.tan(d.viewmodelFov*Math.PI/360),h=Math.PI/360,g=`
+import{$ as e,Bt as t,Cr as n,Ct as r,Gn as i,Rt as a,_r as o,b as s,gr as c,p as l,wt as u}from"./assets-wJQeVqGU.js";import{s as d}from"./gameplay-BTojE8ND.js";var f=d.scopes,p=[`duplex`,`mildot`,`chevron`],m=Math.tan(d.viewmodelFov*Math.PI/360),h=Math.PI/360,g=`
   uniform int uReticle;
   float seg(float d, float w, float aa) { return 1.0 - smoothstep(w, w + aa, abs(d)); }
   /** Black lines in x, lit marks in y. */
