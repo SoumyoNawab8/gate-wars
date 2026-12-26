@@ -1,68 +1,50 @@
 {
- "version": "30697eaafb12",
- "generated": "2026-12-26T05:48:56.505Z",
+ "version": "0c21c92816fd",
+ "generated": "2026-12-26T08:22:52.408Z",
  "base": "/assets/",
  "transcoder": "/assets/libs/basis/",
  "draco": "/assets/libs/draco/",
  "files": {
   "map/zone_sw.glb": {
    "url": "/assets/map/zone_sw.glb",
-   "bytes": 217268,
-   "hash": "df49f2409c8c",
-   "kind": "env"
-  },
-  "map/zone_gate.glb": {
-   "url": "/assets/map/zone_gate.glb",
-   "bytes": 234464,
-   "hash": "5122a6f8d2e9",
+   "bytes": 61680,
+   "hash": "8833882e55d0",
    "kind": "env"
   },
   "map/zone_se.glb": {
    "url": "/assets/map/zone_se.glb",
-   "bytes": 166408,
-   "hash": "9cb445f6a834",
+   "bytes": 51104,
+   "hash": "ec736553f19a",
    "kind": "env"
   },
   "map/zone_w.glb": {
    "url": "/assets/map/zone_w.glb",
-   "bytes": 138960,
-   "hash": "4afc3f1314e1",
-   "kind": "env"
-  },
-  "map/zone_c.glb": {
-   "url": "/assets/map/zone_c.glb",
-   "bytes": 133292,
-   "hash": "61b3b8ac5027",
+   "bytes": 102976,
+   "hash": "5e47ba7ddfcd",
    "kind": "env"
   },
   "map/zone_e.glb": {
    "url": "/assets/map/zone_e.glb",
-   "bytes": 146904,
-   "hash": "319c8d59018d",
+   "bytes": 97636,
+   "hash": "30a64fe418fc",
    "kind": "env"
   },
   "map/zone_nw.glb": {
    "url": "/assets/map/zone_nw.glb",
-   "bytes": 140940,
-   "hash": "edb21c7ca821",
-   "kind": "env"
-  },
-  "map/zone_station.glb": {
-   "url": "/assets/map/zone_station.glb",
-   "bytes": 173900,
-   "hash": "9d09b0721f76",
+   "bytes": 44916,
+   "hash": "05ede58365e2",
    "kind": "env"
   },
   "map/zone_ne.glb": {
    "url": "/assets/map/zone_ne.glb",
-   "bytes": 47600,
-   "hash": "bfb82135090b",
+   "bytes": 57996,
+   "hash": "93f718a1a938",
    "kind": "env"
   },
   "map/skyline.glb": {
    "url": "/assets/map/skyline.glb",
-   "bytes": 1190908,
-   "hash": "ca88e45c14bd",
+   "bytes": 1236212,
+   "hash": "f40eb2e5d835",
    "kind": "env"
   },
   "map/gate.glb": {
@@ -73,80 +55,62 @@
   },
   "map/facades.json": {
    "url": "/assets/map/facades.json",
-   "bytes": 111225,
-   "hash": "6fd75617ead2",
+   "bytes": 7967,
+   "hash": "155d6c2ed27e",
    "kind": "json"
   },
   "map/colliders.glb": {
    "url": "/assets/map/colliders.glb",
-   "bytes": 2569680,
-   "hash": "8359f391402b",
+   "bytes": 686856,
+   "hash": "ed1b61e9c245",
    "kind": "collider"
   },
   "map/map_meta.json": {
    "url": "/assets/map/map_meta.json",
-   "bytes": 1343379,
-   "hash": "14049fbbc74b",
+   "bytes": 946962,
+   "hash": "979151601f56",
    "kind": "json"
   },
   "map/pvs.json": {
    "url": "/assets/map/pvs.json",
-   "bytes": 1904,
-   "hash": "8c13577a8094",
+   "bytes": 760,
+   "hash": "252dbaa1180d",
    "kind": "json"
-  },
-  "map/ao/ao_zone_c.jpg": {
-   "url": "/assets/map/ao/ao_zone_c.ktx2",
-   "bytes": 438118,
-   "hash": "29efefdcf8e8",
-   "kind": "tex_linear"
   },
   "map/ao/ao_zone_e.jpg": {
    "url": "/assets/map/ao/ao_zone_e.ktx2",
-   "bytes": 432485,
-   "hash": "42b43f7d4792",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_gate.jpg": {
-   "url": "/assets/map/ao/ao_zone_gate.ktx2",
-   "bytes": 435075,
-   "hash": "c0a005f8fe70",
+   "bytes": 441148,
+   "hash": "75c1e1992ea5",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_ne.jpg": {
    "url": "/assets/map/ao/ao_zone_ne.ktx2",
-   "bytes": 251534,
-   "hash": "3f988e6a3c28",
+   "bytes": 491710,
+   "hash": "3267e8d77f3d",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_nw.jpg": {
    "url": "/assets/map/ao/ao_zone_nw.ktx2",
-   "bytes": 430729,
-   "hash": "0396051d3613",
+   "bytes": 374322,
+   "hash": "9e7a16563de7",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_se.jpg": {
    "url": "/assets/map/ao/ao_zone_se.ktx2",
-   "bytes": 446663,
-   "hash": "158d6a2e16d2",
-   "kind": "tex_linear"
-  },
-  "map/ao/ao_zone_station.jpg": {
-   "url": "/assets/map/ao/ao_zone_station.ktx2",
-   "bytes": 447494,
-   "hash": "c461d71fcf4e",
+   "bytes": 396449,
+   "hash": "88e49450c9eb",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_sw.jpg": {
    "url": "/assets/map/ao/ao_zone_sw.ktx2",
-   "bytes": 449855,
-   "hash": "ec7761f2bdc1",
+   "bytes": 439852,
+   "hash": "ab78911517a1",
    "kind": "tex_linear"
   },
   "map/ao/ao_zone_w.jpg": {
    "url": "/assets/map/ao/ao_zone_w.ktx2",
-   "bytes": 442507,
-   "hash": "045d2646ab85",
+   "bytes": 409638,
+   "hash": "71e4e8f84c1e",
    "kind": "tex_linear"
   },
   "maps/sectorv/zone_sw.glb": {
@@ -295,116 +259,116 @@
   },
   "maps/parkstreet/zone_sw.glb": {
    "url": "/assets/maps/parkstreet/zone_sw.glb",
-   "bytes": 161512,
-   "hash": "52c7bb4179a0",
+   "bytes": 55544,
+   "hash": "c469aa18ad5a",
    "kind": "env"
   },
   "maps/parkstreet/zone_se.glb": {
    "url": "/assets/maps/parkstreet/zone_se.glb",
-   "bytes": 145308,
-   "hash": "2239b8da648a",
+   "bytes": 57520,
+   "hash": "5a1b020e7539",
    "kind": "env"
   },
   "maps/parkstreet/zone_w.glb": {
    "url": "/assets/maps/parkstreet/zone_w.glb",
-   "bytes": 130800,
-   "hash": "2d21b2064e63",
+   "bytes": 39348,
+   "hash": "43842d58ba2b",
    "kind": "env"
   },
   "maps/parkstreet/zone_e.glb": {
    "url": "/assets/maps/parkstreet/zone_e.glb",
-   "bytes": 146748,
-   "hash": "cb0b1b005254",
+   "bytes": 53372,
+   "hash": "843db8a7bdeb",
    "kind": "env"
   },
   "maps/parkstreet/zone_nw.glb": {
    "url": "/assets/maps/parkstreet/zone_nw.glb",
-   "bytes": 143608,
-   "hash": "07656d2283ad",
+   "bytes": 36972,
+   "hash": "e8d5a893055a",
    "kind": "env"
   },
   "maps/parkstreet/zone_ne.glb": {
    "url": "/assets/maps/parkstreet/zone_ne.glb",
-   "bytes": 153372,
-   "hash": "b3fe5f0482e8",
+   "bytes": 42472,
+   "hash": "8d83c49eb1d5",
    "kind": "env"
   },
   "maps/parkstreet/skyline.glb": {
    "url": "/assets/maps/parkstreet/skyline.glb",
-   "bytes": 646784,
-   "hash": "85715ea81c09",
+   "bytes": 692000,
+   "hash": "9e1f171aa8b1",
    "kind": "env"
   },
   "maps/parkstreet/gate.glb": {
    "url": "/assets/maps/parkstreet/gate.glb",
-   "bytes": 5846364,
-   "hash": "ca7904fd2f00",
+   "bytes": 3182468,
+   "hash": "f967a3e61ffa",
    "kind": "env"
   },
   "maps/parkstreet/facades.json": {
    "url": "/assets/maps/parkstreet/facades.json",
-   "bytes": 91346,
-   "hash": "4cf22ab87b65",
+   "bytes": 14551,
+   "hash": "ecc584af0c8b",
    "kind": "json"
   },
   "maps/parkstreet/colliders.glb": {
    "url": "/assets/maps/parkstreet/colliders.glb",
-   "bytes": 1288292,
-   "hash": "9471b14fe85f",
+   "bytes": 387500,
+   "hash": "371f07a08059",
    "kind": "collider"
   },
   "maps/parkstreet/map_meta.json": {
    "url": "/assets/maps/parkstreet/map_meta.json",
-   "bytes": 776636,
-   "hash": "6289bdc1b107",
+   "bytes": 465951,
+   "hash": "7d4c5e13e0a0",
    "kind": "json"
   },
   "maps/parkstreet/pvs.json": {
    "url": "/assets/maps/parkstreet/pvs.json",
-   "bytes": 1428,
-   "hash": "13763fe4de1d",
+   "bytes": 640,
+   "hash": "c5991f71e0ce",
    "kind": "json"
   },
   "maps/parkstreet/ao/ao_zone_e.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_e.ktx2",
-   "bytes": 429835,
-   "hash": "736c0386c591",
+   "bytes": 411805,
+   "hash": "ce52cf10ecd8",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_ne.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_ne.ktx2",
-   "bytes": 423586,
-   "hash": "6eb3542dfa76",
+   "bytes": 385091,
+   "hash": "db9fe2c09760",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_nw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_nw.ktx2",
-   "bytes": 421811,
-   "hash": "b848d553f3ee",
+   "bytes": 408374,
+   "hash": "af4f7b7f07ee",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_se.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_se.ktx2",
-   "bytes": 420978,
-   "hash": "3c1a431f2fba",
+   "bytes": 437727,
+   "hash": "d12157978fc5",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_sw.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_sw.ktx2",
-   "bytes": 424713,
-   "hash": "07c8e780648b",
+   "bytes": 453341,
+   "hash": "1d709eff28fb",
    "kind": "tex_linear"
   },
   "maps/parkstreet/ao/ao_zone_w.jpg": {
    "url": "/assets/maps/parkstreet/ao/ao_zone_w.ktx2",
-   "bytes": 430016,
-   "hash": "bcb64f78a918",
+   "bytes": 408809,
+   "hash": "816e4ba01eb3",
    "kind": "tex_linear"
   },
   "map/props.glb": {
    "url": "/assets/map/props.glb",
-   "bytes": 3236628,
-   "hash": "ecebe97acd05",
+   "bytes": 3218848,
+   "hash": "443af0954530",
    "kind": "props"
   },
   "map/textures/materials.json": {
@@ -4701,66 +4665,45 @@
  "zones": [
   {
    "name": "zone_sw",
-   "minE": -250,
-   "maxE": -50,
-   "minN": -110,
-   "maxN": 97
-  },
-  {
-   "name": "zone_gate",
-   "minE": -50,
-   "maxE": 150,
-   "minN": -110,
-   "maxN": 97
+   "minE": -130,
+   "maxE": -2.5,
+   "minN": -125,
+   "maxN": -40
   },
   {
    "name": "zone_se",
-   "minE": 150,
-   "maxE": 350,
-   "minN": -110,
-   "maxN": 97
+   "minE": -2.5,
+   "maxE": 125,
+   "minN": -125,
+   "maxN": -40
   },
   {
    "name": "zone_w",
-   "minE": -250,
-   "maxE": -50,
-   "minN": 97,
-   "maxN": 303
-  },
-  {
-   "name": "zone_c",
-   "minE": -50,
-   "maxE": 150,
-   "minN": 97,
-   "maxN": 303
+   "minE": -130,
+   "maxE": -2.5,
+   "minN": -40,
+   "maxN": 45
   },
   {
    "name": "zone_e",
-   "minE": 150,
-   "maxE": 350,
-   "minN": 97,
-   "maxN": 303
+   "minE": -2.5,
+   "maxE": 125,
+   "minN": -40,
+   "maxN": 45
   },
   {
    "name": "zone_nw",
-   "minE": -250,
-   "maxE": -50,
-   "minN": 303,
-   "maxN": 510
-  },
-  {
-   "name": "zone_station",
-   "minE": -50,
-   "maxE": 150,
-   "minN": 303,
-   "maxN": 510
+   "minE": -130,
+   "maxE": -2.5,
+   "minN": 45,
+   "maxN": 130
   },
   {
    "name": "zone_ne",
-   "minE": 150,
-   "maxE": 350,
-   "minN": 303,
-   "maxN": 510
+   "minE": -2.5,
+   "maxE": 125,
+   "minN": 45,
+   "maxN": 130
   }
  ],
  "priority": {
@@ -4809,7 +4752,7 @@
     ],
     "tris": [
      8776,
-     2629,
+     2639,
      719
     ],
     "authored": false,
@@ -4866,7 +4809,7 @@
     ],
     "tris": [
      10480,
-     3143,
+     3142,
      868
     ],
     "authored": false,
@@ -4905,7 +4848,7 @@
     "tris": [
      1408,
      490,
-     284
+     276
     ],
     "authored": false,
     "distances": [
@@ -4924,7 +4867,7 @@
     "tris": [
      2592,
      878,
-     630
+     626
     ],
     "authored": false,
     "distances": [
@@ -4942,8 +4885,8 @@
     ],
     "tris": [
      9592,
-     2873,
-     783
+     2874,
+     781
     ],
     "authored": false,
     "distances": [
@@ -4962,7 +4905,7 @@
     "tris": [
      1648,
      494,
-     118
+     122
     ],
     "authored": false,
     "distances": [
@@ -4993,8 +4936,8 @@
     ],
     "tris": [
      8754,
-     2619,
-     710
+     2617,
+     726
     ],
     "authored": false,
     "distances": [
@@ -5051,7 +4994,7 @@
     "tris": [
      920,
      284,
-     134
+     142
     ],
     "authored": false,
     "distances": [
@@ -5070,7 +5013,7 @@
     "tris": [
      4408,
      1322,
-     352
+     350
     ],
     "authored": false,
     "distances": [
@@ -5089,7 +5032,7 @@
     "tris": [
      388,
      160,
-     86
+     84
     ],
     "authored": false,
     "distances": [
@@ -5241,7 +5184,7 @@
     "tris": [
      624,
      316,
-     136
+     140
     ],
     "authored": false,
     "distances": [
@@ -5260,7 +5203,7 @@
     "tris": [
      1416,
      558,
-     336
+     350
     ],
     "authored": false,
     "distances": [
@@ -5332,7 +5275,7 @@
     ],
     "tris": [
      722,
-     170,
+     166,
      56
     ],
     "authored": false,
@@ -5427,7 +5370,7 @@
     ],
     "tris": [
      4004,
-     1200,
+     1201,
      320
     ],
     "authored": false,
@@ -5614,7 +5557,7 @@
     "tris": [
      828,
      284,
-     162
+     160
     ],
     "authored": false,
     "distances": [
@@ -5898,7 +5841,7 @@
     ],
     "tris": [
      1140,
-     342,
+     341,
      91
     ],
     "authored": false,
@@ -5917,7 +5860,7 @@
     ],
     "tris": [
      960,
-     450,
+     446,
      368
     ],
     "authored": false,
@@ -5956,7 +5899,7 @@
     "tris": [
      2176,
      840,
-     572
+     566
     ],
     "authored": false,
     "distances": [
